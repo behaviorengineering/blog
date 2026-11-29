@@ -6,7 +6,7 @@ type: panel
 heading_code: W41
 project: Cube-Cows 🐮📈
 title: Attitude review
-description: "This week, our cube-cows ask **who set the priorities** (Urgent, Top priority, Drop everything, empty board). The bull's answer: let's stay focused on your **attitude**."
+description: "This week, our cube-cows ask **who set the priorities** (Urgent, Top priority, Drop everything, empty board). The manager's answer: let's stay focused on your **attitude**."
 draft: false
 
 featuredImage: "attitude-review.webp"
