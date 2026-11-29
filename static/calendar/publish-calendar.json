@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T12:54:05Z",
+  "generatedAt": "2026-11-29T00:59:02Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6363,6 +6363,35 @@
         "Raymond"
       ],
       "planned": "2026-12-04",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2026-12-06-department-of-dumbification",
+      "section": "cognitive-memetics",
+      "title": "Department of Dumbification",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2026-12-06",
       "draft": false,
       "channels": {
         "facebook": {

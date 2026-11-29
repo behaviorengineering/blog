@@ -22,9 +22,9 @@ Mood gossip replaces a fitness gate.
 
 ### How to write
 
-- Satire first: scene, absurdity, punch.
+- Satire first: the thing the picture means, then the punch.
 - Then the knife: fitness was never even in the meeting.
-- Prefer concrete cartoon nouns (stamp, dossier, smile, shout, clerk, barometer) over abstract policy nouns.
+- Name the institutional object that is the joke (a stamp, a form, a free place, a lesson). Do not tour the panel. Do not say who stands where. Do not list species, props, and gestures as if writing an art caption.
 - Tragicomic, not preachy. No petition language. No "we must demand standards."
 - Restrained Markdown **bold** on the joke spine only.
 - No em dash (U+2014). Use comma, semicolon, colon, or parentheses.
@@ -32,11 +32,13 @@ Mood gossip replaces a fitness gate.
 
 ### Joke clarity gate
 
-- Center one visible absurdity, one concrete clerk or citizen response, and one
-  turn.
-- Let the response involve a specific object, action, or person: typography,
-  a calendar, a stamp, or a psychiatrist someone forgot to call.
-- Keep the description as the cartoon joke. Keep TLDR short and name the mechanism once.
+- Center one absurdity and one turn a person would repeat.
+- The description says what the picture means. It does not describe the picture.
+  A reader who has not seen the art should still get the joke.
+  Prohibited: a left-to-right tour, who is standing where, species as costumes,
+  "points at," "raises a hand," "banner," "slide," "cave."
+  Gold shape: "The system expects you to do awful things. It just demands that you schedule them around the cameras."
+- Keep TLDR short and name the mechanism once. Do not repeat the description or the fluff in different words.
 - FLUFF is not a second description of the drawing. FLUFF is one human occasion
   that cartoon is about, said the way a person would say it, facetious and
   comical. One joke. One or two spoken sentences. Do not retell the description

@@ -69,13 +69,15 @@ Agent writes clinical fluff about the stamp, pastes a Gemma teaser only for desc
 analysis. Reptilocracy copy should make the absurdity and the clerk's response
 clear before naming the clinical mechanism.
 
-- `DESCRIPTION_1` / `DESCRIPTION_2` / `DESCRIPTION_3` MUST each carry one
-  visible absurdity, one concrete response, and one turn.
-- Prefer a specific object, action, or person over an abstract label: a font
-  debate, a calendar check, a stamp, or a psychiatrist someone forgot to call.
+- `DESCRIPTION_1` / `DESCRIPTION_2` / `DESCRIPTION_3` MUST each say what the
+  picture means: one absurdity and one turn a person would repeat.
+- MUST NOT describe the drawing, tour who stands where, or list species and
+  props. A stamp, a form, or a forgotten psychiatrist may be the joke. A
+  left-to-right art caption is not.
 - Keep `tldr` to two or three short sentences. Name the mechanism once.
-- `description` is the cartoon. `fluff` is the human occasion that cartoon is
-  about, said once, out loud, as a joke. See **Scene (`fluff`)**.
+- `description` says what the picture means, in a line a person would repeat.
+  It is not an art caption and it does not tour the panel. `fluff` is the human
+  occasion that cartoon is about, said once, out loud, as a joke. See **Scene (`fluff`)**.
 - A concrete clinical punchline MUST survive compression. Do not replace it
   with a vague phrase such as "sanity check."
 - When the brief marks a **HUMAN-APPROVED JOKE SPINE** or a **KEEP** line,

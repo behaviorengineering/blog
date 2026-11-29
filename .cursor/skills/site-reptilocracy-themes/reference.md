@@ -149,3 +149,4 @@ Use these as overlap quotes in the pitch gate. Add new titles when episodes ship
 | Grace Under Pressure | Lunch in the rubble of a sold bridge; remorse read as composure |
 | The Generous Leaf | Half-chewed leaf after a stolen harvest; crumb read as a gift |
 | The Wall Is Green | Red wall, green affidavit; honesty leaves as other opportunities |
+| Department of Dumbification | Free school whose forbidden subject is the truth; the next citizen does the shushing |

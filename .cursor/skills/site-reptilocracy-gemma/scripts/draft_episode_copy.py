@@ -152,7 +152,10 @@ def build_user_message(title: str, brief: str, same_character: bool) -> str:
         parts.append("")
     parts.append(
         "Write three competing satirical card teasers (DESCRIPTION_1..3), plus TLDR and FLUFF. "
-        "DESCRIPTION is the cartoon. TLDR names the knife once. "
+        "DESCRIPTION says what the picture means, in one or two sentences a person would repeat. "
+        "Do not describe the drawing. Do not tour who stands where. "
+        "Do not name species, banners, slides, pointers, or caves unless the brief says that word is the joke. "
+        "TLDR names the knife once. "
         "FLUFF is one human occasion that cartoon is about, facetious, one or two spoken sentences. "
         "Do not retell the cartoon. Do not stack short sentences. Do not add a second picture. "
         "Knife: mood talk is cheap; psychological fitness for leaders is not even discussed; "
