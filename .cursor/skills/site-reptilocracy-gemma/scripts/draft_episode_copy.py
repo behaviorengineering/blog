@@ -152,18 +152,16 @@ def build_user_message(title: str, brief: str, same_character: bool) -> str:
         parts.append("")
     parts.append(
         "Write three competing satirical card teasers (DESCRIPTION_1..3), plus TLDR and FLUFF. "
-        "DESCRIPTION says what the picture means, in one or two sentences a person would repeat. "
-        "Do not describe the drawing. Do not tour who stands where. "
-        "Do not name species, banners, slides, pointers, or caves unless the brief says that word is the joke. "
-        "TLDR names the knife once. "
+        "The picture already tells the joke. DESCRIPTION must add a consequence the picture does not state. "
+        "Do not narrate the image. Do not quote the dialogue. Do not say who asked, who answered, or who was pleased. "
+        "If a sentence could be the caption under the drawing, delete it and write the cost instead. "
+        "TLDR names the knife once, and must not repeat the description. "
         "FLUFF is one human occasion that cartoon is about, facetious, one or two spoken sentences. "
         "Do not retell the cartoon. Do not stack short sentences. Do not add a second picture. "
         "Knife: mood talk is cheap; psychological fitness for leaders is not even discussed; "
         "authority theater still covers both moods. "
-        "If the brief marks a HUMAN-APPROVED JOKE SPINE or KEEP line, preserve "
-        "that concrete beat in every description candidate. Never replace a "
-        "named person, object, or action, such as a psychiatrist someone forgot "
-        "to call, with an abstract phrase such as sanity check."
+        "If the brief marks a HUMAN-APPROVED JOKE SPINE or KEEP line, that line is already drawn. "
+        "Do not contradict it. Do not paste it into DESCRIPTION."
     )
     return "\n".join(parts)
 

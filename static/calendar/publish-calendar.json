@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:59:02Z",
+  "generatedAt": "2026-11-29T10:46:59Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6450,6 +6450,35 @@
         "Raymond"
       ],
       "planned": "2026-12-11",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2026-12-13-good",
+      "section": "cognitive-memetics",
+      "title": "Good",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2026-12-13",
       "draft": false,
       "channels": {
         "facebook": {

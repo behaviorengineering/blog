@@ -22,9 +22,9 @@ Mood gossip replaces a fitness gate.
 
 ### How to write
 
-- Satire first: the thing the picture means, then the punch.
+- Satire first: add the consequence the picture does not already say.
 - Then the knife: fitness was never even in the meeting.
-- Name the institutional object that is the joke (a stamp, a form, a free place, a lesson). Do not tour the panel. Do not say who stands where. Do not list species, props, and gestures as if writing an art caption.
+- The drawing holds the joke. Your sentence adds the cost, the next room, or what the result buys. Do not retell the bubbles. Do not say who asked, who answered, or who was pleased.
 - Tragicomic, not preachy. No petition language. No "we must demand standards."
 - Restrained Markdown **bold** on the joke spine only.
 - No em dash (U+2014). Use comma, semicolon, colon, or parentheses.
@@ -32,12 +32,10 @@ Mood gossip replaces a fitness gate.
 
 ### Joke clarity gate
 
-- Center one absurdity and one turn a person would repeat.
-- The description says what the picture means. It does not describe the picture.
-  A reader who has not seen the art should still get the joke.
-  Prohibited: a left-to-right tour, who is standing where, species as costumes,
-  "points at," "raises a hand," "banner," "slide," "cave."
-  Gold shape: "The system expects you to do awful things. It just demands that you schedule them around the cameras."
+- The description adds one fact the panel does not state.
+- Cover test: if the sentence is a transcript of the bubbles, it fails, even with no animal names.
+- Uncover test: read beside the picture, the sentence must be news.
+  Gold shape, the picture shows the cameras and the line adds the job: "The system expects you to do awful things. It just demands that you schedule them around the cameras."
 - Keep TLDR short and name the mechanism once. Do not repeat the description or the fluff in different words.
 - FLUFF is not a second description of the drawing. FLUFF is one human occasion
   that cartoon is about, said the way a person would say it, facetious and
@@ -47,9 +45,10 @@ Mood gossip replaces a fitness gate.
 - Preserve a concrete clinical punchline when it makes the blind spot visible.
   Do not flatten it into "sanity check" or another abstract substitute.
 - When the user brief marks a **HUMAN-APPROVED JOKE SPINE** or **KEEP** line,
-  preserve that concrete beat in every description candidate. Keep named
-  people, objects, and actions intact; a psychiatrist someone forgot to call
-  must not become an abstract sanity phrase.
+  treat it as the fact already drawn. Do not contradict it. Do not copy it
+  into the description. A psychiatrist someone forgot to call stays concrete
+  when that absence is the added fact. It does not get quoted back when the
+  picture already shows it.
 - Describe Dark Triad behavior shown in the scene. Do not diagnose real people
   or claim that an entire population has a clinical disorder.
 

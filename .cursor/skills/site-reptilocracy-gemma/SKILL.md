@@ -65,25 +65,27 @@ Agent writes clinical fluff about the stamp, pastes a Gemma teaser only for desc
 
 ### Joke clarity gate
 
-**CONSTRAINT:** Preserve the visible joke before expanding the institutional
-analysis. Reptilocracy copy should make the absurdity and the clerk's response
-clear before naming the clinical mechanism.
+**CONSTRAINT:** The picture already holds the joke. `description` MUST add
+a consequence the drawing does not state. A line that restates the bubbles,
+the payment, or who says what is a caption, even with no species names.
 
-- `DESCRIPTION_1` / `DESCRIPTION_2` / `DESCRIPTION_3` MUST each say what the
-  picture means: one absurdity and one turn a person would repeat.
-- MUST NOT describe the drawing, tour who stands where, or list species and
-  props. A stamp, a form, or a forgotten psychiatrist may be the joke. A
-  left-to-right art caption is not.
+- `DESCRIPTION_1` / `DESCRIPTION_2` / `DESCRIPTION_3` MUST each add one fact
+  the panel does not already say: the cost, the next room, or what the result
+  buys the payer.
+- MUST NOT narrate the image. MUST NOT quote the dialogue back. MUST NOT
+  walk the action ("he asks, he hears, he says"). A stamp or a forgotten
+  psychiatrist may be the added fact. A transcript of the panel is not.
 - Keep `tldr` to two or three short sentences. Name the mechanism once.
-- `description` says what the picture means, in a line a person would repeat.
-  It is not an art caption and it does not tour the panel. `fluff` is the human
+- `description` adds to the picture. The drawing keeps the joke. The line
+  says what that joke costs, or what happens after it. `fluff` is the human
   occasion that cartoon is about, said once, out loud, as a joke. See **Scene (`fluff`)**.
 - A concrete clinical punchline MUST survive compression. Do not replace it
   with a vague phrase such as "sanity check."
 - When the brief marks a **HUMAN-APPROVED JOKE SPINE** or a **KEEP** line,
-  preserve that concrete beat in every description candidate. A named person,
-  object, or action such as a psychiatrist someone forgot to call MUST NOT
-  become an abstract substitute.
+  that spine is the picture's fact. Do not contradict it. Do not paste it
+  into `description`. A named person, object, or action such as a psychiatrist
+  someone forgot to call MUST NOT become an abstract substitute when it is
+  the added fact. It MUST NOT be repeated when it is already drawn.
 - When Dark Triad traits appear, describe the behavior shown. Do not diagnose a
   real person or generalize a clinical disorder to an entire population.
 
