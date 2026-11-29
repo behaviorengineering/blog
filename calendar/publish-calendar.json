@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T12:54:05Z",
+  "generatedAt": "2026-11-29T14:24:30Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6325,6 +6325,35 @@
       }
     },
     {
+      "bundle": "cognitive-memetics/sayings/2026-11-30-saying-47",
+      "section": "cognitive-memetics",
+      "title": "Queda como anillo al dedo.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2026-11-30",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
       "bundle": "cognitive-memetics/cows/2026-12-02-cow-w41",
       "section": "cognitive-memetics",
       "title": "Attitude review",
@@ -6340,13 +6369,13 @@
           "status": "missing"
         },
         "linkedin": {
-          "status": "missing"
+          "status": "present"
         },
         "site-en": {
           "status": "present"
         },
         "site-es": {
-          "status": "missing"
+          "status": "present"
         },
         "substack-en": {
           "status": "missing"
@@ -6363,6 +6392,35 @@
         "Raymond"
       ],
       "planned": "2026-12-04",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2026-12-06-department-of-dumbification",
+      "section": "cognitive-memetics",
+      "title": "Department of Dumbification",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2026-12-06",
       "draft": false,
       "channels": {
         "facebook": {
@@ -6421,6 +6479,35 @@
         "Raymond"
       ],
       "planned": "2026-12-11",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2026-12-13-good",
+      "section": "cognitive-memetics",
+      "title": "Good",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2026-12-13",
       "draft": false,
       "channels": {
         "facebook": {
