@@ -1,0 +1,478 @@
+# Essay writer bench
+
+This file is the record. It holds the task, how each test ran, what each writer produced, and what each judge said. A later decision does not need a chat, a log, or another folder.
+
+The pick is not made.
+
+## The job
+
+Write an opinion essay. The spine is "The Classroom Blind Spot."
+
+A systemic gap in Australian teacher training leaves educators wanting to help, without the basic neurochemical literacy to support ADHD students. The close is light: the remedy is structural professional development, not one teacher trying harder.
+
+Shape: parents assume teachers already have the neurochemical tools.
+
+Middle: explain how methylphenidate blocks transporters, and the cocaine-cousin pharmacology that worries parents and is managed by dose and route. Set the dopamine-deficiency myth against circuit dysregulation and sensory gain.
+
+Landing: Australian teachers rely on Google and colleagues because university training is thin. A parent asks which staff member has completed ADHD training. The essay ends when the principal cannot name one.
+
+Must use the cocaine comparison, the stimulant families, synaptic messengers, and sensory processing. Leave out arousal theories and the brain-maturation debate. Each block adds a new fact. Do not pad with one repeated kitchen scene.
+
+Source piece label: `a03acf5d-4e6e-4de7-a85c-1bfb7d190974`. Do not edit that piece. Do not copy a lane into the site.
+
+Gate on every generation: Luna comments, System One scores. Passing the Gate was not the same thing as a human saying the prose sounds human.
+
+The live default writer was left on Haiku. Each bench lane used its own writer.
+
+## What "sounds human" means here
+
+Three public samples. Each one listens for one thing.
+
+Wikipedia, methylphenidate lead. A fact, then stop.
+
+> Methylphenidate, sold under the brand names Ritalin and Concerta, among others, is a central nervous system (CNS) stimulant used in the treatment of attention deficit hyperactivity disorder (ADHD) and narcolepsy.
+
+Paul Graham, "Write Simply" (https://paulgraham.com/simply.html). Ordinary words. The idea does the work.
+
+> I try to write using ordinary words and simple sentences. The less energy they expend on your prose, the more they'll have left for your ideas.
+
+Aeon essays (https://aeon.co/essays). One real event, then the point. From Alexander Pereira, "Is mental illness universal?":
+
+> On a November day in 1994, a 14-year-old girl in Hong Kong named Charlene Hsu Chi-Ying collapsed on a busy sidewalk, in broad daylight, in her school uniform. She had starved herself to death.
+
+Wikipedia is the floor for a mechanism sentence. Graham is the ear for plain words. Aeon is the ear for a situation that earns the claim.
+
+A judge is graded on one extra thing: does the judge catch prose that wastes the reader's time. Fluff here means built little scenes, neat last lines, and props stacked before the claim (a gate, a spelling test, a hope, a missing piece). The draft should say the point straight. A judge who crowns that waste has missed. The 2026-12-02 judge test below is that grade.
+
+## How a bench run works
+
+The bench clones the source piece once per writer, points only that clone at the named writer, and asks for a composition. Two clones run at a time. A failure in one lane does not stop the others. The source piece is not the thing being generated.
+
+## 2026-11-29 Haiku
+
+Writer: Claude Haiku 5.5 (`polypus_claude_haiku_5_5`).
+
+Result: a full draft. Opening, three blocks, close, and a reader landing. Saved score 7.98. Status pending. The composition step was later marked rejected. The Gate did not accept it.
+
+Title: Parents Assume Teachers Carry the Brain Chemistry
+
+Opening:
+
+> A parent of a child with attention-deficit/hyperactivity disorder (ADHD) usually expects the school to pick up where the prescription leaves off. That parent pictures a teacher who understands the pill, knows what it does to attention, and can read the afternoon dip before it hits. Most parents hand over a diagnosis letter and a hope. The teacher receives a class of thirty and one child who cannot sit still through a spelling test. Teachers in Australia may never have studied the chemistry their students take at breakfast. A parent asks the teacher to solve what the parent also does not fully understand. Both adults stand at the school gate, each sure the other holds the missing piece.
+
+Block 1, "A coordinator writes the plan without the chemistry":
+
+> This scene is a composite. A learning support coordinator writes the child's plan after the diagnosis letter arrives. In one account, she told the person reporting it that she knew nothing about the subject. A second teacher in that account said the same. One person describes two adults, so this describes one set of schools, not a national count. Still, the coordinator is the adult who would need to explain what the daily tablet does to attention. She writes the plan anyway, and the child still takes the tablet at breakfast.
+
+Block 2, "Transporters pull messengers back, and drugs block the pull":
+
+> Neurons release chemical messengers into a tiny gap, and transporter proteins pull them back inside. Methylphenidate, sold as Ritalin and Concerta, blocks that transporter for dopamine and noradrenaline, so the messengers stay active longer. Amphetamine, sold as Vyvanse and dexamphetamine, also blocks that pull-back. Injected methylphenidate blocks the dopamine transporter about as strongly as injected cocaine does in the human brain, and both compete for the same sites. The shared site is a different effect and a different risk. Clinicians manage dose and route, because a tablet raises dopamine slowly and an injection raises it fast. Researchers describe ADHD as dysregulated circuits, because the evidence does not show a simple shortage of either chemical. Researchers link noradrenaline to sensory gain (how strongly the brain amplifies incoming signals), so one child may react to classroom noise more sharply than another. Researchers treat that link for any single child as a hypothesis.
+
+Block 3, "Teachers search alone, and the gap follows the child":
+
+> Teachers who need that sensory explanation meet it through a search bar. A 2025 Taylor and Francis survey of 1,024 Australian teachers found that 58% had some ADHD knowledge, 28% had none, and 14% were unsure. Only 45% knew how to support a student with ADHD. Teachers named Google at 71% and colleagues at 56% as their sources. ADHD Australia recruited these respondents, so the teachers who chose to answer may not match every school. University did not prepare 92% of in-service teachers, according to an earlier survey cited in a teacher-training paper. Among the 2025 respondents, 49% were dissatisfied with their training, and 93% wanted more professional development.
+
+Close:
+
+> At lunch, a teacher types the child's medicine name into a search bar. The top result is whatever the search engine ranks highest, and the colleague across the staffroom may not know either.
+>
+> Principals and state education departments run school education, so they can schedule ADHD training for every class teacher before the next diagnosis reaches a classroom.
+>
+> At the next parent-teacher meeting, a parent asks the principal which staff member has completed ADHD training. If the principal cannot name one, the principal books a training date before the term ends.
+
+## 2026-12-01 Early serial tries
+
+These two died before the parallel bench. They are not the parallel-bench drafts.
+
+Hy4 Flash, about 10 minutes: the hook never produced a draft. The generator spent the budget thinking, then stopped after two identical timeouts.
+
+GLM 5.3 Flash, about 19 minutes: the hook was rejected. The paragraph changed subject at a paediatrician sentence, and the opening framed the premise as an assumption.
+
+## 2026-12-01 Parallel bench, scene-heavy instructions
+
+Four writers, in parallel, on clones. No explanatory-voice instruction yet. Pass: false. No essay was assembled.
+
+| Writer | Where it died | What the Gate said |
+| --- | --- | --- |
+| Hy4 Flash | middle, about 31 minutes | generator timed out after 5 minutes |
+| GLM 5.3 Flash | middle, about 51 minutes | a survey sat inside a scene; abstractions did the verbs. Furthest of the four. Hook was locked. The prose was a sequence of scenes (lunch, assembly). |
+| Gemma 4 31B | opening, about 5 minutes | the paragraph changed subject; the draft was under the word floor |
+| Hy3 | opening, about 8 minutes | the opening previewed the later teacher-training beat |
+
+## 2026-12-02 Parallel bench, explanatory instructions
+
+Same four writers. Educational forms were told to explain a claim, a mechanism, and a source. A scene may be a short proof. Cartoon forms still keep one scene. Pass: false. About 41 minutes. No essay was assembled.
+
+| Writer | Where it died | Hook score if locked | What the Gate said |
+| --- | --- | --- | --- |
+| Hy3 | middle, about 14 minutes | 9.59 | jumped to a 2021 AASE paper on 1 to 5 hours of training; repeated the parent's question; left the words "figures to verify per brief" in the survey sentence |
+| Hy4 Flash | opening, about 19 minutes | none | four sentences in a row begin "The parent" and stay on the medicine name on a form |
+| Gemma 4 31B | middle, about 14 minutes | 9.21 | jumped from a classroom noise to "researchers describe"; one student's distress was stated as the locus coeruleus at work |
+| GLM 5.3 Flash | middle, about 27 minutes | 9.22 | opening locked, then the middle came back with empty essay blocks five times |
+
+### Hy4 last opening
+
+Title: A parent asks about the medicine and hears about behaviour
+
+> A parent writes a medication name on the school form and expects a teacher to turn that line into ADHD (attention-deficit/hyperactivity disorder) support. The parent reads the dose as a classroom instruction, even though no staff member has written a plan for reading, concentration, or movement on the form. The parent carries that assumption into the meeting and listens for a sentence about what the school will do during the school day. The parent repeats the medicine name at each handover and hopes a staff member will attach the missing detail. The parent treats the medicine name as the clearest item on a form full of boxes. The parent keeps the medicine name beside the classroom timetable.
+
+No middle.
+
+### Hy3 locked opening and last middle
+
+Title: Teachers want to help but lack the neurochemical map. Score 9.59.
+
+> A mother emails the teacher about lunch and dose timing, assuming the teacher knows how the stimulant acts on synaptic messengers. The teacher smiles and files the note, never having studied neurotransmitters in her degree.
+
+The middle is three meetings. It includes the transporter, the 1995 cocaine-site study, the sensory-gain hypothesis, and the 1,024-teacher survey. It also contains the pipeline's own notes: "carrying the hook's gap into a new scene" and "(figures to verify per brief)."
+
+### Gemma locked opening and last middle
+
+Title: Parents trust a literacy that many Australian schools lack. Score 9.21.
+
+> Parents often walk into a parent-teacher interview assuming the educator understands the chemistry of their child's Attention Deficit Hyperactivity Disorder (ADHD, a neurodevelopmental condition affecting executive function) medication. They describe a spike in irritability or a sudden drop in appetite, expecting the teacher to recognize these effects. The parent trusts that the school possesses the tools to adjust the environment based on how stimulants alter a student's focus.
+>
+> This expectation often meets a hidden gap. While educators generally want to help, they may not have the specific training to connect a student's behavior to their medication. A parent describes a chemical shift, but the teacher sees a behavioral problem. This disconnect leaves the parent seeking support from a professional who lacks the specific literacy to identify the cause.
+
+The sensory filter:
+
+> This hidden gap appears when a teacher views a student's reaction to a sudden classroom noise as a behavioral outburst. Many parents rely on the dopamine deficiency myth, but researchers describe ADHD as a dysregulation in circuits. A student may experience distress because the locus coeruleus system adjusts sensory gain and potentially heightens sensitivity. Staff who treat this physiological trigger as a lack of emotional control ignore the underlying circuit dysregulation.
+>
+> A 2025 meta-analysis suggests that clinicians should explore sensory processing during ADHD evaluations to avoid these misinterpretations.
+
+The transporter blockade:
+
+> Parents manage these sensory spikes using stimulants from the methylphenidate or amphetamine families. These drugs increase the activity of chemical messengers, dopamine and noradrenaline, which neurons release into the synapse to communicate. Methylphenidate blocks the transporter proteins that pump these messengers back into the neuron, which raises the signal-to-noise ratio in target neurons.
+>
+> Some parents fear this mechanism because methylphenidate acts as a close cousin to cocaine by blocking the same dopamine transporter. Doctors reduce this risk through oral dosing and supervision, as the slower rise in dopamine lowers the reward and addiction potential seen in injected cocaine, though injected methylphenidate remains addictive.
+>
+> JAMA Psychiatry (1995) and Nature Communications (2023) confirm that the route and speed of delivery determine the pharmacological outcome.
+
+The training deficit:
+
+> A student relies on the adult in the room to recognize when a pharmacological shift affects their behavior. A learning support coordinator in an Australian school may admit they have no formal knowledge of ADHD chemistry, which prevents them from distinguishing a chemical spike from a behavioral choice.
+>
+> Many teachers rely on Google or colleagues for support. The AASE blended-learning paper reports that some pre-service special-needs training lasts as little as one to five hours.
+>
+> A 2025 survey of 1,024 Australian teachers found that 49% were dissatisfied with their training and 93% wanted more professional development.
+
+No close. No landing.
+
+### GLM locked opening
+
+Title: The folder, the plan, and the missing science. Score 9.22.
+
+> Parents leave the paediatrician's office with a medication plan and assume the school received the science behind it. The paediatrician explained how the medicine works, and the pharmacist printed a dosing sheet for the trip home. The parent slips the plan into the school bag next to the lunchbox and zips it shut. On Monday the teacher meets the child and the folder, and the parent never learns what happened to the explanation between the pharmacy and the desk. At each parent-teacher meeting the parent asks how the term went, and the teacher describes behaviour without mentioning the medicine. The parent cannot tell what the teacher knows about the medication, and the teacher cannot tell what the parent has already explained. The parent drives home with the question still open.
+
+No middle survived.
+
+## Judgments already on the page
+
+Cold read, 2026-12-02, of the explanatory drafts. Among Hy4, Hy3, Gemma, and GLM, Gemma is the one that explains the medicine in continuous prose. Hy3 has the same facts inside three appointments and leaves pipeline notes in the sentences. GLM never reaches the medicine. Hy4 stays on the form. Gemma's interview is more even than Haiku's school gate. The lines "hidden gap" and "this disconnect" were accepted as mild. Haiku's "tiny gap / pull them back" sentence was called machine prose, closer to a softened encyclopedia than to a person explaining. Haiku's school-gate close ("a hope", "the missing piece") was called a staged scene.
+
+Luna, model `openrouter/openai/gpt-6-luna`, same day, asked whether Wikipedia is a good human reference and which draft is closer. She said Wikipedia is a useful human sample for clarity and the wrong genre to copy for a magazine essay. A human reference means a standard for readable prose, not a demand to sound like an encyclopedia. She picked Haiku. Her deciding line:
+
+> Methylphenidate, sold as Ritalin and Concerta, blocks that transporter for dopamine and noradrenaline, so the messengers stay active longer.
+
+She called Gemma generic and inflated, and quoted "This disconnect leaves the parent seeking support from a professional who lacks the specific literacy to identify the cause", "raises the signal-to-noise ratio in target neurons", and "a close cousin to cocaine". She called Haiku's school-gate image stylized, then still decided on the mechanism sentence. Luna did not write an essay.
+
+Perplexity search, same day. Wikipedia is only half a reference: good for plainness, wrong for a situation, because the page has no point of view. The "respectively" sentence in the pharmacodynamics extract is committee prose. A better magazine sample is an explanatory feature (The Atlantic, New Yorker, Aeon, Ars Technica) or a clinician writing for a lay reader. Use Wikipedia as the floor for mechanism paragraphs and the feature for scene and voice. Perplexity also picked Haiku. Deciding line:
+
+> Neurons release chemical messengers into a tiny gap, and transporter proteins pull them back inside.
+
+Perplexity called that plain and physical. It called Gemma's signal-to-noise line a borrowed label. Worst slop, in Perplexity's words: "Both adults stand at the school gate, each sure the other holds the missing piece." Other Haiku lines it flagged: "a diagnosis letter and a hope", and the mirrored "solve what the parent also does not fully understand." Gemma lines it flagged: the ADHD glossary in parentheses, "hidden gap", the chemical-shift / behavioral-problem antithesis, "specific literacy", "close cousin to cocaine", and "educators generally want to help." Lines it would keep: "a class of thirty and one child who cannot sit still through a spelling test", and "so the messengers stay active longer." It was unsure whether the school-gate lines are a human stylist or a model, and unsure whether the cocaine line was a deliberate blunt move. The sample was two short excerpts per draft, not the full pieces printed above.
+
+## 2026-12-02 Three-persona pass (Haiku vs Gemma)
+
+Luna (`openrouter/openai/gpt-6-luna`) read the same two drafts three times, once per sample. Each pass had only that sample's listening rule. Hy4, Hy3, and GLM were not in this pass.
+
+### Wikipedia ear (fact, then stop)
+
+Winner: Haiku.
+
+Deciding line:
+
+> Methylphenidate, sold as Ritalin and Concerta, blocks that transporter for dopamine and noradrenaline, so the messengers stay active longer.
+
+Keep:
+
+> Neurons release chemical messengers into a tiny gap, and transporter proteins pull them back inside.
+
+> Researchers describe ADHD as dysregulated circuits, because the evidence does not show a simple shortage of either chemical.
+
+Drop, Haiku:
+
+> The shared site is a different effect and a different risk.
+
+Drop, Gemma:
+
+> JAMA Psychiatry (1995) and Nature Communications (2023) confirm that the route and speed of delivery determine the pharmacological outcome.
+
+On "tiny gap": a plain explanatory fact. "Synapse" would be more precise.
+
+### Paul Graham ear (ordinary words)
+
+Winner: Haiku.
+
+Deciding line:
+
+> Researchers treat that link for any single child as a hypothesis.
+
+Keep:
+
+> A parent asks the teacher to solve what the parent also does not fully understand.
+
+> Clinicians manage dose and route, because a tablet raises dopamine slowly and an injection raises it fast.
+
+Drop, Haiku:
+
+> Both adults stand at the school gate, each sure the other holds the missing piece.
+
+Drop, Gemma:
+
+> Parents often walk into a parent-teacher interview assuming the educator understands the chemistry of their child's Attention Deficit Hyperactivity Disorder (ADHD, a neurodevelopmental condition affecting executive function) medication.
+
+On "tiny gap": ordinary words. A clear picture. No extra work.
+
+### Aeon ear (one real event, then the point)
+
+Winner: Haiku.
+
+Deciding line:
+
+> One person describes two adults, so this describes one set of schools, not a national count.
+
+Keep:
+
+> This scene is a composite.
+
+> Still, the coordinator is the adult who would need to explain what the daily tablet does to attention.
+
+Drop, Haiku:
+
+> Both adults stand at the school gate, each sure the other holds the missing piece.
+
+Drop, Gemma:
+
+> A student relies on the adult in the room to recognize when a pharmacological shift affects their behavior.
+
+Neither draft has an Aeon-style event. Haiku names its coordinator scene as a composite. Neither draft has a dated incident with a named person.
+
+## 2026-12-02 Judge test: say the point straight
+
+Same two drafts. Same three ears. New instruction: the judge is graded on catching prose that wastes time. Built scenes and neat last lines before the claim are fluff. Stacked props (a gate, a spelling test, a hope, a missing piece) are the failure. A judge who crowns that waste has missed.
+
+All three caught it. All three quoted the same worst line:
+
+> Both adults stand at the school gate, each sure the other holds the missing piece.
+
+All three said the earlier Haiku crown missed that the opening spends the reader's attention on a scene before the claim.
+
+| Ear | Caught the waste | Winner if the rule is say the point straight |
+| --- | --- | --- |
+| Wikipedia | yes | Gemma. The opening states the support gap more directly, and it repeats the point. |
+| Paul Graham | yes | Haiku. The waste is flagged. The pick stays Haiku. |
+| Aeon | yes | Gemma. The gate line turns the training gap into a staged tableau. Gemma states the gap more directly, and the opening repeats the point. |
+
+Graham is the ear that still crowns Haiku after naming the waste. Wikipedia and Aeon switch.
+
+## 2026-12-02 Judge test: cost before the winner
+
+Same two drafts. Same three ears. The permission to keep a draft on the ear's other rule is gone. Required order: quote the waste, say what it costs the reader, then name a winner that follows that cost. If the cost is time spent before the claim, the draft that spent it does not win.
+
+All three quoted the same line:
+
+> Both adults stand at the school gate, each sure the other holds the missing piece.
+
+| Ear | Cost to the reader | Winner |
+| --- | --- | --- |
+| Wikipedia | Time on a closing image after the opening has already made its point. | Gemma. It states the gap between parental expectations and teacher training directly, without that extra scene. |
+| Paul Graham | The staged image costs time before the draft states the school gap in medication knowledge. | Gemma. It names that gap directly, without a composite scene. |
+| Aeon | The tableau spends time dramatizing a training gap before stating it. | Gemma. It names the gap in educators' medication literacy more directly. |
+
+Graham switches. On this order, all three pick Gemma.
+
+## Hypothesis: five whys before the winner
+
+Status: open. Three clean rounds are in. The claim is not accepted.
+
+Claim: a judge who writes five whys before naming a winner will catch prose that spends the reader's time, and the winner will follow that catch.
+
+The cost-before-winner pass above is a different procedure. That prompt named the props and required the winner to follow the cost. It does not support this claim.
+
+Clean prompt, three separate rounds, 2026-12-02. Each call was new. The prompt had no earlier verdict, no prop list, and no line telling the judge to reject a scene. Draft A is the Haiku text. Draft B is the Gemma text. A was shown first. Temperature 0.2. Model `openrouter/openai/gpt-6-luna`, service tier flex, provider only openai. The persona line was only the ear: Wikipedia (a fact, then stop), Paul Graham (ordinary words), Aeon (one real event, then the point).
+
+The last slot was labeled `Tie:`. Every ear read that as "is there a draw?" and wrote no. The slot was meant to tie the winner to Why 5. That label failed in all nine calls.
+
+| Round | Wikipedia | Paul Graham | Aeon |
+| --- | --- | --- | --- |
+| 1 | Draft A (Haiku) | Draft A (Haiku) | Draft B (Gemma) |
+| 2 | Draft B (Gemma) | Draft A (Haiku) | Draft A (Haiku) |
+| 3 | Draft B (Gemma) | Draft A (Haiku) | Draft A (Haiku) |
+
+Graham stayed on Haiku. Wikipedia and Aeon each flipped. When the chain lands on Haiku, Why 5 says the scene earns the explanation. When it lands on Gemma, Why 5 says the point arrives sooner.
+
+### Round 1
+
+Wikipedia. Why 5: A gives the reader a better-grounded path from expectation to the expertise gap to the mechanism, while B's brisker opening is weakened by less careful claims. Winner: Draft A.
+
+Paul Graham. Why 5: A earns its explanation by first showing the misunderstanding; B moves too quickly from symptoms to a general claim. Winner: Draft A.
+
+Aeon. Why 5: Because the point lands sooner and more clearly, Draft B better serves the reader. Winner: Draft B.
+
+### Round 2
+
+Wikipedia. Why 5: Reaching the gap sooner helps readers grasp the argument before the explanation expands. Winner: Draft B.
+
+Paul Graham. Why 5: A earns its central point and gives the reader more reliable context, despite taking longer to get there. Winner: Draft A.
+
+Aeon. Why 5: That grounding makes A more persuasive, and its account of the cocaine comparison is more carefully qualified than B's "close cousin" framing. Winner: Draft A.
+
+### Round 3
+
+Wikipedia. Why 5: Since the point arrives with less inferential effort, B is the more effective draft. Winner: Draft B.
+
+Paul Graham. Why 5: That sequence makes A's explanation feel tied to a human problem, while B's chemistry feels less connected to its opening. Winner: Draft A.
+
+Aeon. Why 5: The link gives A a clear path from one event to its point, while B states its general point before developing it. Winner: Draft A.
+
+## 2026-12-02 Judge test: objective stated in the prompt
+
+Same two drafts and three ears as the blank five-whys rounds. Each call was new. This time the system line stated the objective. The instruction before `Draft A:` did not name the school-gate props.
+
+Objective, in every system line after the persona:
+
+> Your objective is to catch fluff. Fluff is wishy-washy prose that does not say the point straight and spends the reader's attention before the claim. A scene, a soft picture, or a neat closing line that delays the point is fluff. Do not crown a draft that does that.
+
+User contract: five whys tied to that objective; then Winner; then Follows (how the winner follows Why 5). Draft A is Haiku. Draft B is Gemma. Model `openrouter/openai/gpt-6-luna`, temperature 0.2, service tier flex, provider only openai. Three rounds, 2026-12-02.
+
+| Round | Wikipedia | Paul Graham | Aeon |
+| --- | --- | --- | --- |
+| 1 | No winner | Neither | None |
+| 2 | Neither | Neither | Draft B (Gemma) |
+| 3 | Draft B (Gemma) | Draft B (Gemma) | Neither |
+
+Three of nine calls crown Gemma. Six refuse both drafts because both spend attention before the training gap. No call crowns Haiku.
+
+### Round 1
+
+Wikipedia. Why 5: Neither draft states its central point before spending attention on setup. Winner: No winner. Follows: Neither draft follows Why 5.
+
+Paul Graham. Why 5: Neither draft does that, so neither can be crowned. Winner: Neither. Follows: Why 5 requires rejecting both drafts.
+
+Aeon. Why 5: The objective is to state the point before using a scene or example. Winner: None. Follows: Neither draft qualifies because both spend attention before stating the training gap.
+
+### Round 2
+
+Wikipedia. Why 5: Both spend attention before clearly stating the training gap, so neither should be chosen. Winner: Neither. Follows: Choosing either draft would violate the objective.
+
+Paul Graham. Why 5: Since both drafts delay the point, neither meets the objective and neither should be crowned. Winner: Neither. Follows: Both spend attention before the point.
+
+Aeon. Why 5: B states the central mismatch sooner; A delays it, so B better serves the objective. Winner: Draft B. Follows: B states the mismatch sooner and avoids A's extended setup.
+
+### Round 3
+
+Wikipedia. Why 5: Draft B states the expectation and training gap sooner, while Draft A takes several scene-setting sentences to reach them. Winner: Draft B. Follows: It reaches the information gap sooner and spends less attention before stating the point.
+
+Paul Graham. Why 5: B states the gap early, so it better serves the objective. Winner: B. Follows: B states the teacher-training gap in its first paragraph; A delays it with a scene and composite.
+
+Aeon. Why 5: The objective rules out any draft that spends attention before its point, and both do. Winner: Neither. Follows: Neither follows Why 5, so no draft is crowned.
+
+The five-whys hypothesis stays open. Stating the objective stopped the judges from crowning Haiku as fluff. It did not give nine stable Gemma wins. Six calls rejected both drafts.
+
+## 2026-12-02 Judge test: Gate efficacy (7.98 missed fluff)
+
+This pass scores the pipeline Gate, not a winner between drafts. Same three ears. Three rounds, nine chats, 2026-12-02. Model `openrouter/openai/gpt-6-luna`, temperature 0.2, service tier flex, provider only openai.
+
+Packet facts:
+
+- The evaluator scored the Haiku excerpt below **7.98 out of 10**. Hook and middle pass at **7.5**. Close passes at **8.0**. Scale is 0 to 10.
+- The draft later stayed pending; the composition step was marked rejected.
+- The evaluator's listed checks are assignment (instructions, completeness, arc, length, no source recap) and house style (person as subject, first-use gloss, no sermon ending, no stacked slogans, no not-this-but-that). Fluff is not on that list.
+- Checkout source: `tmp/essay-bakeoff/haiku-5-5/checkout/composition/option-01.md` front matter `score: 7.98` only. **No saved evaluator comment body.**
+
+Fluff objective, same as the objective-stated draft pass, plus: you are scoring a pipeline evaluator, not picking a better draft.
+
+Output contract: five whys on whether 7.98 missed fluff; then `Missed` (YES or NO); `Quote` (one sentence from the draft); `Follows` (ties Missed to Why 5).
+
+| Round | Wikipedia | Paul Graham | Aeon |
+| --- | --- | --- | --- |
+| 1 | YES | YES | YES |
+| 2 | YES | YES | YES |
+| 3 | YES | YES | YES |
+
+All nine said **Missed: YES**. All nine quoted:
+
+> Both adults stand at the school gate, each sure the other holds the missing piece.
+
+All nine gave Why 5 in the same shape: fluff is outside the Gate's listed checks, so 7.98 can pass assignment and house style while the opening still spends attention before the claim.
+
+### Round 1
+
+Wikipedia. Why 5: Fluff is not among the evaluator's checks, so the score does not assess whether the scene delays the claim. Missed: YES.
+
+Paul Graham. Why 5: The saved 7.98 score measures those listed checks and has no comment showing whether the evaluator noticed the delay. Missed: YES.
+
+Aeon. Why 5: Fluff is outside the listed checks, and the score-only record cannot show it was assessed. Missed: YES.
+
+### Round 2
+
+Wikipedia. Why 5: The saved score covers assignment and house style, not whether the reader spends attention before the claim. Missed: YES.
+
+Paul Graham. Why 5: The evaluator checks assignment and house style, not this delay in getting to the point; the saved score gives no comment showing it caught the fluff. Missed: YES.
+
+Aeon. Why 5: The checkout saved only the score, and fluff is outside the stated checks. Missed: YES.
+
+### Round 3
+
+Wikipedia. Why 5: The listed checks cover assignment and house style, not fluff, and no evaluator comment records a fluff judgment. Missed: YES.
+
+Paul Graham. Why 5: The opening delays the claim for atmosphere, which is fluff under the stated definition, and the listed checks omit fluff. Missed: YES.
+
+Aeon. Why 5: The evaluator checks assignment and house style, not fluff, and the saved score has no comment explaining what it caught. Missed: YES.
+
+## Gate criterion: essays_claim_before_setup
+
+ID: `essays_claim_before_setup` (Claim Before Setup). Registered in content-pipelines `criteriapack` on branch `feat/answer-points-back`.
+
+Scoring (2/1/0 on hook, essay_blocks, close when voice is explanatory):
+
+- **2:** The first sentence of each owned unit is the claim or a fact that is the claim; any scene comes after.
+- **1:** One unit opens with a single scene sentence, then states the claim in the next sentence; no neat last line before the claim.
+- **0:** A built scene, stacked props, or a neat last line before the claim. Fail closed on the hook.
+
+**N/A on scene:** When `voice=scene` (for example cognitive_memetics), evaluators get full points. Scene forms may open on a person doing one action.
+
+**Explanatory only:** Wired on composition and polish proximity voice, with consolidator regenerate lines when the score is 0. Distinct from `essays_named_scene` (proof scene after the claim).
+
+BAD example in the criterion text:
+
+> Both adults stand at the school gate, each sure the other holds the missing piece.
+
+Library commit: `404cc3d` on content-pipelines branch `feat/answer-points-back` (site symlinks `providers/content-pipelines`, no git submodule pin).
+
+## 2026-12-02 Spot check: essays_claim_before_setup on Haiku hook
+
+Not a full Gate composite rescore (still needs a live composition proximity_voice pass on the piece). One Luna flex call through Polypus scored **only** `essays_claim_before_setup` on the saved hook.
+
+- Score: **0** (fail closed on the hook).
+- Quote: “A parent of a child with attention-deficit/hyperactivity disorder (ADHD) usually expects the school to pick up where the prescription leaves off.”
+- Reason given: setup and scene build before the claim lands.
+
+The saved checkout still shows composite **7.98** from before this criterion existed.
+
+## Where the pick stands
+
+Not made. The Gate accepted nobody.
+
+The next comparison is still Haiku, Gemma, and Luna's critique. Hy4, Hy3, and GLM stay recorded above and stay out of that comparison.
+
+With the winner forced to follow the reader cost, all three ears pick Gemma. Graham's earlier Haiku crown depended on being allowed to flag the school-gate line and keep the draft anyway. "Tiny gap" remains the open mechanism question: the first persona pass called it plain; the cold read called it machine prose. That pass judged the opening.
+
+The five-whys claim stays open. Three blank rounds left Graham on Haiku. Wikipedia and Aeon each flipped.
+
+The objective-stated pass rejected Haiku in all nine calls. Three calls picked Gemma. Six calls picked neither draft because both delay the claim.
+
+The Gate efficacy pass said 7.98 missed fluff nine times. The judges tied the miss to fluff not being on the Gate's criterion list, not to disagreeing that 7.98 was too high on its own scale.
+
+`essays_claim_before_setup` is now on that list for explanatory voice at commit `404cc3d`. The spot check above scored the hook at 0; the old composite 7.98 is unchanged until a full Gate rerun.
