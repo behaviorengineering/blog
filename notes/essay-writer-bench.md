@@ -461,6 +461,24 @@ Not a full Gate composite rescore (still needs a live composition proximity_voic
 
 The saved checkout still shows composite **7.98** from before this criterion existed.
 
+## 2026-12-02 Live Gate: proximity_voice JEV on the Haiku hook
+
+Ran the real composition score backend (System One / JEV), not Luna chat, on the frozen hook only. Did not generate a new draft. Did not edit piece `a03acf5d-4e6e-4de7-a85c-1bfb7d190974`.
+
+Command: `JEV_INTEGRATION=1 ESSAYS_CLAIM_BEFORE_SETUP_DRAFT=tmp/essay-bakeoff/haiku-5-5/claim-before-setup-draft.json go test ./internal/pipelines/essays/services/composition/ -run TestLiveClaimBeforeSetup_hookVoiceJEV`
+
+Result: two calls, both in the middle band. First `essays_claim_before_setup` = **1.08**. Repeat = **1.05**. Other voice scores sat between about 1.50 and 1.91.
+
+What that means: the check is live, and System One did not fail closed. It used the middle band (one scene sentence, then the claim). The hook actually spends several setup sentences before the training-gap claim, so the Luna spot check (0) and this JEV score (1.08) disagree.
+
+The saved **7.98** is an assembly composite. Assembly does not include `essays_claim_before_setup`, so that number would not move even if JEV had scored 0 here.
+
+## 2026-12-02 Tighten: 0-band so a built scene cannot score 1
+
+System One had used the 1-point band on the Haiku hook. The 1-point rule now requires the claim as sentence 2 after one short scene sentence. Two or more setup sentences is 0, not 1. That fail map is on the proximity-voice JEV score prompt (score runs before feedback).
+
+Re-ran the same frozen hook. `essays_claim_before_setup` = **0.28** (was 1.08 / 1.05). Below the 1.0 Gate cutoff, so this opening now fails.
+
 ## Where the pick stands
 
 Not made. The Gate accepted nobody.
@@ -475,4 +493,4 @@ The objective-stated pass rejected Haiku in all nine calls. Three calls picked G
 
 The Gate efficacy pass said 7.98 missed fluff nine times. The judges tied the miss to fluff not being on the Gate's criterion list, not to disagreeing that 7.98 was too high on its own scale.
 
-`essays_claim_before_setup` is now on that list for explanatory voice at commit `404cc3d`. The spot check above scored the hook at 0; the old composite 7.98 is unchanged until a full Gate rerun.
+`essays_claim_before_setup` is now on that list for explanatory voice. After tightening the 0-band, live System One JEV scored the Haiku hook at 0.28 (fail). The old composite 7.98 is still an assembly score and still would not include this check.
