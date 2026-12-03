@@ -479,9 +479,36 @@ System One had used the 1-point band on the Haiku hook. The 1-point rule now req
 
 Re-ran the same frozen hook. `essays_claim_before_setup` = **0.28** (was 1.08 / 1.05). Below the 1.0 Gate cutoff, so this opening now fails.
 
+## 2026-12-04 Writer bench: Haiku and Gemma after landing #75
+
+Ran `pipelines essays bench writers` on clones of source `a03acf5d-4e6e-4de7-a85c-1bfb7d190974`. Did not edit that piece. Pipelines tip `ee07da3` (landing takeaways must not recap the locked close). `--content-form opinion_essay`. Writers: `polypus_claude_haiku_5_5` and `polypus_gemma_4_31b`, two lanes at once. Scorecard: content-pipelines `tmp/bench/essays-writers-2026-12-04.json`.
+
+Pass: false. Both locked a hook on attempt 1, then died in conundrum at score 4.0 after 3 generate attempts and 2 compensate attempts. Close and landing did not run. `#75` never got a chance to matter.
+
+| Writer | Clone | Hook | Middle | Time |
+| --- | --- | --- | --- | --- |
+| Haiku | `823dcfd8-30cf-4013-9d55-ed6f3f739a31` | 8.8, attempt 1 | fail | 9.1 min |
+| Gemma | `5d5ca899-e206-422d-907d-88199005ade0` | 8.7, attempt 1 | fail | 9.3 min |
+
+Both retries kept `essays_transition_smoothness`: a new sentence starts a new subject (clinicians / transporters) without carrying a content word of five letters or more from the sentence before. That is `StitchFeedbackExplanatory` in `voicecheck/stitch.go`. Explanatory voice already allows a survey after a person. It still fails two subject jumps in one paragraph.
+
+Haiku also took roster cadence (`Teachers fill the gap with search results and colleagues' advice`) and an unsupported Block 1 claim (the coordinator as "first reader"). Gemma also took meta-discourse (`The AASE paper highlights this gap`) and a short word band (404 words, need 440 before the close).
+
+Haiku hook, first attempt:
+
+> Parents leave the diagnosis appointment with a letter, a prescription, and one quiet assumption. Their child's teacher will know what to do with this.
+
+Gemma hook, first attempt:
+
+> Parents often hand over a diagnosis and a prescription with the assumption that the classroom teacher understands the chemistry at play.
+
+The check is doing the job the tests already name. `TestStitchFeedback_scienceParagraphChangesSubject` expects a fail when a school sentence jumps to clinicians with no shared content word. `TestStitchFeedback_stitchedSciencePasses` shows the pass: keep "methylphenidate" / "pumps" across the joint. The writers did not stitch.
+
 ## Where the pick stands
 
 Not made. The Gate accepted nobody.
+
+The 2026-12-04 live bench locked hooks on Haiku and Gemma, then both died in the middle on the same stitch check. Landing was not reached.
 
 The next comparison is still Haiku, Gemma, and Luna's critique. Hy4, Hy3, and GLM stay recorded above and stay out of that comparison.
 
@@ -494,3 +521,5 @@ The objective-stated pass rejected Haiku in all nine calls. Three calls picked G
 The Gate efficacy pass said 7.98 missed fluff nine times. The judges tied the miss to fluff not being on the Gate's criterion list, not to disagreeing that 7.98 was too high on its own scale.
 
 `essays_claim_before_setup` is now on that list for explanatory voice. After tightening the 0-band, live System One JEV scored the Haiku hook at 0.28 (fail). The old composite 7.98 is still an assembly score and still would not include this check.
+
+The 2026-12-04 composition run did not die on that hook check. Both writers passed hook, then failed `essays_transition_smoothness` on the middle.
