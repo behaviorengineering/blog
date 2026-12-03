@@ -6,13 +6,14 @@ default: essay_argument
 # Applies to every form (prepended to form guide / criteria_notes).
 shared_guide: |
   Shared voice (all content_form values):
-  - Train-ride / commute read: short-to-medium sentences, concrete scenes, plain words. Talk to one person on the train, not a seminar or journal.
+  - Educational forms (essay_argument, opinion_essay, claims, video) inform a capable reader: the claim, the mechanism, and the source. A scene is at most one or two sentences of proof. Do not plot a cast, a clock, or a next episode.
+  - cognitive_memetics keeps one concrete scene. Do not apply that scene rule to the educational forms.
   - WEAK: "The foundational history of X rests on a skewed sample." / "This historical oversight turned a subset into a universal definition." / "systemic blind spot" / "diagnostic architecture" / "codified a narrow definition"
-  - STRONG: Name the scene (classroom, toy, exhaustion); keep jargon only when naming a real construct, then gloss it in the same breath.
+  - STRONG: Name the mechanism and the source. Keep jargon only when naming a real construct, then gloss it in the same breath.
   - Prefer concrete nouns and verbs over stacked abstractions. No manifesto "we must rebuild the framework" closes unless the form asks for a policy landing.
   - Ban abstract social metonymy (e.g. "the room freezes", "read the room", "lie to the room"). Name the actual people, bystanders, colleagues, or environment. Literal physical rooms ("the furniture in the room") are allowed.
   - Ban staccato aphorism stacks: do not write three or more short, equal-length declarative sentences in a row (AI austerity). Vary sentence lengths so the prose breathes like a human speaking.
-  - Composition stays on this shared commute voice. Do not imitate a section narrator during composition.
+  - Composition stays on the form voice (explanatory for educational forms, scene for cognitive_memetics). Do not imitate a section narrator during composition.
   - Polish applies one file from data/voices/ when polish_focus names its id (patient-narrator, lean-realist, cognitive-pragmatist). Until then, leave the section voice off.
 
   Reader landing (after the diagnostic close; all essay and video forms):
@@ -24,8 +25,9 @@ shared_guide: |
   - Do not present a prefilled question as if research already ran. Do not invent paper URLs or thread links.
 
 shared_criteria_notes: |
-  Voice must pass a commute test: readable on a train, not an academic paper. Fail lecture cadence, stacked abstractions, seminar diction, abstract social metonymy ("the room" as a stand-in for a group or audience), and staccato aphorism stacks (three or more clipped declarative sentences in a row).
-  Composition: score the commute test and proximity rules. Do not fail a composition for missing a section voice.
+  Educational forms inform a capable reader. Fail a plotted cast, a clock, or a next episode used to carry the next fact. Fail lecture cadence, stacked abstractions, seminar diction, abstract social metonymy ("the room" as a stand-in for a group or audience), and staccato aphorism stacks (three or more clipped declarative sentences in a row).
+  cognitive_memetics still wants one concrete scene. Do not fail an educational form for leaving that scene.
+  Composition: score the form voice and proximity rules. Do not fail a composition for missing a section voice.
   Polish: when polish_focus names a data/voices profile, also fail banned phrases and missing required verbs from that profile.
   Reader landing: fail empty why_it_matters, takeaway restacks of the close, invented source/thread URLs, or missing explore questions when notes support follow-up.
 
@@ -35,11 +37,13 @@ forms:
     guide: |
       content_form=essay_argument (default thesis essay):
       - Job: stanceful 600–800 word essay on a durable theme from the notes.
-      - Follow the selected reader journey; examples as evidence for a pattern.
+      - Follow the selected reader journey. Explain the claim with the mechanism and the source. A scene is a short proof, not a chapter.
       - Close with a concrete author landing (fork / diagnostic question).
       - Then emit reader_landing (why_it_matters + takeaways + explore) after that landing.
       - No required Hugo bands.
     required_bands: []
+    composition:
+      voice: explanatory
 
   video:
     label: Video pick (TL;DW)
@@ -56,7 +60,7 @@ forms:
       - CHAPTER_GUIDE (when present, usually polish/export or notes): timestamp jump map with plain chapter labels for landing in the talk. Not novelty slogans; not a second teaser list.
       - After Close / TLDW landing, emit reader_landing the same way as essay_argument (why it matters, takeaways, explore questions).
       - Spine/arc: thesis-capable through-line; novelty is a DESCRIPTION / Unknown-yet job, not the spine engine.
-      - Audience cue (x-minds / mixed-wiring): parents and late-discovery readers; still obey shared commute voice.
+      - Audience cue (x-minds / mixed-wiring): parents and late-discovery readers. Explain the claim. Do not plot a cast.
       - Proximity pillars (generator contract; evaluators enforce the same ideas):
         1) No meta-discourse: stay inside the argument.
            WEAK: "This reveals the core tension." / "Here we see why that matters."
@@ -73,6 +77,8 @@ forms:
            STRONG: Last proof hands off into a sharp insight, then one diagnostic question. No concession paragraph.
     required_bands: [DESCRIPTION, SOWHAT, TLDW]
     optional_bands: [CHAPTER_GUIDE]
+    composition:
+      voice: explanatory
     criteria_notes: |
       Friction/opposition acknowledgment is optional; do not invent critics.
       Novelty belongs in DESCRIPTION (Gate: Unknown yet); TLDW is thesis-first (Gate: Hook + blocks + Close); CHAPTER_GUIDE orients with timestamps when present.
@@ -86,8 +92,11 @@ forms:
       - Emit bands: CLAIM, THOUGHTS, GROUNDING.
       - CLAIM = plain-language assertion (list-card cold-read).
       - THOUGHTS = essay body; GROUNDING = short support + Source line shape.
+      - THOUGHTS explains the claim with the mechanism and the source. Do not turn the support into a plotted afternoon.
       - After the Thoughts landing, emit reader_landing (why_it_matters + takeaways + explore) for Hugo Dig deeper.
     required_bands: [CLAIM, THOUGHTS, GROUNDING]
+    composition:
+      voice: explanatory
 
   cognitive_memetics:
     label: Cognitive-Memetics
@@ -106,6 +115,7 @@ forms:
       require_reader_landing: false
       middle_shape: publish_bands
       enforce_word_band: false
+      voice: scene
 
   opinion_essay:
     label: Opinion essay
@@ -113,7 +123,7 @@ forms:
     guide: |
       content_form=opinion_essay (Hugo type opinion):
       - Job: stanceful 600–800 word essay with a clear authorial position (not Claim/Grounding bands).
-      - Follow the selected reader journey; concrete scenes and examples as evidence for a pattern.
+      - Follow the selected reader journey. Explain the position with the mechanism and the source. A scene is a short proof, not a chapter.
       - Close with a concrete author landing (fork / diagnostic question).
       - Then emit reader_landing (why_it_matters + takeaways + explore) after that landing.
       - Hugo export: type opinion; description = editorial position; body = essay; grounding optional.
@@ -123,3 +133,4 @@ forms:
       require_reader_landing: true
       middle_shape: three_essay_blocks
       enforce_word_band: true
+      voice: explanatory

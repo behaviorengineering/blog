@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:24:30Z",
+  "generatedAt": "2026-12-03T07:49:21Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6425,6 +6425,35 @@
       "channels": {
         "facebook": {
           "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/sayings/2026-12-07-saying-48",
+      "section": "cognitive-memetics",
+      "title": "A caballo regalado no se le ve colmillo.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2026-12-07",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "present"
         },
         "linkedin": {
           "status": "present"
