@@ -111,7 +111,8 @@ repair_serve_modules() {
   local preview="$1"
   repair_go_module_dir "$preview" "./cmd/..."
   repair_go_module_dir "$preview/providers/content-pipelines-mcp" "./cmd/content-pipelines-mcp"
-  repair_go_module_dir "$preview/providers/content-pipelines" "./cmd"
+  # ./cmd is a directory; go build ./cmd writes a binary named cmd and fails.
+  repair_go_module_dir "$preview/providers/content-pipelines" "./cmd/..."
 }
 
 resolve_auto_conflicts() {
