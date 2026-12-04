@@ -28,18 +28,18 @@ reader_landing:
     - "Australian teachers asked for more professional development on ADHD: **93 percent** of 1,024 survey respondents said so in 2025."
     - "Researchers at **WashU Medicine** linked **sensory over-responsivity** to anxiety and autistic traits in a 2026 analysis of children aged 6 to 18."
   explore:
-    - type: perplexity_query
+    - type: perplexity_thread
       label: "School support vs medication"
       hook: "Australian guidelines may prioritize classroom interventions over medication for children in their earliest school years."
-      query: "What do Australian guidelines say about school support before medication for children aged 5 to 7 with ADHD?"
-    - type: perplexity_query
+      url: "https://www.perplexity.ai/search/15ed3e72-b28e-49a3-a2d7-5799abb60d24"
+    - type: perplexity_thread
       label: "Preschool ADHD medication rates"
       hook: "A surprising number of Australian preschoolers receive medication before behavioral therapy is even attempted."
-      query: "How often are Australian preschoolers prescribed ADHD medication before behaviour therapy has been tried?"
-    - type: perplexity_query
+      url: "https://www.perplexity.ai/search/60d2d773-b118-41ec-a609-bc5686468047"
+    - type: perplexity_thread
       label: "Teacher training effectiveness"
       hook: "Professional development courses might not actually change how teachers manage ADHD in the classroom."
-      query: "Do ADHD professional development courses for Australian teachers change classroom practice for students with ADHD?"
+      url: "https://www.perplexity.ai/search/345704c7-0346-451f-8d07-af0e1536d779"
 ---
 
 Australian teachers want every classroom to work for students with mixed wiring. In a 2025 survey, 1,024 Australian teachers reported that 28% knew nothing about attention-deficit/hyperactivity disorder (ADHD). Nearly half of those teachers were unhappy with the professional training they received.
