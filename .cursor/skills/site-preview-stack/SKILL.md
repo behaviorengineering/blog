@@ -158,6 +158,6 @@ On merge conflict: STOP. Leave the feat worktree untouched. MUST NOT `git reset 
       Pass: No `git push` of `main`
       Fail: STOP, report
 - [ ] **Serve builds:** Host `go build ./cmd/...` and linked MCP / content-pipelines builds exit 0 after any checksum bump
-      Method: `GOPROXY=direct go -C <preview-tree> build ./cmd/...` plus `go build -C providers/content-pipelines-mcp ./cmd/content-pipelines-mcp` when that go.mod exists
+      Method: `GOPROXY=direct go -C <preview-tree> build ./cmd/...` plus `go build -C providers/content-pipelines-mcp ./cmd/content-pipelines-mcp` and `go build -C providers/content-pipelines ./cmd/...` when those go.mod files exist
       Pass: those builds exit 0
       Fail: STOP, do not claim the stack is serve-ready
