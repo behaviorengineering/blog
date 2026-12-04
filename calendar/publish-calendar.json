@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:49:21Z",
+  "generatedAt": "2026-12-04T04:58:02Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6390,6 +6390,34 @@
       "categories": [
         "Cognitive-Memetics",
         "Raymond"
+      ],
+      "planned": "2026-12-04",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "x-minds/2026-12-04-the-classroom-blind-spot",
+      "section": "x-minds",
+      "title": "Who is closing the ADHD knowledge gap for teachers?",
+      "type": "opinion",
+      "categories": [
+        "X-Minds"
       ],
       "planned": "2026-12-04",
       "draft": false,
