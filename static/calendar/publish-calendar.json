@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:53:14Z",
+  "generatedAt": "2026-12-04T04:58:02Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6426,7 +6426,7 @@
           "status": "missing"
         },
         "linkedin": {
-          "status": "missing"
+          "status": "present"
         },
         "site-en": {
           "status": "present"
