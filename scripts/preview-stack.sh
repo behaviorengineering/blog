@@ -51,6 +51,82 @@ ensure_preview_tree() {
 
 ensure_preview_tree
 
+# Bump to a newer module version when origin rewrote a tag. NEVER rewrite go.sum for the same version.
+repair_host_modules() {
+  local tree="$1"
+  local log line mod badver latest attempt
+  log="$(mktemp)"
+  for attempt in 1 2 3; do
+    if GOPROXY=direct go -C "$tree" build ./cmd/... >"$log" 2>&1; then
+      rm -f "$log"
+      if git -C "$tree" diff --quiet -- go.mod go.sum; then
+        return 0
+      fi
+      git -C "$tree" add -- go.mod go.sum
+      git -C "$tree" commit -m "Bump host modules so site-preview checksums match origin."
+      return 0
+    fi
+    if ! grep -q 'checksum mismatch' "$log"; then
+      echo "preview-stack: go build ./cmd/... failed in $tree" >&2
+      cat "$log" >&2
+      rm -f "$log"
+      return 1
+    fi
+    line="$(grep -E 'checksum mismatch' "$log" | head -1)"
+    mod="$(sed -n 's/.*verifying \([^@[:space:]]*\)@\([^:[:space:]]*\).*/\1/p' <<<"$line")"
+    badver="$(sed -n 's/.*verifying \([^@[:space:]]*\)@\([^:[:space:]]*\).*/\2/p' <<<"$line")"
+    if [[ -z "$mod" || -z "$badver" ]]; then
+      echo "preview-stack: checksum mismatch but could not parse module from: $line" >&2
+      rm -f "$log"
+      return 1
+    fi
+    latest="$(GOPROXY=direct go list -m -versions "$mod" | awk '{ print $NF }')"
+    if [[ -z "$latest" || "$latest" == "$badver" ]]; then
+      echo "preview-stack: refuse to rewrite go.sum for $mod@$badver (no newer tag than $latest)" >&2
+      rm -f "$log"
+      return 1
+    fi
+    echo "preview-stack: $mod@$badver checksum mismatch; bumping to $latest"
+    GOPROXY=direct go -C "$tree" get "$mod@$latest"
+    GOPROXY=direct go -C "$tree" mod tidy
+  done
+  echo "preview-stack: still failing go build after module bumps" >&2
+  cat "$log" >&2
+  rm -f "$log"
+  return 1
+}
+
+resolve_auto_conflicts() {
+  local tree="$1"
+  local unmerged f
+  unmerged="$(git -C "$tree" diff --name-only --diff-filter=U)"
+  if [[ -z "$unmerged" ]]; then
+    return 0
+  fi
+  while IFS= read -r f; do
+    [[ -z "$f" ]] && continue
+    case "$f" in
+      static/calendar/publish-calendar.json | go.mod | go.sum) ;;
+      *)
+        echo "preview-stack: merge conflict in $tree:" >&2
+        echo "$unmerged" >&2
+        echo "preview-stack: leave the feat worktree untouched; resolve in the preview tree" >&2
+        return 1
+        ;;
+    esac
+  done <<<"$unmerged"
+  if grep -qx 'static/calendar/publish-calendar.json' <<<"$unmerged"; then
+    go tool task -d "$tree" calendar
+    git -C "$tree" add -- static/calendar/publish-calendar.json
+  fi
+  if grep -Eqx 'go\.mod|go\.sum' <<<"$unmerged"; then
+    git -C "$tree" checkout --ours -- go.mod go.sum
+    GOPROXY=direct go -C "$tree" mod tidy
+    git -C "$tree" add -- go.mod go.sum
+  fi
+  git -C "$tree" commit -m "Stack $SOURCE onto site-preview for local Hugo."
+}
+
 git -C "$PREVIEW_TREE" fetch origin
 HERE="$(git -C "$PREVIEW_TREE" rev-parse --abbrev-ref HEAD)"
 if [[ "$HERE" == "site-dev" ]]; then
@@ -68,17 +144,7 @@ git -C "$PREVIEW_TREE" merge --no-ff "$SOURCE" -m "Stack $SOURCE onto site-previ
 merge_status=$?
 set -e
 if [[ "$merge_status" -ne 0 ]]; then
-  unmerged="$(git -C "$PREVIEW_TREE" diff --name-only --diff-filter=U)"
-  if [[ "$unmerged" == "static/calendar/publish-calendar.json" ]]; then
-    go tool task -d "$PREVIEW_TREE" calendar
-    git -C "$PREVIEW_TREE" add -- static/calendar/publish-calendar.json
-    git -C "$PREVIEW_TREE" commit -m "Stack $SOURCE onto site-preview for local Hugo."
-  else
-    echo "preview-stack: merge conflict in $PREVIEW_TREE:" >&2
-    echo "$unmerged" >&2
-    echo "preview-stack: leave the feat worktree untouched; resolve in the preview tree" >&2
-    exit 1
-  fi
+  resolve_auto_conflicts "$PREVIEW_TREE"
 else
   go tool task -d "$PREVIEW_TREE" calendar
   if ! git -C "$PREVIEW_TREE" diff --quiet -- static/calendar/publish-calendar.json; then
@@ -86,6 +152,8 @@ else
     git -C "$PREVIEW_TREE" commit -m "Refresh publish calendar after stacking ${SOURCE} into site-preview."
   fi
 fi
+
+repair_host_modules "$PREVIEW_TREE"
 
 if [[ "${SKIP_PUSH:-}" == "1" ]]; then
   echo "preview-stack: SKIP_PUSH=1; stacked $SOURCE in $PREVIEW_TREE (not pushed)"
