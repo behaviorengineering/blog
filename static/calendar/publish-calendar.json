@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:49:21Z",
+  "generatedAt": "2026-12-04T02:00:16Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6405,6 +6405,34 @@
         },
         "site-es": {
           "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "x-minds/2026-12-04-the-classroom-blind-spot",
+      "section": "x-minds",
+      "title": "The Classroom Blind Spot",
+      "type": "opinion",
+      "categories": [
+        "X-Minds"
+      ],
+      "planned": "2026-12-04",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "missing"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "missing"
         },
         "substack-en": {
           "status": "missing"
