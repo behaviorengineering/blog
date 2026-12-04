@@ -76,22 +76,22 @@ git checkout site-preview in the primary clone, then merge
 - Enforcement: No `task serve`, `serve-cleanup`, or `pkill hugo` in this skill's command log unless the operator quoted a restart request
 - Violation: STOP, do not restart serve; report the preview tree path
 
-**CONSTRAINT:** After stacking, the runner MUST `GOPROXY=direct go build ./cmd/...` in the preview tree. On `checksum mismatch`, it MUST `go get` a **newer** listed version of that module, `go mod tidy`, rebuild, and commit `go.mod`/`go.sum` on **`site-preview` only**. MUST NOT delete or replace the `go.sum` line for the **same** version. MUST NOT set `GOSUMDB=off`.
+**CONSTRAINT:** After stacking, the runner MUST `GOPROXY=direct go build` for the host (`./cmd/...`) and for linked serve providers (`providers/content-pipelines-mcp`, `providers/content-pipelines`). On `checksum mismatch`, it MUST `go get` a **newer** listed version of that module and `go mod tidy`. MUST commit `go.mod`/`go.sum` only when that directory is the **site-preview** git root. MUST NOT commit into another repository (symlinked MCP or content-pipelines). MUST NOT delete or replace the `go.sum` line for the **same** version. MUST NOT set `GOSUMDB=off`.
 
-- Enforcement: Script `repair_host_modules`; if `go list -m -versions` latest equals the mismatched version, the runner exits 1
-- Violation: STOP, do not rewrite that version's checksum; report the module and tag
+- Enforcement: Script `repair_serve_modules`; if `go list -m -versions` latest equals the mismatched version, the runner exits 1
+- Violation: STOP, do not rewrite that version's checksum; report the module, tag, and which git root would have been committed
 
 CORRECT:
 ```text
-operatorconfig@v0.1.1 zip does not match go.sum
-→ go get operatorconfig@v0.1.3 (newer tag that verifies)
-→ commit go.mod go.sum on site-preview
+MCP go.sum operatorconfig@v0.1.1 mismatches
+→ go get operatorconfig@v0.1.3 in providers/content-pipelines-mcp
+→ do not git commit in the MCP clone
 ```
 
 PROHIBITED:
 ```text
+git -C providers/content-pipelines-mcp commit go.mod on feat/generate-preflight
 Drop the v0.1.1 go.sum line and accept the retagged zip
-GOSUMDB=off GOPROXY=direct go build
 ```
 
 ## Stack gate (before the runner)
@@ -133,8 +133,8 @@ Always merge every branch into site-preview, including main
 ## Steps
 
 1. **Gate** — complete **Stack gate**. Fail closed on SKIP.
-2. **Run** — from the feat worktree: `go tool task preview-stack`. The script fetches, ensures `../<repo>--preview` on `site-preview` (renames legacy `site-dev` if needed), merges `origin/main`, merges the feat branch, auto-resolves only calendar JSON and `go.mod`/`go.sum` conflicts (tidy), runs `go tool task calendar`, repairs host module checksums per the constraint above, and pushes `origin site-preview` unless `SKIP_PUSH=1`.
-3. **Pass** — `git -C <preview-tree> rev-parse --abbrev-ref HEAD` is `site-preview`. Feat worktree HEAD is unchanged. Preview `static/calendar/publish-calendar.json` contains the stacked bundle when the feat branch added one. `GOPROXY=direct go -C <preview-tree> build ./cmd/...` exits 0.
+2. **Run** — from the feat worktree: `go tool task preview-stack`. The script fetches, ensures `../<repo>--preview` on `site-preview` (renames legacy `site-dev` if needed), merges `origin/main`, merges the feat branch, auto-resolves only calendar JSON and host `go.mod`/`go.sum` conflicts (tidy), runs `go tool task calendar`, repairs host and linked serve-provider module checksums, and pushes `origin site-preview` unless `SKIP_PUSH=1`.
+3. **Pass** — `git -C <preview-tree> rev-parse --abbrev-ref HEAD` is `site-preview`. Feat worktree HEAD is unchanged. Preview `static/calendar/publish-calendar.json` contains the stacked bundle when the feat branch added one. Host `go build ./cmd/...` exits 0. Linked MCP and content-pipelines builds exit 0 (their `go.mod` may be dirty in those other clones and uncommitted).
 4. **Serve note** — if Hugo is not running in the preview tree, say so. MUST NOT start it unless the operator asked.
 
 On merge conflict: STOP. Leave the feat worktree untouched. MUST NOT `git reset --hard` the feat branch. Report conflicted paths in the preview tree.
@@ -157,7 +157,7 @@ On merge conflict: STOP. Leave the feat worktree untouched. MUST NOT `git reset 
       Method: Command log
       Pass: No `git push` of `main`
       Fail: STOP, report
-- [ ] **Host build:** Preview tree `go build ./cmd/...` exits 0 after any checksum bump
-      Method: `GOPROXY=direct go -C <preview-tree> build ./cmd/...`
-      Pass: exit 0
+- [ ] **Serve builds:** Host `go build ./cmd/...` and linked MCP / content-pipelines builds exit 0 after any checksum bump
+      Method: `GOPROXY=direct go -C <preview-tree> build ./cmd/...` plus `go build -C providers/content-pipelines-mcp ./cmd/content-pipelines-mcp` when that go.mod exists
+      Pass: those builds exit 0
       Fail: STOP, do not claim the stack is serve-ready

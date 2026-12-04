@@ -52,22 +52,33 @@ ensure_preview_tree() {
 ensure_preview_tree
 
 # Bump to a newer module version when origin rewrote a tag. NEVER rewrite go.sum for the same version.
-repair_host_modules() {
-  local tree="$1"
-  local log line mod badver latest attempt
+# Commit go.mod/go.sum only when $dir is the site-preview worktree. Linked provider repos are other git roots.
+repair_go_module_dir() {
+  local dir="$1"
+  local pkgs="$2"
+  local preview_top dir_top log line mod badver latest attempt
+  if [[ ! -f "$dir/go.mod" ]]; then
+    return 0
+  fi
+  preview_top="$(git -C "$PREVIEW_TREE" rev-parse --show-toplevel)"
+  dir_top="$(git -C "$dir" rev-parse --show-toplevel 2>/dev/null || true)"
   log="$(mktemp)"
   for attempt in 1 2 3; do
-    if GOPROXY=direct go -C "$tree" build ./cmd/... >"$log" 2>&1; then
+    if GOPROXY=direct go -C "$dir" build "$pkgs" >"$log" 2>&1; then
       rm -f "$log"
-      if git -C "$tree" diff --quiet -- go.mod go.sum; then
+      if git -C "$dir" diff --quiet -- go.mod go.sum 2>/dev/null; then
         return 0
       fi
-      git -C "$tree" add -- go.mod go.sum
-      git -C "$tree" commit -m "Bump host modules so site-preview checksums match origin."
+      if [[ "$dir_top" == "$preview_top" ]]; then
+        git -C "$dir" add -- go.mod go.sum
+        git -C "$dir" commit -m "Bump host modules so site-preview checksums match origin."
+      else
+        echo "preview-stack: repaired modules in $dir (other git repo $dir_top; not committed)"
+      fi
       return 0
     fi
     if ! grep -q 'checksum mismatch' "$log"; then
-      echo "preview-stack: go build ./cmd/... failed in $tree" >&2
+      echo "preview-stack: go build $pkgs failed in $dir" >&2
       cat "$log" >&2
       rm -f "$log"
       return 1
@@ -86,14 +97,21 @@ repair_host_modules() {
       rm -f "$log"
       return 1
     fi
-    echo "preview-stack: $mod@$badver checksum mismatch; bumping to $latest"
-    GOPROXY=direct go -C "$tree" get "$mod@$latest"
-    GOPROXY=direct go -C "$tree" mod tidy
+    echo "preview-stack: $mod@$badver checksum mismatch in $dir; bumping to $latest"
+    GOPROXY=direct go -C "$dir" get "$mod@$latest"
+    GOPROXY=direct go -C "$dir" mod tidy
   done
-  echo "preview-stack: still failing go build after module bumps" >&2
+  echo "preview-stack: still failing go build after module bumps in $dir" >&2
   cat "$log" >&2
   rm -f "$log"
   return 1
+}
+
+repair_serve_modules() {
+  local preview="$1"
+  repair_go_module_dir "$preview" "./cmd/..."
+  repair_go_module_dir "$preview/providers/content-pipelines-mcp" "./cmd/content-pipelines-mcp"
+  repair_go_module_dir "$preview/providers/content-pipelines" "./cmd"
 }
 
 resolve_auto_conflicts() {
@@ -153,7 +171,7 @@ else
   fi
 fi
 
-repair_host_modules "$PREVIEW_TREE"
+repair_serve_modules "$PREVIEW_TREE"
 
 if [[ "${SKIP_PUSH:-}" == "1" ]]; then
   echo "preview-stack: SKIP_PUSH=1; stacked $SOURCE in $PREVIEW_TREE (not pushed)"
