@@ -61,14 +61,30 @@ if [[ "$HERE" != "$PREVIEW_BRANCH" ]]; then
   git -C "$PREVIEW_TREE" switch "$PREVIEW_BRANCH"
 fi
 
-git -C "$PREVIEW_TREE" merge --ff-only origin/main || git -C "$PREVIEW_TREE" merge origin/main
+git -C "$PREVIEW_TREE" merge --ff-only origin/main >/dev/null 2>&1 || git -C "$PREVIEW_TREE" merge origin/main
+
+set +e
 git -C "$PREVIEW_TREE" merge --no-ff "$SOURCE" -m "Stack $SOURCE onto site-preview for local Hugo."
-
-go tool task -d "$PREVIEW_TREE" calendar
-
-if ! git -C "$PREVIEW_TREE" diff --quiet -- static/calendar/publish-calendar.json; then
-  git -C "$PREVIEW_TREE" add -- static/calendar/publish-calendar.json
-  git -C "$PREVIEW_TREE" commit -m "Refresh publish calendar after stacking ${SOURCE} into site-preview."
+merge_status=$?
+set -e
+if [[ "$merge_status" -ne 0 ]]; then
+  unmerged="$(git -C "$PREVIEW_TREE" diff --name-only --diff-filter=U)"
+  if [[ "$unmerged" == "static/calendar/publish-calendar.json" ]]; then
+    go tool task -d "$PREVIEW_TREE" calendar
+    git -C "$PREVIEW_TREE" add -- static/calendar/publish-calendar.json
+    git -C "$PREVIEW_TREE" commit -m "Stack $SOURCE onto site-preview for local Hugo."
+  else
+    echo "preview-stack: merge conflict in $PREVIEW_TREE:" >&2
+    echo "$unmerged" >&2
+    echo "preview-stack: leave the feat worktree untouched; resolve in the preview tree" >&2
+    exit 1
+  fi
+else
+  go tool task -d "$PREVIEW_TREE" calendar
+  if ! git -C "$PREVIEW_TREE" diff --quiet -- static/calendar/publish-calendar.json; then
+    git -C "$PREVIEW_TREE" add -- static/calendar/publish-calendar.json
+    git -C "$PREVIEW_TREE" commit -m "Refresh publish calendar after stacking ${SOURCE} into site-preview."
+  fi
 fi
 
 if [[ "${SKIP_PUSH:-}" == "1" ]]; then
