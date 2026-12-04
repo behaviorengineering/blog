@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:32:27Z",
+  "generatedAt": "2026-12-04T04:49:19Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6432,7 +6432,7 @@
           "status": "present"
         },
         "site-es": {
-          "status": "missing"
+          "status": "present"
         },
         "substack-en": {
           "status": "missing"
