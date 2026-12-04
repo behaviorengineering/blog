@@ -7,6 +7,16 @@ description: |
   Parents hand the school an attention-deficit/hyperactivity disorder (**ADHD**) report as if it were a classroom manual. In a 2025 survey of 1,024 Australian teachers, **28%** knew nothing about ADHD, and most of the rest learned it from **Google or a colleague**.
 draft: false
 
+featuredImage: "the-classroom-blind-spot.webp"
+featuredImagePreview: "the-classroom-blind-spot.webp"
+
+images:
+  - the-classroom-blind-spot.webp
+
+resources:
+  - src: the-classroom-blind-spot.webp
+    name: featured-image
+
 categories: ["X-Minds"]
 
 tags:
