@@ -25,6 +25,7 @@ tasks:
       - echo "  go tool task serve"
       - echo "  go tool task hugo"
       - echo "  go tool task calendar"
+      - echo "  go tool task preview-stack"
       - echo "  go tool task hooks-install"
 
   format:
@@ -91,6 +92,12 @@ tasks:
     desc: Alias for calendar
     cmds:
       - task: calendar
+
+  preview-stack:
+    desc: Merge current feat branch into site-preview worktree, refresh calendar, push site-preview
+    cmds:
+      - chmod +x scripts/preview-stack.sh
+      - ./scripts/preview-stack.sh {{.BRANCH | default ""}}
 
   hooks-install:
     desc: Install Lefthook git hooks for this clone
