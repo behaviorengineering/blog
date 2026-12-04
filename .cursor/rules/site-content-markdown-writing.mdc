@@ -33,6 +33,8 @@ alwaysApply: false
 
 - When an agent **creates** any post bundle under **`content/`**, **renames or moves** a bundle folder, or changes **`date`** or **`draft`** on any page, MUST run **`go tool task calendar`** in the same session before marking the task done (alias: **`go tool task publish-calendar`**).
 - That refreshes **`static/calendar/publish-calendar.json`** (all sections and types; UI at **`/calendar/`** under **`go tool task serve`**).
+- **`/calendar/`** under **`go tool task serve`** reads the JSON from **that process's working directory** (the clone where serve was started), not from other sibling worktrees.
+- To preview **several unpublished content PRs** on one local calendar and site, keep authoring on **feat** sibling worktrees. Merge those **feat** branches into branch **`site-dev`** in the sibling clone **`../site--preview`**, run **`go tool task calendar`** there, and start **`go tool task serve`** from **`../site--preview`** when preview should include that stack. MUST NOT check out feat branches inside the preview tree (merge only). MUST NOT treat **`site-dev`** as the GitHub Pages publish branch; **`main`** stays publish.
 - MUST commit the updated JSON when the user asks for a commit that includes the content change.
 - Skip only when the user says to skip calendar, or when a prior run in the same session already regenerated after the same bundle change.
 
