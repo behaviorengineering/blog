@@ -1,7 +1,7 @@
 ---
 translationKey: "2026-12-04-the-classroom-blind-spot"
 date: '2026-12-04T01:00:00+11:00'
-title: "🧠 Would you authorize a certification process where 28% of professionals know nothing about the subject and the rest rely on Google or a colleague?"
+title: "Who is closing the ADHD knowledge gap for teachers?"
 type: opinion
 description: |
   Parents hand the school an attention-deficit/hyperactivity disorder (**ADHD**) report as if it were a classroom manual. In a 2025 survey of 1,024 Australian teachers, **28%** knew nothing about ADHD, and most of the rest learned it from **Google or a colleague**.
