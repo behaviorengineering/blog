@@ -4,7 +4,10 @@ set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
 lib="${root}/providers/content-pipelines"
-bin="${root}/tmp/tenant-admin-serve"
+# shellcheck source=scripts/pipelines-bin-dir.sh
+source "${root}/scripts/pipelines-bin-dir.sh"
+bin_dir="$(pipelines_bin_dir)"
+bin="${bin_dir}/tenant-admin"
 
 if [[ ! -d "${lib}" ]]; then
 	echo "providers/content-pipelines missing; run ./scripts/link-providers.sh" >&2
@@ -16,7 +19,7 @@ if [[ "${SERVE_FORCE_BUILD:-}" == "1" ]]; then
 	force=true
 fi
 
-mkdir -p "${root}/tmp"
+mkdir -p "${bin_dir}"
 
 need_build=false
 if [[ "${force}" == true ]] || [[ ! -x "${bin}" ]]; then
@@ -26,9 +29,9 @@ elif find "${lib}" \( -path '*/.git/*' -o -path '*/tmp/*' \) -prune -o \( -name 
 fi
 
 if [[ "${need_build}" == true ]]; then
-	echo "serve: building tenant-admin -> tmp/tenant-admin-serve" >&2
+	echo "serve: building tenant-admin -> ${bin}" >&2
 	go build -C "${lib}" -o "${bin}" ./cmd/tenant-admin
 	echo "serve: tenant-admin binary ready" >&2
 else
-	echo "serve: using existing tmp/tenant-admin-serve" >&2
+	echo "serve: using existing ${bin}" >&2
 fi

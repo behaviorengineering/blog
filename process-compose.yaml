@@ -2,7 +2,9 @@
 # Start: go tool task serve
 # Requires process-compose, hugo, and go on PATH.
 # User-level MCP config supplies PIPELINES_BIN / PIPELINES_DIR and credential refs.
-# All Go services are prebuilt by scripts/serve-up.sh (task serve); wgo rebuilds the same tmp/ binaries.
+# Pipelines, pipelines-proxy, and tenant-admin are prebuilt by scripts/serve-up.sh into
+# PIPELINES_BIN_DIR (~/.local/bin). Site serve and CLI outside the clone share those paths.
+# MCP and carousel-save still use site/tmp (wgo). Put ~/.local/bin on PATH for bare pipelines.
 # MCP stays on localhost :3849. Essay OpenAPI goes to pipelines-proxy HTTPS
 # (https://pipelines.manticore-powan.ts.net via svc:pipelines). Pipelines stay
 # loopback binds; process tailscale-serve publishes the proxy on 443 after both
