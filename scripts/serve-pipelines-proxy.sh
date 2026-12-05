@@ -4,7 +4,9 @@ set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
 lib="${root}/providers/content-pipelines"
-bin="${root}/tmp/pipelines-proxy"
+# shellcheck source=scripts/pipelines-bin-dir.sh
+source "${root}/scripts/pipelines-bin-dir.sh"
+bin="$(pipelines_bin_dir)/pipelines-proxy"
 
 if [[ ! -d "${lib}" ]]; then
 	echo "providers/content-pipelines missing; run ./scripts/link-providers.sh" >&2
