@@ -116,10 +116,10 @@ tasks:
       - echo "Installed Lefthook git hooks"
 
   serve:
-    desc: process-compose local stack (Hugo, MCP, carousel-save)
+    desc: process-compose local stack (Hugo, MCP, carousel-save); start content-pipelines go tool task serve first for :3860
     interactive: true
     cmds:
-      - chmod +x scripts/pipelines-bin-dir.sh scripts/serve-up.sh scripts/serve-process.sh scripts/serve-cleanup.sh scripts/link-providers.sh scripts/serve-content-pipelines-mcp.sh scripts/serve-content-pipelines-mcp-inner.sh scripts/serve-pipelines-api.sh scripts/serve-build-pipelines-api.sh scripts/serve-pipelines-proxy.sh scripts/serve-build-pipelines-proxy.sh scripts/serve-tenant-admin.sh scripts/serve-build-tenant-admin.sh scripts/serve-tailscale.sh scripts/serve-build-content-pipelines-mcp.sh scripts/serve-build-carousel-save.sh scripts/serve-carousel-save.sh scripts/serve-carousel-save-inner.sh
+      - chmod +x scripts/pipelines-bin-dir.sh scripts/serve-up.sh scripts/serve-process.sh scripts/serve-cleanup.sh scripts/link-providers.sh scripts/serve-content-pipelines-mcp.sh scripts/serve-content-pipelines-mcp-inner.sh scripts/serve-build-content-pipelines-mcp.sh scripts/serve-build-carousel-save.sh scripts/serve-carousel-save.sh scripts/serve-carousel-save-inner.sh
       - ./scripts/link-providers.sh
       - ./scripts/serve-cleanup.sh --preflight
       - ./scripts/serve-up.sh
