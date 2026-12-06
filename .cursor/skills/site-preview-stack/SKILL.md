@@ -3,24 +3,27 @@ name: site-preview-stack
 description: >-
   Merges the current feat branch into sibling worktree ../<repo>--preview on
   branch site-preview, regenerates the publish calendar, and pushes site-preview
-  so local Hugo can stack unpublished PRs. After the merge, repairs host
-  go.mod checksum mismatches by bumping to a newer tag (never rewriting the
-  same version in go.sum) and tidies go.mod/go.sum merge conflicts. Use after
-  content or calendar changes on a feat branch, or when the operator says
-  preview this, stack preview, site-preview, site-dev, or site--preview.
+  so local Hugo can stack unpublished PRs. Reset points site-preview at
+  origin/main (or origin/master) with force-with-lease and does not stack feat
+  work. After a stack merge, repairs host go.mod checksum mismatches by bumping
+  to a newer tag (never rewriting the same version in go.sum) and tidies
+  go.mod/go.sum merge conflicts. Use after content or calendar changes on a feat
+  branch, or when the operator says preview this, stack preview, site-preview,
+  site-dev, site--preview, reset preview, preview reset, preview-reset, or sync
+  site-preview from main.
 ---
 
 # Site preview stack
 
-**Moral:** Author on feat worktrees. Local `/calendar/` and Hugo follow the clone that is serving. Stack unpublished work onto **`site-preview`** in **`../<repo>--preview`**. **`main`** stays GitHub Pages publish.
+**Moral:** Author on feat worktrees. Local `/calendar/` and Hugo follow the clone that is serving. Stack unpublished work onto **`site-preview`** in **`../<repo>--preview`**. Reset **`site-preview`** onto **`origin/main`** when the operator wants a clean publish baseline. **`main`** stays GitHub Pages publish.
 
 ## When to load
 
-Load after a content or calendar change on a feat branch that MUST appear on the local preview site, or when the operator names **preview this**, **stack preview**, **site-preview**, **site-dev**, or **site--preview**.
+Load after a content or calendar change on a feat branch that MUST appear on the local preview site, or when the operator names **preview this**, **stack preview**, **site-preview**, **site-dev**, **site--preview**, **reset preview**, **preview reset**, **preview-reset**, or **sync site-preview from main**.
 
 ## Core constraints
 
-**CONSTRAINT:** Preview updates MUST run in the sibling worktree **`../<primary-clone-name>--preview`** on branch **`site-preview`**. MUST NOT check out the feat branch in that tree. MUST merge the feat branch while staying on **`site-preview`**.
+**CONSTRAINT:** Preview updates MUST run in the sibling worktree **`../<primary-clone-name>--preview`** on branch **`site-preview`**. MUST NOT check out the feat branch or **`main`** / **`master`** in that tree. MUST merge the feat branch, or reset onto **`origin/main`**, while staying on **`site-preview`**.
 
 - Enforcement: `git -C <preview-tree> rev-parse --abbrev-ref HEAD` is `site-preview`; `git worktree list` still shows the feat worktree on its feat branch
 - Violation: STOP, switch the preview tree back to `site-preview`; restore the feat worktree checkout
@@ -30,73 +33,125 @@ CORRECT:
 From site--classroom-blind-spot on feat/classroom-blind-spot
 → go tool task preview-stack
 → site--preview stays on site-preview; feat worktree unchanged
+
+From any clone
+→ go tool task preview-reset
+→ site--preview stays on site-preview; tree matches origin/main
 ```
 
 PROHIBITED:
 ```text
 git -C ../site--preview checkout feat/classroom-blind-spot
+git -C ../site--preview checkout main
 ```
 
-**CONSTRAINT:** MUST NOT treat **`site-preview`** (or legacy **`site-dev`**) as the publish branch. MUST NOT merge **`site-preview`** into **`main`**. MUST NOT `git push` **`main`** from this skill.
+**CONSTRAINT:** MUST NOT treat **`site-preview`** (or legacy **`site-dev`**) as the publish branch. MUST NOT merge **`site-preview`** into **`main`**. MUST NOT `git push` **`main`**. MUST NOT force-push **`main`**.
 
-- Enforcement: Push ref is `site-preview` only; HEAD of the authoring worktree is still the feat branch
+- Enforcement: Push ref is `site-preview` only
 - Violation: STOP, do not push `main`; report the ref that would have been pushed
 
 CORRECT:
 ```text
 git -C ../site--preview push -u origin site-preview
+git -C ../site--preview push --force-with-lease origin site-preview
 ```
 
 PROHIBITED:
 ```text
 git push origin main
+git push --force origin main
 git checkout main && git merge site-preview
 ```
 
-**CONSTRAINT:** Agents MUST run the host runner, not invent a second merge sequence.
+**CONSTRAINT:** Agents MUST run the host runner for the job, not invent a second git sequence.
 
-- MUST: from the feat worktree, `go tool task preview-stack` (optional `BRANCH=<feat-branch>`)
-- MUST NOT: `git checkout` in the primary clone to perform the stack
-- Enforcement: Command log contains `go tool task preview-stack` or `scripts/preview-stack.sh`
-- Violation: STOP, run `go tool task preview-stack` from the feat tree, re-verify
+- MUST: stack from the feat worktree with `go tool task preview-stack` (optional `BRANCH=<feat-branch>`)
+- MUST: reset with `go tool task preview-reset`
+- MUST NOT: `git checkout` in the primary clone to perform the stack or reset
+- Enforcement: Command log contains `go tool task preview-stack` or `scripts/preview-stack.sh` for STACK; `go tool task preview-reset` or `scripts/preview-reset.sh` for RESET
+- Violation: STOP, run the matching host runner, re-verify
 
 CORRECT:
 ```bash
 cd /path/to/site--classroom-blind-spot
 go tool task preview-stack
+
+go tool task preview-reset
 ```
 
 PROHIBITED:
 ```text
 git checkout site-preview in the primary clone, then merge
+git -C ../site--preview checkout main
 ```
 
-**CONSTRAINT:** MUST NOT restart **`go tool task serve`** or kill Hugo unless the operator asked. After a successful stack, report that `/calendar/` updates only if Hugo is already running from the preview tree.
+**CONSTRAINT:** MUST NOT restart **`go tool task serve`** or kill Hugo unless the operator asked. After a successful stack or reset, report that `/calendar/` updates only if Hugo is already running from the preview tree.
 
 - Enforcement: No `task serve`, `serve-cleanup`, or `pkill hugo` in this skill's command log unless the operator quoted a restart request
 - Violation: STOP, do not restart serve; report the preview tree path
 
-**CONSTRAINT:** After stacking, the runner MUST `GOPROXY=direct go build` for the host (`./cmd/...`) and for linked serve providers (`providers/content-pipelines-mcp`, `providers/content-pipelines`). On `checksum mismatch`, it MUST `go get` a **newer** listed version of that module and `go mod tidy`. MUST commit `go.mod`/`go.sum` only when that directory is the **site-preview** git root. MUST NOT commit into another repository (symlinked MCP or content-pipelines). MUST NOT delete or replace the `go.sum` line for the **same** version. MUST NOT set `GOSUMDB=off`.
+**CONSTRAINT:** After stacking, the runner MUST `GOPROXY=direct go build` for the host (`./cmd/...`) and for linked serve providers (`providers/content-pipelines-mcp`, `providers/content-pipelines`). On `checksum mismatch`, it MUST `go get` a **newer** listed version of that module and `go mod tidy`. MUST commit `go.mod`/`go.sum` only when that directory is the **site-preview** git root. MUST NOT commit into another repository (symlinked MCP or content-pipelines). MUST NOT delete or replace the `go.sum` line for the **same** version. MUST NOT set `GOSUMDB=off`. Reset MUST NOT run those builds or calendar regen (the tree MUST match **`origin/main`**).
 
-- Enforcement: Script `repair_serve_modules`; if `go list -m -versions` latest equals the mismatched version, the runner exits 1
-- Violation: STOP, do not rewrite that version's checksum; report the module, tag, and which git root would have been committed
+- Enforcement: Script `repair_serve_modules` on STACK only; RESET command log has no `go tool task calendar` and no `go build`
+- Violation: STOP, do not rewrite that version's checksum; report the module, tag, and which git root would have been committed. On RESET, do not create unique calendar or module commits
 
 CORRECT:
 ```text
-MCP go.sum operatorconfig@v0.1.1 mismatches
+MCP go.sum operatorconfig@v0.1.1 mismatches after stack
 → go get operatorconfig@v0.1.3 in providers/content-pipelines-mcp
 → do not git commit in the MCP clone
+
+preview-reset
+→ git reset --hard origin/main on site-preview; no calendar commit
 ```
 
 PROHIBITED:
 ```text
 git -C providers/content-pipelines-mcp commit go.mod on feat/generate-preflight
 Drop the v0.1.1 go.sum line and accept the retagged zip
+go tool task calendar after preview-reset
 ```
 
-## Stack gate (before the runner)
+## Job gate (before any runner)
 
-Complete this gate in working memory. MUST NOT run the runner until the gate is complete.
+Complete this gate in working memory. MUST NOT run a runner until the gate is complete.
+
+```text
+Candidate: [operator quote or current branch]
+Operator asked to reset, replace, or sync site-preview from main or master: YES: [quote] / NO
+Operator asked to stack unpublished feat work, or this session changed content/ or publish-calendar.json on a feat branch: YES: [quote] / NO
+Decision: RESET | STACK | SKIP
+```
+
+If the reset line is YES → Decision is RESET.
+
+If the reset line is NO and the stack line is YES → complete **Stack gate** (it may still SKIP).
+
+If both lines are NO → Decision is SKIP.
+
+If Decision is RESET → run **Reset steps**. MUST NOT run `preview-stack`.
+
+If Decision is STACK → run **Stack steps**.
+
+If Decision is SKIP → MUST NOT merge, reset, or push **`site-preview`**.
+
+CORRECT:
+```text
+Candidate: sync site-preview from main
+Reset ask: YES: "sync site-preview from main"
+Stack ask: NO
+Decision: RESET
+```
+
+PROHIBITED:
+```text
+Always merge every branch into site-preview, including main
+git checkout main in the preview tree to "replace" site-preview
+```
+
+## Stack gate (only when Job gate is STACK)
+
+Complete this gate in working memory. MUST NOT run `preview-stack` until the gate is complete.
 
 ```text
 Candidate: [current branch]
@@ -112,7 +167,7 @@ If operator said skip preview is YES → Decision is SKIP.
 
 If the session-change line is NO → Decision is SKIP.
 
-If Decision is RUN → run **Steps**.
+If Decision is RUN → run **Stack steps**.
 
 If Decision is SKIP → MUST NOT merge or push **`site-preview`**.
 
@@ -127,12 +182,21 @@ Decision: RUN
 
 PROHIBITED:
 ```text
-Always merge every branch into site-preview, including main
+preview-stack while HEAD is main
 ```
 
-## Steps
+## Reset steps
 
-1. **Gate** — complete **Stack gate**. Fail closed on SKIP.
+1. **Gate** — Job gate Decision is RESET.
+2. **Run** — `go tool task preview-reset`. The script fetches, ensures `../<repo>--preview` on `site-preview` (renames legacy `site-dev` if needed), refuses when that tree has staged or unstaged tracked changes, `git reset --hard origin/main` (or `origin/master` when `origin/main` is absent), updates submodules, and `git push --force-with-lease origin site-preview` unless `SKIP_PUSH=1`.
+3. **Pass** — `git -C <preview-tree> rev-parse --abbrev-ref HEAD` is `site-preview`. That SHA equals `origin/main` (or `origin/master`). Feat or primary worktree HEAD is unchanged.
+4. **Serve note** — if Hugo is not running in the preview tree, say so. MUST NOT start it unless the operator asked.
+
+MUST NOT `git reset --hard` the feat branch or **`main`**. MUST NOT run calendar after reset.
+
+## Stack steps
+
+1. **Gate** — Job gate Decision is STACK, and Stack gate Decision is RUN.
 2. **Run** — from the feat worktree: `go tool task preview-stack`. The script fetches, ensures `../<repo>--preview` on `site-preview` (renames legacy `site-dev` if needed), merges `origin/main`, merges the feat branch, auto-resolves only calendar JSON and host `go.mod`/`go.sum` conflicts (tidy), runs `go tool task calendar`, repairs host and linked serve-provider module checksums, and pushes `origin site-preview` unless `SKIP_PUSH=1`.
 3. **Pass** — `git -C <preview-tree> rev-parse --abbrev-ref HEAD` is `site-preview`. Feat worktree HEAD is unchanged. Preview `static/calendar/publish-calendar.json` contains the stacked bundle when the feat branch added one. Host `go build ./cmd/...` exits 0. Linked MCP and content-pipelines builds exit 0 (their `go.mod` may be dirty in those other clones and uncommitted).
 4. **Serve note** — if Hugo is not running in the preview tree, say so. MUST NOT start it unless the operator asked.
@@ -141,23 +205,31 @@ On merge conflict: STOP. Leave the feat worktree untouched. MUST NOT `git reset 
 
 ## Pre-completion checklist
 
-- [ ] **Gate ran:** Decision is RUN or SKIP with quoted evidence
+- [ ] **Job gate ran:** Decision is RESET, STACK, or SKIP with quoted evidence
       Method: Read the gate block in the turn
-      Pass: SKIP has a quoted skip or default-branch reason; RUN quotes a content/calendar change or preview ask
+      Pass: RESET quotes a reset/replace/sync-from-main ask; STACK continues to Stack gate; SKIP has a quoted skip or neither-job reason
       Fail: STOP, complete the gate
+- [ ] **Stack gate ran when STACK:** Decision is RUN or SKIP with quoted evidence
+      Method: Read the Stack gate block when Job is STACK
+      Pass: SKIP has a quoted skip or default-branch reason; RUN quotes a content/calendar change or preview ask
+      Fail: STOP, complete the Stack gate, or skip it when Job is not STACK
 - [ ] **Preview HEAD:** `site-preview` in the preview worktree
       Method: `git -C <preview-tree> rev-parse --abbrev-ref HEAD`
       Pass: `site-preview`
       Fail: STOP, switch back to `site-preview`
-- [ ] **Feat isolation:** Authoring worktree still on the feat branch
+- [ ] **Reset match:** After RESET, preview SHA equals `origin/main` or `origin/master`
+      Method: `git -C <preview-tree> rev-parse HEAD` vs `origin/main`
+      Pass: equal SHAs, or this turn was not RESET
+      Fail: STOP, re-run `preview-reset` or report
+- [ ] **Feat isolation:** Authoring worktree still on the feat branch when a feat tree existed
       Method: `git rev-parse --abbrev-ref HEAD` in the feat tree
-      Pass: Same feat name as before the runner
+      Pass: Same feat name as before the runner, or no feat tree this turn
       Fail: STOP, restore that checkout
-- [ ] **No main push:** Push was `site-preview` or `SKIP_PUSH=1`
+- [ ] **No main push:** Push was `site-preview`, `SKIP_PUSH=1`, or RESET force-with-lease of `site-preview`
       Method: Command log
       Pass: No `git push` of `main`
       Fail: STOP, report
-- [ ] **Serve builds:** Host `go build ./cmd/...` and linked MCP / content-pipelines builds exit 0 after any checksum bump
+- [ ] **Serve builds (STACK only):** Host `go build ./cmd/...` and linked MCP / content-pipelines builds exit 0 after any checksum bump
       Method: `GOPROXY=direct go -C <preview-tree> build ./cmd/...` plus `go build -C providers/content-pipelines-mcp ./cmd/content-pipelines-mcp` and `go build -C providers/content-pipelines ./cmd/...` when those go.mod files exist
-      Pass: those builds exit 0
+      Pass: those builds exit 0, or this turn was RESET / SKIP
       Fail: STOP, do not claim the stack is serve-ready

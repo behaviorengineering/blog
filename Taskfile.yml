@@ -26,6 +26,7 @@ tasks:
       - echo "  go tool task hugo"
       - echo "  go tool task calendar"
       - echo "  go tool task preview-stack"
+      - echo "  go tool task preview-reset"
       - echo "  go tool task hooks-install"
 
   format:
@@ -98,6 +99,12 @@ tasks:
     cmds:
       - chmod +x scripts/preview-stack.sh
       - ./scripts/preview-stack.sh {{.BRANCH | default ""}}
+
+  preview-reset:
+    desc: Point site-preview worktree at origin/main and force-with-lease push site-preview
+    cmds:
+      - chmod +x scripts/preview-reset.sh
+      - ./scripts/preview-reset.sh
 
   hooks-install:
     desc: Install Lefthook git hooks for this clone
