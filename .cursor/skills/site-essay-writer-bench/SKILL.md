@@ -18,7 +18,7 @@ description: >-
 
 Load when the operator names **present the bench**, **bench canvas**, **bench history**, **visualize writer bench**, **show bench results**, or **essay writer bench**, or when they ask to see writer bench output **visually** after `pipelines essays bench writers`.
 
-**Catalog:** [`data/essay-writer-bench-competitions.yaml`](../../../data/essay-writer-bench-competitions.yaml) is the historical competition index (newest first in canvases). **Narrative:** [`notes/essay-writer-bench.md`](../../../notes/essay-writer-bench.md). Operator command: `providers/content-pipelines` `pipelines essays bench writers` (see `providers/content-pipelines/docs/testing/benches.md`).
+**Catalog:** [`data/essay-writer-bench-competitions.yaml`](../../../data/essay-writer-bench-competitions.yaml) is the historical competition index (newest first in canvases). **Narrative:** [`notes/essay-writer-bench.md`](../../../notes/essay-writer-bench.md). Operator command: `providers/content-pipelines` `pipelines essays bench writers` (see `providers/content-pipelines/docs/testing/benches.md`). **Live Polypus env:** when rerunning that command, follow [`reference.md`](reference.md) **Live bench** (`POLYPUS_BASE_URL`, health check, child inheritance).
 
 ## Core constraints
 
@@ -256,9 +256,20 @@ For **bench history** default canvas: embed full catalog and extracts for compet
 
 MUST link the canvas with a markdown link using the **full absolute path** to the `.canvas.tsx` file. MAY add one sentence on opening it beside the chat. MUST NOT dump the full hook text in chat when the canvas shipped.
 
+## Live bench (operator-requested rerun)
+
+When the operator asks to run or restart `pipelines essays bench writers`, this skill's canvas steps are optional; the live gate still applies.
+
+**CONSTRAINT:** MUST set **`POLYPUS_BASE_URL`** (and `POLYPUS_URL` when the operator uses it) on the parent shell before the bench command. MUST verify the gateway answers (for example `curl -sf "${POLYPUS_BASE_URL}/v1/models"`) before starting lanes. MUST NOT rely on the default `http://127.0.0.1:1320` unless the operator confirmed local Polypus on that port.
+
+- Enforcement: Quote the env value used; quote health check result or STOP reason
+- Violation: STOP, fix env to match `process-compose.yaml` or operator config, re-check health, then rerun
+
+Full command notes: [`reference.md`](reference.md) **Live bench**.
+
 ## Out of scope
 
-- Live `pipelines essays bench writers` rerun unless the operator asks separately
+- Live `pipelines essays bench writers` rerun unless the operator asks separately (when they do, use **Live bench** above)
 - Polish, translation, or sayings benches
 - ACE / Meilisearch learnings wiring
 - Edits under `providers/content-pipelines` for canvas emission
@@ -305,3 +316,8 @@ MUST link the canvas with a markdown link using the **full absolute path** to th
       Method: Grep `bench history` in `.cursor/rules/site-always-rules-01-human-interaction.mdc`
       Pass: Present
       Fail: STOP, add trigger
+
+- [ ] **Live bench Polypus env:** when this turn reran `bench writers`, parent had `POLYPUS_BASE_URL` and passed health check
+      Method: Shell env or curl before bench; see reference **Live bench**
+      Pass: Reachable gateway, not silent `127.0.0.1:1320` default
+      Fail: STOP, set env, verify, rerun
