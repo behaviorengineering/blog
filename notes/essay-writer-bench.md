@@ -542,6 +542,18 @@ No commits under `internal/pipelines/essays` between `85ce597` and `9ae887d`. Th
 | Featured (`polypus_gemma_4_31b`, thinking off) | `084e16a2` | 9.2 lock, second compensate | conundrum (word band, essay contract, roster cadence) | 12.3 min |
 | Featured thinking (`polypus_gemma_4_31b_thinking`, thinking on) | `98f02f74` | 4.0 fail, 5 tries | hook (stitch, then repair-plan format) | 6.2 min |
 
+## 2026-12-09 thinking 472ec43
+
+Competition pipelines tip `472ec43` (ndjson `pipelines dev 472ec43ee157`). Source `a03acf5d-4e6e-4de7-a85c-1bfb7d190974` not mutated. `--content-form opinion_essay`. Scorecard: `tmp/bench/essays-writers-31b-thinking-472ec43.json`. Suite pass: false. Operator exported `POLYPUS_BASE_URL` to the Tailscale Polypus host before the run.
+
+Since catalog tip `9ae887d`: essay compensate prompts aligned with the rewriter contract (#92), strop pin for CDATA closer repair (#93), and benches doc for Polypus env (#94). Writers in this suite: `polypus_gemma_4_31b_thinking` only.
+
+| Writer | Clone | Hook | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Thinking (`polypus_gemma_4_31b_thinking`, thinking on) | `433fbdf9` | 8.9 lock, first compensate | conundrum (word band 356, actor subjects) | 9.6 min |
+
+Hook tries 1 and 2 scored 4.0 (roster cadence, then transition into the cocaine-cousin bullet). Try 3 passed hook on compensate 8.9. Conundrum died after three tries and two compensate tries at 4.0. No CDATA EOF and no identical inference stop on this tip.
+
 ## Where the pick stands
 
 Not made. The Gate accepted nobody.

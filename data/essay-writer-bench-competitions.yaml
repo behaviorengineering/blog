@@ -6,6 +6,22 @@
 source_piece_id: a03acf5d-4e6e-4de7-a85c-1bfb7d190974
 
 competitions:
+  - id: 2026-12-09-thinking-472ec43
+    date: "2026-12-09"
+    label: "9 Dec thinking 472ec43"
+    content_form: opinion_essay
+    pipelines_tip: 472ec43
+    scorecard: providers/content-pipelines/tmp/bench/essays-writers-31b-thinking-472ec43.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-31b-thinking-472ec43
+    notes_heading: "## 2026-12-09 thinking 472ec43"
+    writers:
+      - polypus_gemma_4_31b_thinking
+    previous_id: 2026-12-08-31b-thinking
+    changed_from_previous: >-
+      Pipelines tip 472ec43 (was 9ae887d on the last catalog entry). #92 compensate repair contract,
+      #93 strop CDATA closer pin (fixes identical inference EOF on citations), #94 benches Polypus
+      env doc. This suite is one lane only: polypus_gemma_4_31b_thinking with POLYPUS_BASE_URL set.
+
   - id: 2026-12-08-31b-thinking
     date: "2026-12-08"
     label: "8 Dec 31B pair"
