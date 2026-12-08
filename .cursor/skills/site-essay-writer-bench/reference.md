@@ -40,29 +40,7 @@ providers/content-pipelines/tmp/bench/
 
 **Lock threshold:** hook phase passes at score ≥ 8.0 when the log contains `Composition phase hook passed (score N)`.
 
-## Live bench (`pipelines essays bench writers`)
-
-When the operator asks the agent to run the bench (outside canvas-only scope):
-
-- MUST export **`POLYPUS_BASE_URL`** (gateway host only, no `/v1`) in the shell that starts the parent `pipelines` process. MAY also set **`POLYPUS_URL`** when the operator uses that alias. Writer bench spawns child `pipelines essays composition generate` processes; they inherit this environment. If both are unset when operator `config.yaml` loads, every `polypus_*` provider resolves to **`http://127.0.0.1:1320`** (content-pipelines default).
-- MUST use the same gateway the operator actually runs (often **`POLYPUS_BASE_URL` in** `providers/content-pipelines/process-compose.yaml`, for example a tailscale Polypus URL). MUST NOT assume loopback `:1320` is up.
-- BEFORE starting lanes: verify reachability, for example `curl -sf "${POLYPUS_BASE_URL}/v1/models"`. IF connection refused or timeout: STOP; say Polypus env is missing or the gateway is down; do not start the bench.
-- Live runs need full permissions: `required_permissions: ["all"]` when the agent invokes the bench (Postgres and Polypus).
-
-Example:
-
-```bash
-cd providers/content-pipelines  # or content-pipelines repo root
-POLYPUS_BASE_URL=https://polypus-local.manticore-powan.ts.net \
-POLYPUS_URL=https://polypus-local.manticore-powan.ts.net \
-pipelines essays bench writers \
-  --source-piece-id … \
-  --providers … \
-  --base-config "$HOME/.config/content-pipelines/config.yaml" \
-  …
-```
-
-See `providers/content-pipelines/README.md` (Polypus env) and `docs/testing/benches.md`.
+**Live bench env:** when the operator asks to rerun `pipelines essays bench writers`, follow `providers/content-pipelines/docs/testing/benches.md` section **Polypus environment (live lanes)**. Do not duplicate that procedure here.
 
 ## Pipeline competition (fair compare)
 
