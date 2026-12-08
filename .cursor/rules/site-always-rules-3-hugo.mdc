@@ -295,3 +295,4 @@ themes/LoveIt/exampleSite/content/posts/
 **Reset local preview to publish `main`?** → **`go tool task preview-reset`** (same skill; stays on **`site-preview`**)
 **Facebook post (friends/family, ES or EN)?** → `.cursor/skills/site-facebook-post/SKILL.md`
 **Essays pipeline (content-pipelines MCP, command center, arc/composition/review)?** → `.cursor/skills/essay-command-center/SKILL.md` (owned by content-pipelines-mcp; soft-linked via `scripts/link-providers.sh`; verifier: `.cursor/agents/essay-verifier.md`)
+**Essay writer bench history / canvas (competition list, changelog, writers)?** → `.cursor/skills/site-essay-writer-bench/SKILL.md` + `data/essay-writer-bench-competitions.yaml` (after `pipelines essays bench writers`; narrative in `notes/essay-writer-bench.md`)

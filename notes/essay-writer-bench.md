@@ -1,5 +1,9 @@
 # Essay writer bench
 
+**Competition catalog:** [`data/essay-writer-bench-competitions.yaml`](../data/essay-writer-bench-competitions.yaml) groups fair writer bake-offs (same pipeline setup). Append a row when gates, prompts, or pipelines tip change.
+
+**Visual bench canvas:** load `.cursor/skills/site-essay-writer-bench/SKILL.md` for **bench history** or **bench canvas** (competition list, changelog, then writers from suite JSON and `run.ndjson`).
+
 This file is the record. It holds the task, how each test ran, what each writer produced, and what each judge said. A later decision does not need a chat, a log, or another folder.
 
 The pick is not made.
@@ -47,6 +51,16 @@ A judge is graded on one extra thing: does the judge catch prose that wastes the
 ## How a bench run works
 
 The bench clones the source piece once per writer, points only that clone at the named writer, and asks for a composition. Two clones run at a time. A failure in one lane does not stop the others. The source piece is not the thing being generated.
+
+## Pipeline competitions (fair compare)
+
+Hook scores and middle-fail callouts are **comparable only inside one competition**. A competition is one bench setup: same source piece, same `--content-form`, same `providers/content-pipelines` commit (**pipelines tip**), and the same composition gates, voicechecks, and prompts that would change output or scores.
+
+Changing the pipeline (new gate rule, voicecheck, plan step, or composition prompt) starts a **new competition**. Record it in a new dated section here with pipelines tip, content form, writers, and scorecard path. Do not merge results into an older competition or imply one leaderboard across tips.
+
+Writer choice (Haiku vs Gemma vs turbo), thinking on/off, and model id are **variables within** a competition, not a new competition by themselves.
+
+Canvas rule: `.cursor/skills/site-essay-writer-bench/SKILL.md` MUST NOT put writers from different competitions on one hook bar chart unless the operator explicitly asked for a labeled cross-cohort view.
 
 ## 2026-11-29 Haiku
 
@@ -503,6 +517,30 @@ Gemma hook, first attempt:
 > Parents often hand over a diagnosis and a prescription with the assumption that the classroom teacher understands the chemistry at play.
 
 The check is doing the job the tests already name. `TestStitchFeedback_scienceParagraphChangesSubject` expects a fail when a school sentence jumps to clinicians with no shared content word. `TestStitchFeedback_stitchedSciencePasses` shows the pass: keep "methylphenidate" / "pumps" across the joint. The writers did not stitch.
+
+## 2026-12-07 turbo plus thinking
+
+Competition pipelines tip `85ce597` (ndjson `pipelines dev 85ce5975fb68` / `85ce5975fb68-dirty`). Source `a03acf5d-4e6e-4de7-a85c-1bfb7d190974` not mutated. `--content-form opinion_essay`. Scorecard: `tmp/bench/essays-writers-turbo-thinking.json`. Suite pass: false.
+
+| Writer | Clone | Hook | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Turbo (`polypus_gemma_4_31b_turbo`, thinking on) | `016005ae` | 4.0 fail, 5 tries | hook | 4.1 min |
+| Featured (`polypus_gemma_4_31b`, thinking off) | `da4d3e94` | 8.3 lock, try 1 | assembly (roster cadence) | 11.9 min |
+| Turbo off (`polypus_gemma_4_31b_turbo_off`, thinking off) | `bcd69503` | 4.0 fail, 5 tries | hook | 3.2 min |
+| Featured thinking (`polypus_gemma_4_31b_thinking`, thinking on) | `a2dc93cf` | 8.8 lock, try 2 | conundrum (word band, roster, meta-discourse) | 7.4 min |
+
+All four live lanes are 7 Dec, tip `85ce597`, same suite. Turbo (on or off) died at hook. Featured without thinking reached assembly. Featured with thinking locked hook then died in the middle. The 4 Dec featured clone `5d5ca899` stays on the 4 Dec competition.
+
+## 2026-12-08 featured Gemma and thinking
+
+Competition pipelines tip `9ae887d` (ndjson `pipelines dev 9ae887d97ef2`). Source `a03acf5d-4e6e-4de7-a85c-1bfb7d190974` not mutated. `--content-form opinion_essay`. Scorecard: `tmp/bench/essays-writers-31b-thinking-2026-12-08.json`. Suite pass: false.
+
+No commits under `internal/pipelines/essays` between `85ce597` and `9ae887d`. The judge wire changed in #89 (Wire critique-then-JEV chained evaluators). The strop pin moved to "Teach consolidators that LEAF RANK names the dinged parent hole." Writers in this suite: `polypus_gemma_4_31b` (thinking off) and `polypus_gemma_4_31b_thinking` (thinking on). The 7 Dec lanes stay on the 7 Dec competition.
+
+| Writer | Clone | Hook | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Featured (`polypus_gemma_4_31b`, thinking off) | `084e16a2` | 9.2 lock, second compensate | conundrum (word band, essay contract, roster cadence) | 12.3 min |
+| Featured thinking (`polypus_gemma_4_31b_thinking`, thinking on) | `98f02f74` | 4.0 fail, 5 tries | hook (stitch, then repair-plan format) | 6.2 min |
 
 ## Where the pick stands
 
