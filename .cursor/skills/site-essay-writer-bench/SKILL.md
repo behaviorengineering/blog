@@ -18,7 +18,7 @@ description: >-
 
 Load when the operator names **present the bench**, **bench canvas**, **bench history**, **visualize writer bench**, **show bench results**, or **essay writer bench**, or when they ask to see writer bench output **visually** after `pipelines essays bench writers`.
 
-**Catalog:** [`data/essay-writer-bench-competitions.yaml`](../../../data/essay-writer-bench-competitions.yaml) is the historical competition index (newest first in canvases). **Narrative:** [`notes/essay-writer-bench.md`](../../../notes/essay-writer-bench.md). Operator command: `providers/content-pipelines` `pipelines essays bench writers` (see `providers/content-pipelines/docs/testing/benches.md`).
+**Catalog:** [`data/essay-writer-bench-competitions.yaml`](../../../data/essay-writer-bench-competitions.yaml) is the historical competition index (newest first in canvases). **Narrative:** [`notes/essay-writer-bench.md`](../../../notes/essay-writer-bench.md). Operator command: `providers/content-pipelines` `pipelines essays bench writers` (see `providers/content-pipelines/docs/testing/benches.md`, including **Polypus environment (live lanes)** when rerunning).
 
 ## Core constraints
 
@@ -256,9 +256,18 @@ For **bench history** default canvas: embed full catalog and extracts for compet
 
 MUST link the canvas with a markdown link using the **full absolute path** to the `.canvas.tsx` file. MAY add one sentence on opening it beside the chat. MUST NOT dump the full hook text in chat when the canvas shipped.
 
+## Live bench (operator-requested rerun)
+
+When the operator asks to run or restart `pipelines essays bench writers`, this skill's canvas steps are optional.
+
+**CONSTRAINT:** MUST Read and follow `providers/content-pipelines/docs/testing/benches.md` section **Polypus environment (live lanes)** before starting the command. That doc owns `POLYPUS_BASE_URL`, child inheritance, and the health check.
+
+- Enforcement: Quote the env and health check from that procedure, or STOP before lanes
+- Violation: STOP, load benches.md, fix env, rerun
+
 ## Out of scope
 
-- Live `pipelines essays bench writers` rerun unless the operator asks separately
+- Live `pipelines essays bench writers` rerun unless the operator asks separately (when they do, follow benches.md **Polypus environment**)
 - Polish, translation, or sayings benches
 - ACE / Meilisearch learnings wiring
 - Edits under `providers/content-pipelines` for canvas emission
@@ -305,3 +314,8 @@ MUST link the canvas with a markdown link using the **full absolute path** to th
       Method: Grep `bench history` in `.cursor/rules/site-always-rules-01-human-interaction.mdc`
       Pass: Present
       Fail: STOP, add trigger
+
+- [ ] **Live bench Polypus env:** when this turn reran `bench writers`, followed `providers/content-pipelines/docs/testing/benches.md` **Polypus environment**
+      Method: Read benches.md before the shell command
+      Pass: Env exported and gateway checked per that section
+      Fail: STOP, follow benches.md, rerun

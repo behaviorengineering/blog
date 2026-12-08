@@ -40,6 +40,8 @@ providers/content-pipelines/tmp/bench/
 
 **Lock threshold:** hook phase passes at score ≥ 8.0 when the log contains `Composition phase hook passed (score N)`.
 
+**Live bench env:** when the operator asks to rerun `pipelines essays bench writers`, follow `providers/content-pipelines/docs/testing/benches.md` section **Polypus environment (live lanes)**. Do not duplicate that procedure here.
+
 ## Pipeline competition (fair compare)
 
 **Rules:**
