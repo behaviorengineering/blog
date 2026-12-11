@@ -4,10 +4,11 @@ description: >-
   Presents pipelines essays bench writers results as a Cursor canvas: hook lock
   vs middle fail, writer pills, hook attempts, and fail callouts. Loads when the
   operator asks to present the bench, bench canvas, bench history, visualize
-  writer bench, show bench results, or essay writer bench, or after a writers
-  bench run when they want the visual. Reads data/essay-writer-bench-competitions.yaml
-  for the historical list and changelog; extracts writers from suite JSON and
-  per-lane run.ndjson; does not rerun the bench or edit content pipelines.
+  writer bench, show bench results, or essay writer bench, and ALWAYS after a
+  live writers (or other tmp/bench) run in the same turn. Reads
+  data/essay-writer-bench-competitions.yaml for the historical list and changelog;
+  extracts writers from suite JSON and per-lane run.ndjson; does not rerun the
+  bench or edit content pipelines.
 ---
 
 # Essay writer bench canvas
@@ -16,7 +17,7 @@ description: >-
 
 ## When to load
 
-Load when the operator names **present the bench**, **bench canvas**, **bench history**, **visualize writer bench**, **show bench results**, or **essay writer bench**, or when they ask to see writer bench output **visually** after `pipelines essays bench writers`.
+Load when the operator names **present the bench**, **bench canvas**, **bench history**, **visualize writer bench**, **show bench results**, or **essay writer bench**, and ALWAYS in the same turn after a live `pipelines essays bench writers` (or polish, translation, or sayings) run that wrote `tmp/bench/`. A chat-only scorecard is not a finished bench.
 
 **Catalog:** [`data/essay-writer-bench-competitions.yaml`](../../../data/essay-writer-bench-competitions.yaml) is the historical competition index (newest first in canvases). **Narrative:** [`notes/essay-writer-bench.md`](../../../notes/essay-writer-bench.md). Operator command: `providers/content-pipelines` `pipelines essays bench writers` (see `providers/content-pipelines/docs/testing/benches.md`, including **Polypus environment (live lanes)** when rerunning).
 
@@ -154,7 +155,7 @@ Bench canvas skill: YES: [quote trigger] / NO
 Decision: LOAD | SKIP
 ```
 
-IF SKIP: do not run this skill's extract or canvas write.
+IF this turn ran a live bench that wrote `tmp/bench/`: Decision is LOAD even when the operator did not name a canvas phrase. IF SKIP: do not run this skill's extract or canvas write.
 
 ## Step 0. Load competition catalog
 
@@ -258,9 +259,29 @@ MUST link the canvas with a markdown link using the **full absolute path** to th
 
 ## Live bench (operator-requested rerun)
 
-When the operator asks to run or restart `pipelines essays bench writers`, this skill's canvas steps are optional.
+When the operator asks to run or restart `pipelines essays bench writers`, this skill's canvas steps are required in the same turn after the command exits (zero or non-zero).
 
 **CONSTRAINT:** MUST Read and follow `providers/content-pipelines/docs/testing/benches.md` section **Polypus environment (live lanes)** before starting the command. That doc owns `POLYPUS_BASE_URL`, child inheritance, and the health check.
+
+**CONSTRAINT:** MUST extract the new suite JSON and write or update the canvas before the user-facing reply. MUST NOT treat canvas as a follow-up the operator has to request.
+
+- Enforcement: this turn produced a `.canvas.tsx` after the bench process exited
+- Violation: STOP, extract, write the canvas, then send
+
+CORRECT:
+```text
+bench writers exits 1 (one lane failed hook)
+→ extract both lanes
+→ update essay-writer-bench-history.canvas.tsx
+→ chat links the canvas
+```
+
+PROHIBITED:
+```text
+bench writers exits 1
+→ report pass false and clone ids in chat
+→ canvas left for later
+```
 
 - Enforcement: Quote the env and health check from that procedure, or STOP before lanes
 - Violation: STOP, load benches.md, fix env, rerun
@@ -319,3 +340,8 @@ When the operator asks to run or restart `pipelines essays bench writers`, this 
       Method: Read benches.md before the shell command
       Pass: Env exported and gateway checked per that section
       Fail: STOP, follow benches.md, rerun
+
+- [ ] **Visible output:** if this turn ran a live bench, a `.canvas.tsx` was written or updated
+      Method: canvas path exists; chat links it
+      Pass: canvas file this turn
+      Fail: STOP, write the canvas, then send
