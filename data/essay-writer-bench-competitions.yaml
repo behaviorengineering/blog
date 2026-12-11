@@ -10,7 +10,7 @@ competitions:
     date: "2026-12-11"
     label: "11 Dec precomp hook"
     content_form: video
-    pipelines_tip: e3455b9
+    pipelines_tip: 70cbb58
     scorecard: providers/content-pipelines/tmp/bench/essays-writers-precomp-e3455b9.json
     lane_dir: providers/content-pipelines/tmp/bench/essays-writers-precomp-e3455b9
     notes_heading: "## 2026-12-11 precomposition hook e3455b9"
@@ -22,8 +22,9 @@ competitions:
       Pre-composition writer bench only: essays bench writers and composition generate accept
       --until-phase hook so the walk stops after the first pass (phase_plan plus locked opening).
       Source piece 2c648910-bbfc-4b57-b221-5d7df3091745 (video, consciousness Bach pick), not the
-      spine piece. Pipelines tip e3455b9 with until-phase wiring local to the feat/until-phase-bench
-      worktree at run time. Same judge stack as full-essay benches; middle passes never ran.
+      spine piece. Live run used pre-merge checkout e3455b9; catalog pipelines_tip 70cbb58 is
+      content-pipelines main after PR #98 (--until-phase). Same judge stack as full-essay benches;
+      middle passes never ran.
 
   - id: 2026-12-09-thinking-472ec43
     date: "2026-12-09"

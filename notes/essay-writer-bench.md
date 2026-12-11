@@ -546,7 +546,7 @@ No commits under `internal/pipelines/essays` between `85ce597` and `9ae887d`. Th
 
 Pre-composition competition: hook pass only on the picked reader arc. Source `2c648910-bbfc-4b57-b221-5d7df3091745` (video consciousness piece, Bach arc), not mutated. `--content-form video`. Child argv included `--until-phase hook`. Scorecard: `providers/content-pipelines/tmp/bench/essays-writers-precomp-e3455b9.json`. Suite pass: true. Operator exported Polypus to the Tailscale gateway before the run.
 
-Writers: `polypus_gemma_4_31b_thinking` and `polypus_gpt_6_luna_flex` as composition generators only. Pipelines tip `e3455b9` plus local until-phase slice (not on origin/main yet).
+Writers: `polypus_gemma_4_31b_thinking` and `polypus_gpt_6_luna_flex` as composition generators only. Bench ran at pipelines `e3455b9` with local until-phase wiring; fair-compare tip on main is `70cbb58` (PR #98 merged).
 
 | Writer | Clone | Hook compensate | Time |
 | --- | --- | --- | --- |
