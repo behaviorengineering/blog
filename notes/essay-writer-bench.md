@@ -542,6 +542,19 @@ No commits under `internal/pipelines/essays` between `85ce597` and `9ae887d`. Th
 | Featured (`polypus_gemma_4_31b`, thinking off) | `084e16a2` | 9.2 lock, second compensate | conundrum (word band, essay contract, roster cadence) | 12.3 min |
 | Featured thinking (`polypus_gemma_4_31b_thinking`, thinking on) | `98f02f74` | 4.0 fail, 5 tries | hook (stitch, then repair-plan format) | 6.2 min |
 
+## 2026-12-11 precomposition hook e3455b9
+
+Pre-composition competition: hook pass only on the picked reader arc. Source `2c648910-bbfc-4b57-b221-5d7df3091745` (video consciousness piece, Bach arc), not mutated. `--content-form video`. Child argv included `--until-phase hook`. Scorecard: `providers/content-pipelines/tmp/bench/essays-writers-precomp-e3455b9.json`. Suite pass: true. Operator exported Polypus to the Tailscale gateway before the run.
+
+Writers: `polypus_gemma_4_31b_thinking` and `polypus_gpt_6_luna_flex` as composition generators only. Pipelines tip `e3455b9` plus local until-phase slice (not on origin/main yet).
+
+| Writer | Clone | Hook compensate | Time |
+| --- | --- | --- | --- |
+| Gemma 31B thinking | `441ada6c` | 9.3 lock | 4.1 min |
+| Luna 6 flex | `913aa154` | 9.4 lock | 4.1 min |
+
+Both lanes stayed on `plan_step` hook only (no conundrum, fork, landing, or assembly). Each ndjson shows `phase_plan` in the hook generation stream.
+
 ## 2026-12-09 thinking 472ec43
 
 Competition pipelines tip `472ec43` (ndjson `pipelines dev 472ec43ee157`). Source `a03acf5d-4e6e-4de7-a85c-1bfb7d190974` not mutated. `--content-form opinion_essay`. Scorecard: `tmp/bench/essays-writers-31b-thinking-472ec43.json`. Suite pass: false. Operator exported `POLYPUS_BASE_URL` to the Tailscale Polypus host before the run.
