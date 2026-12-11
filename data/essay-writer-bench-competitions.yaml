@@ -6,6 +6,25 @@
 source_piece_id: a03acf5d-4e6e-4de7-a85c-1bfb7d190974
 
 competitions:
+  - id: 2026-12-11-precomp-hook-e3455b9
+    date: "2026-12-11"
+    label: "11 Dec precomp hook"
+    content_form: video
+    pipelines_tip: e3455b9
+    scorecard: providers/content-pipelines/tmp/bench/essays-writers-precomp-e3455b9.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-precomp-e3455b9
+    notes_heading: "## 2026-12-11 precomposition hook e3455b9"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-09-thinking-472ec43
+    changed_from_previous: >-
+      Pre-composition writer bench only: essays bench writers and composition generate accept
+      --until-phase hook so the walk stops after the first pass (phase_plan plus locked opening).
+      Source piece 2c648910-bbfc-4b57-b221-5d7df3091745 (video, consciousness Bach pick), not the
+      spine piece. Pipelines tip e3455b9 with until-phase wiring local to the feat/until-phase-bench
+      worktree at run time. Same judge stack as full-essay benches; middle passes never ran.
+
   - id: 2026-12-09-thinking-472ec43
     date: "2026-12-09"
     label: "9 Dec thinking 472ec43"
