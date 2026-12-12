@@ -17,49 +17,12 @@ competitions:
     writers:
       - polypus_gemma_4_31b_thinking
       - polypus_gpt_6_luna_flex
-    previous_id: 2026-12-11-precomp-hook-70cbb58
+    previous_id: 2026-12-09-thinking-472ec43
     changed_from_previous: >-
       Pipelines tip d531806 (#104 stitchable journey plan). Plan passes emit five labeled
       lines (HOOK, BLOCK 1-3, CLOSE) with concrete moves and Go validation on labels.
-      Since 70cbb58: #102 split plan before hook, #103 plan-phase mandatory fields only.
-      Gemma plan 9.2 try 2; hook 7.5 compensate 2. Luna plan 8.6 try 1; hook 9.4 compensate 2.
-      Serial lanes, suite pass true.
-
-  - id: 2026-12-11-precomp-hook-70cbb58
-    date: "2026-12-11"
-    label: "11 Dec precomp on main"
-    content_form: video
-    pipelines_tip: 70cbb58
-    scorecard: providers/content-pipelines/tmp/bench/essays-writers-precomp-70cbb58.json
-    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-precomp-70cbb58
-    notes_heading: "## 2026-12-11 precomposition hook 70cbb58"
-    writers:
-      - polypus_gemma_4_31b_thinking
-      - polypus_gpt_6_luna_flex
-    previous_id: 2026-12-11-precomp-hook-e3455b9
-    changed_from_previous: >-
-      Same --until-phase hook pair on content-pipelines main after PR #98 (70cbb58).
-      Scorecard is a new suite, not the e3455b9 folder. Gemma thinking locked hook;
-      Luna flex died on hook gates.
-
-  - id: 2026-12-11-precomp-hook-e3455b9
-    date: "2026-12-11"
-    label: "11 Dec precomp hook"
-    content_form: video
-    pipelines_tip: e3455b9
-    scorecard: providers/content-pipelines/tmp/bench/essays-writers-precomp-e3455b9.json
-    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-precomp-e3455b9
-    notes_heading: "## 2026-12-11 precomposition hook e3455b9"
-    writers:
-      - polypus_gemma_4_31b_thinking
-      - polypus_gpt_6_luna_flex
-    previous_id: 2026-12-09-thinking-472ec43
-    changed_from_previous: >-
-      Pre-composition writer bench only: essays bench writers and composition generate accept
-      --until-phase hook so the walk stops after the first pass (phase_plan plus locked opening).
-      Source piece 2c648910-bbfc-4b57-b221-5d7df3091745 (video, consciousness Bach pick), not the
-      spine piece. Live ndjson pipelines tip e3455b9-dirty. Same judge stack as full-essay benches;
-      middle passes never ran. Both writers locked hook.
+      Earlier precomp hook rows were removed. Gemma plan 9.2 try 2; hook 7.5 compensate 2.
+      Luna plan 8.6 try 1; hook 9.4 compensate 2. Serial lanes, suite pass true.
 
   - id: 2026-12-09-thinking-472ec43
     date: "2026-12-09"
