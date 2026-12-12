@@ -6,6 +6,25 @@
 source_piece_id: a03acf5d-4e6e-4de7-a85c-1bfb7d190974
 
 competitions:
+  - id: 2026-12-12-precomp-hook-d531806
+    date: "2026-12-12"
+    label: "12 Dec precomp d531806"
+    content_form: video
+    pipelines_tip: d531806
+    scorecard: providers/content-pipelines/tmp/bench/essays-writers-precomp-d531806.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-precomp-d531806
+    notes_heading: "## 2026-12-12 precomposition hook d531806"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-11-precomp-hook-70cbb58
+    changed_from_previous: >-
+      Pipelines tip d531806 (#104 stitchable journey plan). Plan passes emit five labeled
+      lines (HOOK, BLOCK 1-3, CLOSE) with concrete moves and Go validation on labels.
+      Since 70cbb58: #102 split plan before hook, #103 plan-phase mandatory fields only.
+      Gemma plan 9.2 try 2; hook 7.5 compensate 2. Luna plan 8.6 try 1; hook 9.4 compensate 2.
+      Serial lanes, suite pass true.
+
   - id: 2026-12-11-precomp-hook-70cbb58
     date: "2026-12-11"
     label: "11 Dec precomp on main"

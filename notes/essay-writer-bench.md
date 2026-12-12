@@ -542,6 +542,17 @@ No commits under `internal/pipelines/essays` between `85ce597` and `9ae887d`. Th
 | Featured (`polypus_gemma_4_31b`, thinking off) | `084e16a2` | 9.2 lock, second compensate | conundrum (word band, essay contract, roster cadence) | 12.3 min |
 | Featured thinking (`polypus_gemma_4_31b_thinking`, thinking on) | `98f02f74` | 4.0 fail, 5 tries | hook (stitch, then repair-plan format) | 6.2 min |
 
+## 2026-12-12 precomposition hook d531806
+
+Same pre-composition pair on content-pipelines main (`d531806`, #104 stitchable journey plan). Source `2c648910-bbfc-4b57-b221-5d7df3091745`. `--content-form video`. `--until-phase hook`. Scorecard: `providers/content-pipelines/tmp/bench/essays-writers-precomp-d531806.json`. Suite pass: true. Polypus via Tailscale (`POLYPUS_BASE_URL`).
+
+| Writer | Clone | Hook | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Gemma 31B thinking | `13774dc6` | 7.5 lock compensate 2 | hook (walk stopped) | 4.4 min |
+| Luna 6 flex | `fb0f7259` | 9.4 lock compensate 2 | hook (walk stopped) | 4.3 min |
+
+Both lanes passed plan with HOOK/BLOCK/CLOSE labeled `phase_plan`. Gemma retried plan once (7.4 then 9.2). Hook gates were will_know and actor-subject (Gemma) and actor-subject on bullets (Luna). Middle passes never ran.
+
 ## 2026-12-11 precomposition hook 70cbb58
 
 Same pre-composition pair after `--until-phase` landed on main (`70cbb58`). Source `2c648910-bbfc-4b57-b221-5d7df3091745`. `--content-form video`. `--until-phase hook`. Scorecard: `providers/content-pipelines/tmp/bench/essays-writers-precomp-70cbb58.json`. Suite pass: false.
