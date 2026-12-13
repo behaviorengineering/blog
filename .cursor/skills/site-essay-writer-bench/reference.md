@@ -239,7 +239,7 @@ type Writer = {
   thinking: string;
   hookScore: number;
   hookLocked: boolean;
-  diedAt: string;
+  diedAt: string; // last pipeline step; table shows outcomeLabel, never a bare step on a finished lane
   failSummary: string;
   title: string;
   hook: string;
@@ -255,7 +255,7 @@ type Writer = {
 - MUST NOT use `fontStack`, `useHostTheme` for monospace, or other exports absent from `index.d.ts`.
 - MUST use `Text size="small"` for captions.
 - `BarChart`: `yMax={10}`, `referenceLines={[{ value: 8, label: "lock", tone: "success" }]}`. Arc series name is `Gate score (0–10)`; hook series stays `Hook score`.
-- `Table` `rowTone`: `danger` for hook-fail or arc incomplete row, `warning` for lock-then-middle-fail unless a single-lane canvas, `success` for arc complete with `gate_score`.
+- `Table` headers include Outcome (not Died at). `rowTone`: `danger` for hook-fail or arc incomplete row, `warning` for lock-then-middle-fail unless a single-lane canvas, `success` for arc complete with `gate_score`.
 
 ## Reference canvas
 

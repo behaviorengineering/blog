@@ -127,6 +127,25 @@ Journey plan
 HOOK: ... BLOCK 1: ... BLOCK 2: ... BLOCK 3: ... CLOSE: ...
 ```
 
+**CONSTRAINT:** The writer table Outcome column MUST say whether the lane finished or failed. Complete arc with `gate_score`: `completed weave`. Incomplete arc: `died at elaborate (no plan)`, `died at shortlist`, or `died at weave`. Hook lock then stop: `stopped after hook` or `stopped after plan`. Failures: `died at hook`, `died at first middle`, `died at assembly`. MUST NOT use the header Died at. MUST NOT show a bare step name (`weave`, `hook`) on a finished lane.
+
+- Enforcement: grep the canvas Outcome header and `completed weave` for every complete arc writer; no table header `Died at`
+- Violation: STOP, map `failed_step` through `outcomeLabel`, re-write the canvas
+
+CORRECT:
+```text
+Outcome
+completed weave
+died at elaborate (no plan)
+```
+
+PROHIBITED:
+```text
+Died at
+weave
+elaborate
+```
+
 **CONSTRAINT:** MUST NOT plot writers from different pipeline competitions on one hook-score `BarChart` or one ranked comparison table. MUST NOT call a cross-competition mix a single bake-off. MUST NOT add a writer to a competition's `writers` list, Stats row, or chart because the operator asked to see them "side by side" or "on the Nth."
 
 - Enforcement: Lane-membership gate (below) YES for every writer on that competition
@@ -299,8 +318,8 @@ ndjson has Composition phase hook passed (score N) or retrying: YES: [quote] / N
 Decision: plot_gate_score | plot_hook_score | summary_only
 ```
 
-- IF `plot_gate_score`: embed suite `gate_score` as the chart/table metric. `died_at` is `failed_step` (`shortlist`, `elaborate`, `weave`). Fail callouts from ndjson `EVALUATION_FAILED` (or suite `error` when the card only says `exit status 1`). MUST concatenate `essays_arc_weave` generator chunks and embed the first `candidate_phase_plans` item (five HOOK / BLOCK / CLOSE lines) on the writer card as `plan`. MUST NOT look for `Composition phase hook passed`. MUST NOT leave a complete arc lane with an empty plan preview.
-- IF `plot_hook_score`: hook lock from `Composition phase hook passed (score N)`; retries from `Composition phase hook retrying (score N)`; `died_at` from `failed_step` (for example `hook`, `conundrum`); generator XML `title`, `hook`, first `essay_blocks` item after lock.
+- IF `plot_gate_score`: embed suite `gate_score` as the chart/table metric. Store `failed_step` internally (`shortlist`, `elaborate`, `weave`). Display Outcome, not Died at: complete + `gate_score` is `completed weave`; incomplete is `died at <failed_step>` (elaborate may add `(no plan)`). Fail callouts from ndjson `EVALUATION_FAILED` (or suite `error` when the card only says `exit status 1`). MUST concatenate `essays_arc_weave` generator chunks and embed the first `candidate_phase_plans` item (five HOOK / BLOCK / CLOSE lines) on the writer card as `plan`. MUST NOT look for `Composition phase hook passed`. MUST NOT leave a complete arc lane with an empty plan preview. MUST NOT put `weave` alone in the Outcome column on a complete lane.
+- IF `plot_hook_score`: hook lock from `Composition phase hook passed (score N)`; retries from `Composition phase hook retrying (score N)`; store `failed_step` (for example `hook`, `conundrum`); Outcome is `died at hook`, `stopped after hook` when hook locked, `died at first middle`, or `died at assembly`. Generator XML `title`, `hook`, first `essay_blocks` item after lock.
 - IF `summary_only`: suite JSON complete/error only. MUST NOT invent a hook or gate number.
 
 Fail criteria (both plot decisions): parse `error` / ndjson `EVALUATION_FAILED` and retry info `content` into short `{ id, name, why }` callouts (dedupe by gate name; cap at five per attempt or phase).
@@ -325,7 +344,7 @@ MUST match this hierarchy (history first; see `reference.md` **History browser**
    - `Text` caption: catalog `id`, `pipelines_tip`, `content_form`, `scorecard` path
    - `Row` of `Stat` for writers in this competition (hook score or arc `gate_score` when known)
    - One `BarChart` for this competition only (omit chart when no writer has a numeric hook or gate score from this suite)
-   - `Table`: Writer, Thinking, Hook or Gate, Died at (this competition)
+   - `Table`: Writer, Thinking, Hook or Gate, Outcome (this competition)
    - Writer `Pill`s for lanes with extracted prose; summary table row only when not yet extracted
    - Hook attempts or locked hook + middle cards per Step 3
    - Arc complete lanes: Journey plan card with the five-line weave plan (always, not optional)
@@ -429,6 +448,11 @@ bench arc exits
       Method: grep canvas for the three keys; no `useState` for those
       Pass: `useCanvasState` for all three
       Fail: STOP, switch hooks, re-write the canvas
+
+- [ ] **Outcome column:** table says completed vs died, never Died at weave on a finish
+      Method: grep Outcome header; complete arc rows show `completed weave`
+      Pass: no `Died at` header; complete lanes not labeled `weave` alone
+      Fail: STOP, map through `outcomeLabel`, re-write the canvas
 
 - [ ] **History layout:** competition pills before writer detail; one chart per selection
       Method: Canvas structure review
