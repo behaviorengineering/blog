@@ -28,25 +28,28 @@ Top-level `source_piece_id` is shared across competitions on this bake-off spine
 
 ```text
 providers/content-pipelines/tmp/bench/
-  essays-writers[-<slug>].json     suite scorecard (SuiteCard)
+  essays-writers[-<slug>].json     suite scorecard (SuiteCard) for composition
   essays-writers[-<slug>]/
     <provider>/
       lane.json                    LaneCard snapshot
       run.ndjson                   child process ndjson log
       config-overlay.yaml          per-lane generator provider + thinking flag
+  essays-arc[-<slug>].json         suite scorecard for bench arc (journey-plan weave)
+  essays-arc[-<slug>]/
+    <provider>/                    same lane files; child is arc-proposal generate
 ```
 
-**SuiteCard JSON fields** (see `scorecard.go`): `source_piece_id`, `lanes[].provider`, `lanes[].clone_piece_id`, `lanes[].complete`, `lanes[].failed_step`, `lanes[].error`, `pass`.
+**SuiteCard JSON fields** (see `scorecard.go`): `source_piece_id`, `lanes[].provider`, `lanes[].clone_piece_id`, `lanes[].complete`, `lanes[].failed_step`, `lanes[].error`, `lanes[].gate_score` (arc weave success), `pass`.
 
 **Lock threshold:** hook phase passes at score ≥ 8.0 when the log contains `Composition phase hook passed (score N)`.
 
-**Live bench env:** when the operator asks to rerun `pipelines essays bench writers`, follow `providers/content-pipelines/docs/testing/benches.md` section **Polypus environment (live lanes)**. Do not duplicate that procedure here.
+**Live bench env:** when the operator asks to rerun `pipelines essays bench writers` or `pipelines essays bench arc`, follow `providers/content-pipelines/docs/testing/benches.md` section **Polypus environment (live lanes)**. Do not duplicate that procedure here.
 
 ## Pipeline competition (fair compare)
 
 **Rules:**
 
-- MUST compare hook scores and "who won" only among writers in the **same competition**.
+- MUST compare hook scores, plan scores, or arc `gate_score` and "who won" only among writers in the **same competition**.
 - MUST record each competition in `notes/essay-writer-bench.md` with pipelines tip, `--content-form`, source piece id, writers, and scorecard path.
 - MUST start a new competition when content-pipelines (or shared gate setup) changes anything that would change writer output or judge scores. Writer provider / thinking / turbo choices are in-competition variables.
 - MUST NOT use one hook `BarChart` across competitions. Use one chart per catalog `id`.
@@ -78,8 +81,66 @@ Each line is one JSON object. Prefer scanning in file order.
 | Hook lock | `info` | `Composition phase hook passed (score` |
 | Phase fail marker | `info` | `Composition phase` + `error` in content + `plan_step` |
 | Terminal error | `error` | `message` often `EVALUATION_FAILED:` |
+| Arc child banner | `info` | first line `pipelines ` plus version (not always `pipelines dev <sha>`) |
+| Arc fail in log | stderr/info | `EVALUATION_FAILED:` on exclude/topic conflict; `failed_step` is `shortlist`, `elaborate`, or `weave` |
 
-`failed_step` on the lane card is usually the last `plan_step` when the child exits non-zero (see `parseCompositionNDJSON` in `bench/run.go`).
+`failed_step` on a **writers** lane card is usually the last `plan_step` when the child exits non-zero (see `parseCompositionNDJSON` in `bench/run.go`). On an **arc** lane card it is the last arc-proposal step (`parseArcNDJSON`).
+
+**Arc score:** use suite JSON `lanes[].gate_score`. MUST NOT require `Composition phase hook passed`. If the suite `error` is only `exit status 1`, copy the `EVALUATION_FAILED` line from that lane's `run.ndjson`.
+
+## Generator XML (essays_arc_weave)
+
+Watch for:
+
+```text
+module_start  module=essays_arc_weave  actor=generator
+chunk         module=essays_arc_weave  (append content)
+module_end    module=essays_arc_weave  actor=generator
+```
+
+Concatenate chunks between start and end. Repeated pairs are separate weave generations; use the **last** generation on a complete lane.
+
+**Extract** the first `<item>` inside `<candidate_phase_plans>` (strip CDATA). Keep the five labeled lines:
+
+```text
+HOOK: ...
+BLOCK 1: ...
+BLOCK 2: ...
+BLOCK 3: ...
+CLOSE: ...
+```
+
+Put that text on the canvas writer as `plan` with a real newline after each labeled line.
+
+The history canvas MUST render a Journey plan card whenever `plan` is set. MUST split `plan` on `\n` and render **one `Text` per line**:
+
+```text
+HOOK: ...
+BLOCK 1: ...
+BLOCK 2: ...
+BLOCK 3: ...
+CLOSE: ...
+```
+
+Label (through the colon) is `weight="semibold"`; the rest of the sentence is normal. MUST NOT dump the five lines into one wrapping `Text`. MUST NOT use `white-space: pre-wrap` as the only split. Incomplete lanes (died at `elaborate` / `shortlist`) have no weave; the card may say weave never ran. MUST NOT invent HOOK/BLOCK lines.
+
+CORRECT canvas body:
+
+```tsx
+<Stack gap={12}>
+  {lines.map((line, i) => (
+    <Text key={i}>
+      <Text as="span" weight="semibold">{label}</Text> {rest}
+    </Text>
+  ))}
+</Stack>
+```
+
+PROHIBITED canvas body:
+
+```tsx
+<Text>{writer.plan}</Text>
+```
 
 ## Generator XML (essays_composition)
 
@@ -145,7 +206,7 @@ selected competition only:
   Stats, one BarChart, Table, writer Pills, prose cards
 ```
 
-MUST keep `selectedCompetitionId` in `useState`. MUST filter all writer arrays by `catalogId === selectedCompetitionId`.
+MUST keep `selectedCompetitionId`, `selectedWriterId`, and `selectedAttempt` in `useCanvasState` (not `useState`) so a reload restores the last navigation. MUST filter all writer arrays by `catalogId === selectedCompetitionId`.
 
 ## Canvas layout template (structural)
 
@@ -193,8 +254,8 @@ type Writer = {
 - MUST import `BarChart` from `cursor/canvas` (not `cursor/canvas/charts` unless that path is re-exported; prefer main package per existing bench canvas).
 - MUST NOT use `fontStack`, `useHostTheme` for monospace, or other exports absent from `index.d.ts`.
 - MUST use `Text size="small"` for captions.
-- `BarChart`: `yMax={10}`, `referenceLines={[{ value: 8, label: "lock", tone: "success" }]}`.
-- `Table` `rowTone`: `danger` for hook-fail row, `warning` for lock-then-middle-fail unless a single-lane canvas.
+- `BarChart`: `yMax={10}`, `referenceLines={[{ value: 8, label: "lock", tone: "success" }]}`. Arc series name is `Gate score (0–10)`; hook series stays `Hook score`.
+- `Table` `rowTone`: `danger` for hook-fail or arc incomplete row, `warning` for lock-then-middle-fail unless a single-lane canvas, `success` for arc complete with `gate_score`.
 
 ## Reference canvas
 

@@ -6,6 +6,60 @@
 source_piece_id: a03acf5d-4e6e-4de7-a85c-1bfb7d190974
 
 competitions:
+  - id: 2026-12-13-arc-f784a0b-r6
+    date: "2026-12-13"
+    label: "13 Dec arc weave r6"
+    content_form: video
+    pipelines_tip: 3592f3f-dirty
+    scorecard: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r6.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r6
+    notes_heading: "## 2026-12-13 arc weave r6"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-13-arc-f784a0b-r5
+    changed_from_previous: >-
+      Same bench arc pair and the same dirty tip (3592f3f-dirty, local overlay
+      fixes on #106). New clones. Gemma completed weave (gate 6.29). Luna died
+      at elaborate: exclude line vs machine_consciousness_hypothesis. Suite pass
+      false.
+
+  - id: 2026-12-13-arc-f784a0b-r5
+    date: "2026-12-13"
+    label: "13 Dec arc weave r5"
+    content_form: video
+    pipelines_tip: 3592f3f-dirty
+    scorecard: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r5.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r5
+    notes_heading: "## 2026-12-13 arc weave r5"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-13-arc-f784a0b-r4
+    changed_from_previous: >-
+      Same command and tip. New clones. Both lanes completed weave. Luna flex
+      gate 8.31; Gemma thinking gate 5.58. Suite pass true.
+
+  - id: 2026-12-13-arc-f784a0b-r4
+    date: "2026-12-13"
+    label: "13 Dec arc weave r4"
+    content_form: video
+    pipelines_tip: 3592f3f-dirty
+    scorecard: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r4.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r4
+    notes_heading: "## 2026-12-13 arc weave r4"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-11-precomp-hook-70cbb58
+    changed_from_previous: >-
+      New lane: pipelines essays bench arc (PR #106) instead of composition
+      --until-phase hook. Journey plan and gate_score come from arc weave.
+      Source still 2c648910 video. Gemma gate 7.08 complete; Luna died at
+      elaborate on topic exclude vs machine_consciousness_hypothesis. Live
+      binary bench-arc-fix4 3592f3f-dirty. Essays-path commits since 70cbb58
+      include #99-#106 (plan stitch, arc weave, bench arc).
+
   - id: 2026-12-11-precomp-hook-70cbb58
     date: "2026-12-11"
     label: "11 Dec precomp on main"
