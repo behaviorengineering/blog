@@ -542,6 +542,43 @@ No commits under `internal/pipelines/essays` between `85ce597` and `9ae887d`. Th
 | Featured (`polypus_gemma_4_31b`, thinking off) | `084e16a2` | 9.2 lock, second compensate | conundrum (word band, essay contract, roster cadence) | 12.3 min |
 | Featured thinking (`polypus_gemma_4_31b_thinking`, thinking on) | `98f02f74` | 4.0 fail, 5 tries | hook (stitch, then repair-plan format) | 6.2 min |
 
+## 2026-12-13 arc weave r6
+
+Competition pipelines tip `3592f3f-dirty` (ndjson `pipelines bench-arc-fix4 3592f3fcd11f-dirty`). Source `2c648910-bbfc-4b57-b221-5d7df3091745` not mutated. `--content-form video`. Command: `pipelines essays bench arc`. Scorecard: `providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r6.json`. Suite pass: false.
+
+Same setup as r5. New clones. Gemma completed weave. Luna died at elaborate on the topic-exclude gate.
+
+| Writer | Clone | Gate | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Gemma 31B thinking | `8d1feaa5` | 6.29 | weave complete | 4.6 min |
+| Luna 6 flex | `540ad5bf` | n/a | elaborate (exclude vs machine_consciousness_hypothesis) | 1.0 min |
+
+Luna ndjson: `EVALUATION_FAILED: exclude line "Any claim that machine consciousness has already been demonstrated." conflicts with selected topic "machine_consciousness_hypothesis"`.
+
+## 2026-12-13 arc weave r5
+
+Competition pipelines tip `3592f3f-dirty`. Source `2c648910-bbfc-4b57-b221-5d7df3091745`. `--content-form video`. `pipelines essays bench arc`. Scorecard: `providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r5.json`. Suite pass: true.
+
+Both lanes completed weave. Thinking: Gemma overlay `thinking: true`; Luna overlay has no thinking flag (`n/a`).
+
+| Writer | Clone | Gate | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Luna 6 flex | `cb37534b` | 8.31 | weave complete | 4.2 min |
+| Gemma 31B thinking | `48a53860` | 5.58 | weave complete | 3.9 min |
+
+## 2026-12-13 arc weave r4
+
+First live `pipelines essays bench arc` pair that finished a weave after overlay/topic-copy fixes. Pipelines tip `3592f3f-dirty` (local binary `bench-arc-fix4` on worktree `feat/bench-arc`; merged #106 is `f784a0b`). Source `2c648910-bbfc-4b57-b221-5d7df3091745`. `--content-form video`. Scorecard: `providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r4.json`. Suite pass: false.
+
+Prior catalog row was composition `--until-phase hook` on `70cbb58`. Since that tip, essays-path commits include plan stitch (#104), arc weave (#105), and bench arc (#106).
+
+| Writer | Clone | Gate | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Gemma 31B thinking | `e25934da` | 7.08 | weave complete | 3.4 min |
+| Luna 6 flex | `cd0f3fb9` | n/a | elaborate (exclude vs machine_consciousness_hypothesis) | 1.7 min |
+
+Luna ndjson: `EVALUATION_FAILED: exclude line "Treating machine consciousness as established fact." conflicts with selected topic "machine_consciousness_hypothesis"`.
+
 ## 2026-12-11 precomposition hook 70cbb58
 
 Same pre-composition pair after `--until-phase` landed on main (`70cbb58`). Source `2c648910-bbfc-4b57-b221-5d7df3091745`. `--content-form video`. `--until-phase hook`. Scorecard: `providers/content-pipelines/tmp/bench/essays-writers-precomp-70cbb58.json`. Suite pass: false.

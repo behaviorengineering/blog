@@ -2,16 +2,16 @@
 alwaysApply: true
 description: >-
   After any live site pipeline bench, the deliverable is a Cursor canvas, not a
-  chat scorecard. Triggers: bench, writers bench, polish bench, translation
-  bench, catchiness, anti-ai, ideation bench, tmp/bench, scorecard, present the
-  bench, canvas.
+  chat scorecard. Triggers: bench, writers bench, bench arc, polish bench,
+  translation bench, catchiness, anti-ai, ideation bench, tmp/bench, scorecard,
+  present the bench, canvas.
 ---
 
 # Site bench visible output (always overlay)
 
 **CONSTRAINT:** A live pipeline bench is not done until a Cursor canvas shows that run.
 
-- MUST: after `pipelines essays bench writers` (or polish, translation, or a sayings bench that writes `tmp/bench/`), load `.cursor/skills/site-essay-writer-bench/SKILL.md` and write or update the canvas from the suite JSON and `run.ndjson` in the same turn
+- MUST: after `pipelines essays bench writers`, `pipelines essays bench arc`, or polish, translation, or a sayings bench that writes `tmp/bench/`, load `.cursor/skills/site-essay-writer-bench/SKILL.md` and write or update the canvas from the suite JSON and `run.ndjson` in the same turn
 - MUST: put the canvas at `~/.cursor/projects/<workspace>/canvases/<slug>.canvas.tsx` and link that full path in chat
 - MUST NOT: close the turn with only suite JSON, lane tables, or "pass true/false" in chat
 - MUST NOT: treat "present the bench" as a later optional step after a bench the operator already asked to run
@@ -27,9 +27,24 @@ essays bench writers exits
 → chat is one sentence plus the canvas path
 ```
 
+CORRECT:
+```text
+essays bench arc exits
+→ extract gate_score + ndjson EVALUATION_FAILED
+→ update canvases/essay-writer-bench-history.canvas.tsx
+→ chat is one sentence plus the canvas path
+```
+
 PROHIBITED:
 ```text
 essays bench writers exits
 → chat a two-writer markdown table
 → no .canvas.tsx this turn
+```
+
+PROHIBITED:
+```text
+essays bench arc exits
+→ one-off essays-arc-r5.canvas.tsx
+→ skip catalog and history canvas
 ```

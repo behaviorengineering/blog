@@ -1,11 +1,13 @@
 ---
 name: site-essay-writer-bench
 description: >-
-  Presents pipelines essays bench writers results as a Cursor canvas: hook lock
-  vs middle fail, writer pills, hook attempts, and fail callouts. Loads when the
-  operator asks to present the bench, bench canvas, bench history, visualize
-  writer bench, show bench results, or essay writer bench, and ALWAYS after a
-  live writers (or other tmp/bench) run in the same turn. Reads
+  Presents pipelines essays bench writers and bench arc results as a Cursor
+  canvas: hook lock vs middle fail, arc proposal gate_score, journey-plan
+  preview, writer pills, and fail callouts. Loads when the operator asks to
+  present the bench, bench canvas,
+  bench history, visualize writer bench, show bench results, essay writer bench,
+  bench arc, or ALWAYS after a live writers, bench arc, polish, translation, or
+  sayings run that wrote tmp/bench/. Reads
   data/essay-writer-bench-competitions.yaml for the historical list and changelog;
   extracts writers from suite JSON and per-lane run.ndjson; does not rerun the
   bench or edit content pipelines.
@@ -17,9 +19,9 @@ description: >-
 
 ## When to load
 
-Load when the operator names **present the bench**, **bench canvas**, **bench history**, **visualize writer bench**, **show bench results**, or **essay writer bench**, and ALWAYS in the same turn after a live `pipelines essays bench writers` (or polish, translation, or sayings) run that wrote `tmp/bench/`. A chat-only scorecard is not a finished bench.
+Load when the operator names **present the bench**, **bench canvas**, **bench history**, **visualize writer bench**, **show bench results**, **essay writer bench**, or **bench arc**, and ALWAYS in the same turn after a live `pipelines essays bench writers`, `pipelines essays bench arc`, polish, translation, or sayings run that wrote `tmp/bench/`. A chat-only scorecard is not a finished bench.
 
-**Catalog:** [`data/essay-writer-bench-competitions.yaml`](../../../data/essay-writer-bench-competitions.yaml) is the historical competition index (newest first in canvases). **Narrative:** [`notes/essay-writer-bench.md`](../../../notes/essay-writer-bench.md). Operator command: `providers/content-pipelines` `pipelines essays bench writers` (see `providers/content-pipelines/docs/testing/benches.md`, including **Polypus environment (live lanes)** when rerunning).
+**Catalog:** [`data/essay-writer-bench-competitions.yaml`](../../../data/essay-writer-bench-competitions.yaml) is the historical competition index (newest first in canvases). **Narrative:** [`notes/essay-writer-bench.md`](../../../notes/essay-writer-bench.md). Operator commands: `providers/content-pipelines` `pipelines essays bench writers` (composition hook/body) and `pipelines essays bench arc` (journey-plan weave / proposal `gate_score`). See `providers/content-pipelines/docs/testing/benches.md`, including **Polypus environment (live lanes)** when rerunning.
 
 ## Core constraints
 
@@ -28,10 +30,25 @@ Load when the operator names **present the bench**, **bench canvas**, **bench hi
 - Enforcement: Canvas write is the last step; prior Read calls are named in the agent log
 - Violation: STOP, Read both, fix imports and props, re-write the canvas
 
-**CONSTRAINT:** MUST write exactly one `.canvas.tsx` under `~/.cursor/projects/<workspace>/canvases/<slug>.canvas.tsx`. MUST import only from `cursor/canvas` (including `useState`, `BarChart`, `Table`, `Pill`, `Callout`, `Stat`). MUST embed all bench data inline. MUST NOT use `fetch`, relative imports, or npm packages.
+**CONSTRAINT:** MUST write exactly one `.canvas.tsx` under `~/.cursor/projects/<workspace>/canvases/<slug>.canvas.tsx`. MUST import only from `cursor/canvas` (including `useCanvasState`, `BarChart`, `Table`, `Pill`, `Callout`, `Stat`). MUST embed all bench data inline. MUST NOT use `fetch`, relative imports, or npm packages.
 
 - Enforcement: File path and import grep on the canvas file
 - Violation: STOP, rewrite the canvas per the canvas skill
+
+**CONSTRAINT:** Competition, writer, and attempt selection MUST persist across canvas reloads. MUST store them with `useCanvasState` under stable keys (`selectedCompetitionId`, `selectedWriterId`, `selectedAttempt`). MUST NOT use `useState` for those three. A rebuild or reload MUST restore the last open competition, writer pill, and attempt pill.
+
+- Enforcement: grep the canvas for `useCanvasState("selectedCompetitionId"` (and writer/attempt keys); grep MUST NOT find `useState(` for those selections
+- Violation: STOP, switch those hooks to `useCanvasState`, re-write the canvas
+
+CORRECT:
+```tsx
+const [compId, setCompId] = useCanvasState("selectedCompetitionId", COMPETITIONS[0].id);
+```
+
+PROHIBITED:
+```tsx
+const [compId, setCompId] = useState(COMPETITIONS[0].id);
+```
 
 **CONSTRAINT:** MUST NOT invent hook scores, titles, hook text, middle text, or fail reasons. MUST NOT present the bench as the primary deliverable in a chat markdown table when this skill loaded this turn.
 
@@ -52,6 +69,63 @@ Load when the operator names **present the bench**, **bench canvas**, **bench hi
 
 - Enforcement: `os.ReadFile` or Read tool failure on suite JSON or lane `run.ndjson`
 - Violation: STOP, report missing paths; ask the operator to name the suite file or re-run the bench
+
+**CONSTRAINT:** After a live `pipelines essays bench arc` run, MUST plot suite JSON `gate_score` (and `failed_step` / ndjson `EVALUATION_FAILED` on incomplete lanes). MUST NOT treat a missing `Composition phase hook passed` line as a missing extract. MUST NOT write a one-off `essays-arc-*.canvas.tsx` instead of `essay-writer-bench-history.canvas.tsx`.
+
+- Enforcement: score-metric gate in Step 3 is `plot_gate_score`; catalog row exists; history canvas updated
+- Violation: STOP, re-extract gate scores, append catalog, update the history canvas
+
+CORRECT:
+```text
+bench arc suite has gate_score 8.31 and 5.58
+→ plot those numbers; catalog + history canvas
+```
+
+PROHIBITED:
+```text
+bench arc suite has gate_score
+→ skip extract because hook passed lines are absent
+→ standalone r5 canvas only
+```
+
+**CONSTRAINT:** A complete arc lane (`complete` true and `gate_score` set) MUST show the woven journey plan on the history canvas writer card. Concatenate `essays_arc_weave` generator `chunk` lines, take the last generation, and embed the first `<candidate_phase_plans>` `<item>` as five labeled lines (`HOOK:`, `BLOCK 1:`, `BLOCK 2:`, `BLOCK 3:`, `CLOSE:`). MUST NOT ship a complete arc writer with an empty `plan`. MUST NOT hide the Journey plan card behind a missing hook extract.
+
+- Enforcement: every complete `plot_gate_score` writer has a non-empty `plan`; the selected writer card renders that text under Journey plan
+- Violation: STOP, re-extract weave XML from `run.ndjson`, fill `plan`, re-write the history canvas
+
+CORRECT:
+```text
+Luna gate 8.31 complete
+→ Journey plan card shows HOOK / BLOCK 1-3 / CLOSE from the last weave generation
+```
+
+PROHIBITED:
+```text
+Luna gate 8.31 complete
+→ writer pills + failSummary only
+→ plan field empty
+```
+
+**CONSTRAINT:** Journey plan on the canvas MUST be five stacked paragraphs, one labeled line each. Split `plan` on newlines. Render `HOOK:`, `BLOCK 1:`, `BLOCK 2:`, `BLOCK 3:`, and `CLOSE:` as separate `Text` nodes (label semibold, rest of the sentence after the colon). This applies to arc weave plans and to composition `--until-phase plan` plans. MUST NOT put all five lines in one `Text`. MUST NOT rely on CSS `white-space: pre-wrap` as the only split.
+
+- Enforcement: count `Text` children under the Journey plan card; Pass is five (or one "weave never ran" line on incomplete arc lanes)
+- Violation: STOP, split `plan` on `\n`, re-write the canvas
+
+CORRECT:
+```text
+Journey plan
+HOOK: Open the tension...
+BLOCK 1: Use a chess program...
+BLOCK 2: Trace second-order perception...
+BLOCK 3: Show that treating behavior as proof...
+CLOSE: Shift the standard from fluent behavior...
+```
+
+PROHIBITED:
+```text
+Journey plan
+HOOK: ... BLOCK 1: ... BLOCK 2: ... BLOCK 3: ... CLOSE: ...
+```
 
 **CONSTRAINT:** MUST NOT plot writers from different pipeline competitions on one hook-score `BarChart` or one ranked comparison table. MUST NOT call a cross-competition mix a single bake-off. MUST NOT add a writer to a competition's `writers` list, Stats row, or chart because the operator asked to see them "side by side" or "on the Nth."
 
@@ -216,15 +290,22 @@ IF omit: do not add that writer to this competition.
 
 Paths per lane: `{lane_dir}/{provider}/run.ndjson`, `{lane_dir}/{provider}/lane.json`, `{lane_dir}/{provider}/config-overlay.yaml`.
 
-Follow [`reference.md`](reference.md) for:
+Follow [`reference.md`](reference.md) for the signals. Before plotting or filling the score column, complete this gate in working memory:
 
-- Hook lock score from info lines `Composition phase hook passed (score N)`
-- Hook retry scores from `Composition phase hook retrying (score N)`
-- `died_at` from `lane.failed_step` or suite lane card (for example `hook`, `conundrum`)
-- Generator XML: `title`, `hook`, first `essay_blocks` item after hook lock (first middle)
-- Fail criteria: parse `error` / ndjson `EVALUATION_FAILED` and retry info `content` into short `{ id, name, why }` callouts (dedupe by gate name; cap at five per attempt or phase)
+```text
+Candidate: [provider] on [suite JSON]
+Suite lanes[] has numeric gate_score, or command was bench arc: YES: [quote] / NO
+ndjson has Composition phase hook passed (score N) or retrying: YES: [quote] / NO
+Decision: plot_gate_score | plot_hook_score | summary_only
+```
 
-**Hook locked** means a passed line exists with score ≥ 8.0 (pipeline lock threshold used in operator benches).
+- IF `plot_gate_score`: embed suite `gate_score` as the chart/table metric. `died_at` is `failed_step` (`shortlist`, `elaborate`, `weave`). Fail callouts from ndjson `EVALUATION_FAILED` (or suite `error` when the card only says `exit status 1`). MUST concatenate `essays_arc_weave` generator chunks and embed the first `candidate_phase_plans` item (five HOOK / BLOCK / CLOSE lines) on the writer card as `plan`. MUST NOT look for `Composition phase hook passed`. MUST NOT leave a complete arc lane with an empty plan preview.
+- IF `plot_hook_score`: hook lock from `Composition phase hook passed (score N)`; retries from `Composition phase hook retrying (score N)`; `died_at` from `failed_step` (for example `hook`, `conundrum`); generator XML `title`, `hook`, first `essay_blocks` item after lock.
+- IF `summary_only`: suite JSON complete/error only. MUST NOT invent a hook or gate number.
+
+Fail criteria (both plot decisions): parse `error` / ndjson `EVALUATION_FAILED` and retry info `content` into short `{ id, name, why }` callouts (dedupe by gate name; cap at five per attempt or phase).
+
+**Hook locked** means a passed line exists with score ≥ 8.0 (pipeline lock threshold used in operator benches). **Arc complete** means the suite lane `complete` is true and `gate_score` is present.
 
 For lanes that **never** locked hook: build one **Attempt** per hook try from successive generator outputs on `plan_step` hook (including compensate tries if logged). Use fail text from the matching retry or final error.
 
@@ -238,15 +319,17 @@ MUST match this hierarchy (history first; see `reference.md` **History browser**
 
 1. `H1` Essay writer bench history
 2. `Text` intro: scores comparable only inside the selected competition; shared `source_piece_id`
-3. Competition `Pill` row (catalog `label`, newest first; `useState` for `selectedCompetitionId`)
+3. Competition `Pill` row (catalog `label`, newest first; `useCanvasState` for `selectedCompetitionId`)
 4. `Callout` **Changed from previous** (pipelines tip old to new, `changed_from_previous`, optional git log subjects) when `previous_id` is set; omit on oldest seed
 5. Selected competition body only:
    - `Text` caption: catalog `id`, `pipelines_tip`, `content_form`, `scorecard` path
-   - `Row` of `Stat` for writers in this competition (hook score when known)
-   - One `BarChart` for this competition only (omit chart when no writer has a numeric hook score from ndjson)
-   - `Table`: Writer, Thinking, Hook, Died at (this competition)
+   - `Row` of `Stat` for writers in this competition (hook score or arc `gate_score` when known)
+   - One `BarChart` for this competition only (omit chart when no writer has a numeric hook or gate score from this suite)
+   - `Table`: Writer, Thinking, Hook or Gate, Died at (this competition)
    - Writer `Pill`s for lanes with extracted prose; summary table row only when not yet extracted
    - Hook attempts or locked hook + middle cards per Step 3
+   - Arc complete lanes: Journey plan card with the five-line weave plan (always, not optional)
+   - Journey plan body: one `Text` per labeled line (HOOK, BLOCK 1, BLOCK 2, BLOCK 3, CLOSE); label semibold
 6. MUST NOT show a shared hook `BarChart` across competition pills; switching pills swaps the chart data.
 
 Default export one React component. Prefer filename `essay-writer-bench-history.canvas.tsx`.
@@ -259,7 +342,7 @@ MUST link the canvas with a markdown link using the **full absolute path** to th
 
 ## Live bench (operator-requested rerun)
 
-When the operator asks to run or restart `pipelines essays bench writers`, this skill's canvas steps are required in the same turn after the command exits (zero or non-zero).
+When the operator asks to run or restart `pipelines essays bench writers` or `pipelines essays bench arc`, this skill's canvas steps are required in the same turn after the command exits (zero or non-zero).
 
 **CONSTRAINT:** MUST Read and follow `providers/content-pipelines/docs/testing/benches.md` section **Polypus environment (live lanes)** before starting the command. That doc owns `POLYPUS_BASE_URL`, child inheritance, and the health check.
 
@@ -276,6 +359,15 @@ bench writers exits 1 (one lane failed hook)
 → chat links the canvas
 ```
 
+CORRECT:
+```text
+bench arc exits 0 or 1 (gate_score and/or elaborate fail)
+→ append catalog row + notes heading
+→ extract gate_score and EVALUATION_FAILED from ndjson
+→ update essay-writer-bench-history.canvas.tsx
+→ chat links the canvas
+```
+
 PROHIBITED:
 ```text
 bench writers exits 1
@@ -283,13 +375,20 @@ bench writers exits 1
 → canvas left for later
 ```
 
+PROHIBITED:
+```text
+bench arc exits
+→ one-off essays-arc-*.canvas.tsx
+→ skip catalog, notes, and essay-writer-bench-history.canvas.tsx
+```
+
 - Enforcement: Quote the env and health check from that procedure, or STOP before lanes
 - Violation: STOP, load benches.md, fix env, rerun
 
 ## Out of scope
 
-- Live `pipelines essays bench writers` rerun unless the operator asks separately (when they do, follow benches.md **Polypus environment**)
-- Polish, translation, or sayings benches
+- Live `pipelines essays bench writers` or `bench arc` rerun unless the operator asks separately (when they do, follow benches.md **Polypus environment**)
+- Polish, translation, or sayings benches that did not write `tmp/bench/` this turn
 - ACE / Meilisearch learnings wiring
 - Edits under `providers/content-pipelines` for canvas emission
 - Committing `.canvas.tsx` into the site git repo
@@ -326,6 +425,11 @@ bench writers exits 1
       Pass: Required fields on every item
       Fail: STOP, append or fix catalog before canvas
 
+- [ ] **Nav persists:** competition, writer, and attempt use `useCanvasState`
+      Method: grep canvas for the three keys; no `useState` for those
+      Pass: `useCanvasState` for all three
+      Fail: STOP, switch hooks, re-write the canvas
+
 - [ ] **History layout:** competition pills before writer detail; one chart per selection
       Method: Canvas structure review
       Pass: No cross-competition BarChart
@@ -336,7 +440,17 @@ bench writers exits 1
       Pass: Present
       Fail: STOP, add trigger
 
-- [ ] **Live bench Polypus env:** when this turn reran `bench writers`, followed `providers/content-pipelines/docs/testing/benches.md` **Polypus environment**
+- [ ] **Arc plan preview:** every complete `bench arc` lane has a five-line Journey plan on the writer card
+      Method: `Writer.plan` contains HOOK / BLOCK 1 / BLOCK 2 / BLOCK 3 / CLOSE from weave ndjson
+      Pass: no complete arc lane with empty plan
+      Fail: STOP, extract weave XML, fill plan, re-write the canvas
+
+- [ ] **Journey plan format:** labeled lines are separate paragraphs, not one wrapping block
+      Method: Journey plan card has one `Text` per HOOK / BLOCK / CLOSE line (or one never-ran line)
+      Pass: five stacked lines (or never-ran); labels semibold
+      Fail: STOP, split on newlines, re-write the canvas
+
+- [ ] **Live bench Polypus env:** when this turn reran `bench writers` or `bench arc`, followed `providers/content-pipelines/docs/testing/benches.md` **Polypus environment**
       Method: Read benches.md before the shell command
       Pass: Env exported and gateway checked per that section
       Fail: STOP, follow benches.md, rerun
