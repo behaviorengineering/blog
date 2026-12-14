@@ -21,8 +21,9 @@ Host index; git-tracked. One YAML list item per fair bake-off.
 | `writers` | provider keys in this competition |
 | `previous_id` | prior catalog `id` or empty string |
 | `changed_from_previous` | 1-4 sentences; empty only on oldest seed |
+| `source_piece_id` | optional on a row; when omitted, inherit top-level `source_piece_id` |
 
-Top-level `source_piece_id` is shared across competitions on this bake-off spine.
+Top-level `source_piece_id` is the default (difficulty 1) bake-off spine. Catalog `source_pieces` lists every frozen source (difficulty, id, `content_form`, notes heading). A different `source_pieces[].id` is a different job. MUST NOT mix those suites on one hook chart. MUST NOT append a `competitions` row for a new source until a suite JSON exists. When a suite uses difficulty 2 or later, set that row's `source_piece_id` explicitly.
 
 ## File layout (operators)
 

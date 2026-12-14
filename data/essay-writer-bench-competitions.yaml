@@ -2,14 +2,153 @@
 # Scores are comparable only within one id. Append a new item when pipeline setup changes.
 # Load: .cursor/skills/site-essay-writer-bench/SKILL.md
 # Narrative: notes/essay-writer-bench.md
+#
+# source_piece_id is the default (difficulty 1) bake-off spine. A different
+# source_pieces[].id is a different job; do not mix those suites on one chart.
+# Do not append a competitions row for a new source until a suite JSON exists.
 
 source_piece_id: a03acf5d-4e6e-4de7-a85c-1bfb7d190974
 
+source_pieces:
+  - difficulty: 1
+    id: a03acf5d-4e6e-4de7-a85c-1bfb7d190974
+    title: The Classroom Blind Spot
+    content_form: opinion_essay
+    notes_heading: "## The job"
+  - difficulty: 2
+    id: 2c648910-bbfc-4b57-b221-5d7df3091745
+    title: Why Consciousness Might Not Be Hard At All
+    spine: The Consciousness Algorithm
+    selected_arc: tension_model_limits
+    content_form: video
+    notes_heading: "## The job (difficulty 2)"
+    why_harder: >-
+      Video pick (DESCRIPTION / SOWHAT / TLDW) of Joscha Bach's hard-problem
+      talk. Abstract mechanism invites roster cadence and actor-subject fails.
+      TLDW still has the 440-word floor before close.
+
 competitions:
+  - id: 2026-12-14-comp-invert-845a114
+    date: "2026-12-14"
+    label: "14 Dec composition invert 845a114"
+    content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
+    pipelines_tip: 845a114-dirty
+    scorecard: providers/content-pipelines/tmp/bench/essays-writers-invert-845a114.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-invert-845a114
+    notes_heading: "## 2026-12-14 composition invert 845a114"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-14-comp-invert-a35364c-r2
+    changed_from_previous: >-
+      Pipelines tip 845a114-dirty keeps the labeled journey plan when assembly
+      rewrites the essay (#112). Same invert pairing and copied
+      trap_mechanism_reframe plan. Luna completed assembly 8.2. Gemma thinking
+      died at assembly (actor_subject 0.43, standalone_worth 0.96). Suite pass
+      false.
+
+  - id: 2026-12-14-comp-invert-a35364c-r2
+    date: "2026-12-14"
+    label: "14 Dec composition invert a35364c r2"
+    content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
+    pipelines_tip: a35364c-dirty
+    scorecard: providers/content-pipelines/tmp/bench/essays-writers-invert-a35364c-r2.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-invert-a35364c-r2
+    notes_heading: "## 2026-12-14 composition invert a35364c r2"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-14-comp-invert-a35364c
+    changed_from_previous: >-
+      Same invert pairing and the same copied trap_mechanism_reframe plan.
+      New clones. Both lanes left hook, middle, close, and landing. Gemma
+      thinking died at assembly (stitch missing required fields). Luna died
+      at assembly (actor_subject 0.68, standalone_worth 0.88). Suite pass
+      false.
+
+  - id: 2026-12-14-comp-invert-a35364c
+    date: "2026-12-14"
+    label: "14 Dec composition invert a35364c"
+    content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
+    pipelines_tip: a35364c-dirty
+    scorecard: providers/content-pipelines/tmp/bench/essays-writers-invert-a35364c.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-invert-a35364c
+    notes_heading: "## 2026-12-14 composition invert a35364c"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-13-arc-87db350-r4
+    changed_from_previous: >-
+      First composition walk on the consciousness video piece. Clones copied
+      selected arc trap_mechanism_reframe (pending 6.69) from Luna r4 clone
+      596f6375, not the source piece's older tension_model_limits proposal.
+      Two lanes invert generator vs feedback_analysis: Gemma thinking writes
+      with Luna judging; Luna writes with Gemma thinking judging. Pipelines
+      tip a35364c-dirty. Suite pass false.
+
+  - id: 2026-12-13-arc-87db350-r4
+    date: "2026-12-13"
+    label: "13 Dec arc weave 87db350 r4"
+    content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
+    pipelines_tip: 87db350-dirty
+    scorecard: providers/content-pipelines/tmp/bench/essays-arc-87db350-r4.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-arc-87db350-r4
+    notes_heading: "## 2026-12-13 arc weave 87db350 r4"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-13-arc-87db350-r3
+    changed_from_previous: >-
+      Same tip 87db350-dirty and the same arc pair. New clones. Both lanes
+      completed weave. Luna flex gate 6.69; Gemma thinking gate 5.86. Suite
+      pass true.
+
+  - id: 2026-12-13-arc-87db350-r3
+    date: "2026-12-13"
+    label: "13 Dec arc weave 87db350 r3"
+    content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
+    pipelines_tip: 87db350-dirty
+    scorecard: providers/content-pipelines/tmp/bench/essays-arc-87db350-r3.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-arc-87db350-r3
+    notes_heading: "## 2026-12-13 arc weave 87db350 r3"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-13-arc-87db350
+    changed_from_previous: >-
+      Same tip 87db350-dirty and the same arc pair. New clones. Both lanes
+      completed weave. Luna flex gate 6.89; Gemma thinking gate 6.08. Suite
+      pass true.
+
+  - id: 2026-12-13-arc-87db350
+    date: "2026-12-13"
+    label: "13 Dec arc weave 87db350"
+    content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
+    pipelines_tip: 87db350-dirty
+    scorecard: providers/content-pipelines/tmp/bench/essays-arc-87db350-r2.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-arc-87db350-r2
+    notes_heading: "## 2026-12-13 arc weave 87db350"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-13-arc-f784a0b-r6
+    changed_from_previous: >-
+      New tip 87db350 (#108: JEV scores prose meaning instead of a Go substring
+      abort) plus a local wire so bench arc copies the topic inventory. Both
+      lanes completed weave. Luna flex gate 8.04; Gemma thinking gate 6.49.
+      Suite pass true.
+
   - id: 2026-12-13-arc-f784a0b-r6
     date: "2026-12-13"
     label: "13 Dec arc weave r6"
     content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
     pipelines_tip: 3592f3f-dirty
     scorecard: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r6.json
     lane_dir: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r6
@@ -28,6 +167,7 @@ competitions:
     date: "2026-12-13"
     label: "13 Dec arc weave r5"
     content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
     pipelines_tip: 3592f3f-dirty
     scorecard: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r5.json
     lane_dir: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r5
@@ -44,6 +184,7 @@ competitions:
     date: "2026-12-13"
     label: "13 Dec arc weave r4"
     content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
     pipelines_tip: 3592f3f-dirty
     scorecard: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r4.json
     lane_dir: providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r4
@@ -51,19 +192,43 @@ competitions:
     writers:
       - polypus_gemma_4_31b_thinking
       - polypus_gpt_6_luna_flex
-    previous_id: 2026-12-11-precomp-hook-70cbb58
+    previous_id: 2026-12-12-precomp-hook-0c742fc
     changed_from_previous: >-
       New lane: pipelines essays bench arc (PR #106) instead of composition
       --until-phase hook. Journey plan and gate_score come from arc weave.
       Source still 2c648910 video. Gemma gate 7.08 complete; Luna died at
       elaborate on topic exclude vs machine_consciousness_hypothesis. Live
-      binary bench-arc-fix4 3592f3f-dirty. Essays-path commits since 70cbb58
-      include #99-#106 (plan stitch, arc weave, bench arc).
+      binary bench-arc-fix4 3592f3f-dirty. Essays-path commits since 0c742fc
+      include arc weave and bench arc (#106).
+
+  - id: 2026-12-12-precomp-hook-0c742fc
+    date: "2026-12-12"
+    label: "12 Dec precomp 0c742fc"
+    content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
+    pipelines_tip: 0c742fc
+    scorecard: providers/content-pipelines/tmp/bench/essays-writers-precomp-0c742fc-gemma.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-precomp-0c742fc-gemma
+    notes_heading: "## 2026-12-12 precomposition hook 0c742fc"
+    writers:
+      - polypus_gemma_4_31b_thinking
+      - polypus_gpt_6_luna_flex
+    previous_id: 2026-12-11-precomp-hook-70cbb58
+    changed_from_previous: >-
+      Pipelines tip 0c742fc (was 70cbb58). #100 reshape roster cadence, #99 quote
+      actor-subject fails, #101 keep a pronoun after a name and make the hook plan
+      name the rise and the cost. Same --until-phase hook on the consciousness
+      video piece. Gemma (clone fad10a21) locked hook at 9.4 on the second
+      compensate. Luna flex (clone 0ea5310f) died on hook after three 4.0 tries
+      (roster_cadence) and two compensate tries (actor-subject, proximity voice).
+      No HTTP 429 on these two serial lanes. An earlier pair suite in
+      essays-writers-precomp-0c742fc.json 429'd both writers before any score.
 
   - id: 2026-12-11-precomp-hook-70cbb58
     date: "2026-12-11"
     label: "11 Dec precomp on main"
     content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
     pipelines_tip: 70cbb58
     scorecard: providers/content-pipelines/tmp/bench/essays-writers-precomp-70cbb58.json
     lane_dir: providers/content-pipelines/tmp/bench/essays-writers-precomp-70cbb58
@@ -81,6 +246,7 @@ competitions:
     date: "2026-12-11"
     label: "11 Dec precomp hook"
     content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
     pipelines_tip: e3455b9
     scorecard: providers/content-pipelines/tmp/bench/essays-writers-precomp-e3455b9.json
     lane_dir: providers/content-pipelines/tmp/bench/essays-writers-precomp-e3455b9
@@ -88,13 +254,31 @@ competitions:
     writers:
       - polypus_gemma_4_31b_thinking
       - polypus_gpt_6_luna_flex
-    previous_id: 2026-12-09-thinking-472ec43
+    previous_id: 2026-12-10-video-consciousness-d1dc100
     changed_from_previous: >-
       Pre-composition writer bench only: essays bench writers and composition generate accept
       --until-phase hook so the walk stops after the first pass (phase_plan plus locked opening).
-      Source piece 2c648910-bbfc-4b57-b221-5d7df3091745 (video, consciousness Bach pick), not the
-      spine piece. Live ndjson pipelines tip e3455b9-dirty. Same judge stack as full-essay benches;
-      middle passes never ran. Both writers locked hook.
+      Source piece 2c648910-bbfc-4b57-b221-5d7df3091745 (video, consciousness Bach pick), same as
+      the 10 Dec full-walk suite. Live ndjson pipelines tip e3455b9-dirty. Same judge stack as
+      full-essay benches; middle passes never ran. Both writers locked hook.
+
+  - id: 2026-12-10-video-consciousness-d1dc100
+    date: "2026-12-10"
+    label: "10 Dec video consciousness"
+    content_form: video
+    source_piece_id: 2c648910-bbfc-4b57-b221-5d7df3091745
+    pipelines_tip: d1dc100
+    scorecard: providers/content-pipelines/tmp/bench/essays-writers-video-consciousness-d1dc100.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-video-consciousness-d1dc100
+    notes_heading: "## 2026-12-10 video consciousness d1dc100"
+    writers:
+      - polypus_gemma_4_31b
+      - polypus_gemma_4_31b_thinking
+    previous_id: 2026-12-09-thinking-472ec43
+    changed_from_previous: >-
+      New difficulty 2 source (Bach video pick 2c648910) and content_form video.
+      Pipelines tip d1dc100 (was 472ec43): #96 conundrum length-append. Featured
+      and thinking lanes. Not comparable to Classroom Blind Spot hook scores.
 
   - id: 2026-12-09-thinking-472ec43
     date: "2026-12-09"
@@ -106,11 +290,29 @@ competitions:
     notes_heading: "## 2026-12-09 thinking 472ec43"
     writers:
       - polypus_gemma_4_31b_thinking
+    previous_id: 2026-12-08-compensate-88614a5
+    changed_from_previous: >-
+      Pipelines tip 472ec43 (was 88614a5). #93 strop CDATA closer pin (fixes identical
+      inference EOF on citations), #94 benches Polypus env doc. This suite is one lane
+      only: polypus_gemma_4_31b_thinking with POLYPUS_BASE_URL set.
+
+  - id: 2026-12-08-compensate-88614a5
+    date: "2026-12-08"
+    label: "8 Dec compensate 88614a5"
+    content_form: opinion_essay
+    pipelines_tip: 88614a5
+    scorecard: providers/content-pipelines/tmp/bench/essays-writers-31b-compensate-88614a5.json
+    lane_dir: providers/content-pipelines/tmp/bench/essays-writers-31b-compensate-88614a5
+    notes_heading: "## 2026-12-08 compensate 88614a5"
+    writers:
+      - polypus_gemma_4_31b
+      - polypus_gemma_4_31b_thinking
     previous_id: 2026-12-08-31b-thinking
     changed_from_previous: >-
-      Pipelines tip 472ec43 (was 9ae887d on the last catalog entry). #92 compensate repair contract,
-      #93 strop CDATA closer pin (fixes identical inference EOF on citations), #94 benches Polypus
-      env doc. This suite is one lane only: polypus_gemma_4_31b_thinking with POLYPUS_BASE_URL set.
+      Pipelines tip 88614a5 (was 9ae887d). #92 Align essay compensate prompts with the
+      rewriter contract: repair writes owned fields, not SUMMARY/STEPS/BODY; hook shares
+      a word with the first unknown_yet bullet; middle pass already holds 440 words
+      before the close. Suite is featured Gemma 31B and the same model with thinking on.
 
   - id: 2026-12-08-31b-thinking
     date: "2026-12-08"

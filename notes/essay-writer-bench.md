@@ -10,7 +10,7 @@ The pick is not made.
 
 ## The job
 
-Write an opinion essay. The spine is "The Classroom Blind Spot."
+Difficulty 1. Write an opinion essay. The spine is "The Classroom Blind Spot."
 
 A systemic gap in Australian teacher training leaves educators wanting to help, without the basic neurochemical literacy to support ADHD students. The close is light: the remedy is structural professional development, not one teacher trying harder.
 
@@ -27,6 +27,22 @@ Source piece label: `a03acf5d-4e6e-4de7-a85c-1bfb7d190974`. Do not edit that pie
 Gate on every generation: Luna comments, System One scores. Passing the Gate was not the same thing as a human saying the prose sounds human.
 
 The live default writer was left on Haiku. Each bench lane used its own writer.
+
+## The job (difficulty 2)
+
+Write a video pick (`content_form=video`), not an opinion essay. Title: Why Consciousness Might Not Be Hard At All. Source talk: Joscha Bach, [Why Consciousness Might Not Be Hard At All](https://www.youtube.com/watch?v=yW_ngvMFlYs) (`yW_ngvMFlYs`).
+
+Spine: The Consciousness Algorithm. PRIMARY: consciousness is a relatively simple self-training algorithm used to make a brain coherent. Light coda: the hard problem is a category error.
+
+Arc: `tension_model_limits`. Stay on the self-training algorithm. The reader has to see how a system training on its own inputs creates a coherent internal model. Proof inside that subject: GPUs and biological neurons as substrates for the same causal pattern. Demote the zombie simulation. Landing: California Institute for Machine Consciousness research. Omit LLM memetics, constructivism, the ruliad, and representation universality.
+
+Publish shape: DESCRIPTION (3 to 4 novelty open loops that sell play), SOWHAT (one payoff paragraph), TLDW (thesis-first so-what article for people who never press play). Novelty lives in DESCRIPTION. TLDW is one accruing claim, not talk chronology. TLDW still has to hit 440 words in the hook and blocks before the close, then land in the 600 to 800 band.
+
+This is harder than Classroom Blind Spot because the notes are a 12-chapter talk, the mechanism is abstract (self-training, functionalism, second-order perception), and video bands sit on top of the same word floor. Abstraction-led subjects and roster cadence are the usual kill.
+
+Source piece label: `2c648910-bbfc-4b57-b221-5d7df3091745`. Do not edit that piece for a bench run. Do not copy a lane into the site. Live command-center composition on 2026-12-09 locked hook at 8.56, then died at conundrum (`roster_cadence` plus word band 426). That WIP is not a writers-bench suite.
+
+First fair suite: `tmp/bench/essays-writers-video-consciousness-d1dc100.json` (`## 2026-12-10 video consciousness d1dc100`). That suite is a new competition (different source piece and different content form from difficulty 1). Do not put those lanes on a Classroom Blind Spot chart.
 
 ## What "sounds human" means here
 
@@ -542,6 +558,85 @@ No commits under `internal/pipelines/essays` between `85ce597` and `9ae887d`. Th
 | Featured (`polypus_gemma_4_31b`, thinking off) | `084e16a2` | 9.2 lock, second compensate | conundrum (word band, essay contract, roster cadence) | 12.3 min |
 | Featured thinking (`polypus_gemma_4_31b_thinking`, thinking on) | `98f02f74` | 4.0 fail, 5 tries | hook (stitch, then repair-plan format) | 6.2 min |
 
+## 2026-12-08 compensate 88614a5
+
+Competition pipelines tip `88614a5` (ndjson `pipelines dev 88614a52cc52`). Source `a03acf5d-4e6e-4de7-a85c-1bfb7d190974` not mutated. `--content-form opinion_essay`. Scorecard: `tmp/bench/essays-writers-31b-compensate-88614a5.json`. Suite pass: false.
+
+#92 landed compensate queries that write owned fields, not SUMMARY/STEPS/BODY. Hook shell asks the last hook sentence and the first unknown_yet bullet to share a five-letter word. Middle shell asks for 440 words in hook plus blocks before the close. Writers: `polypus_gemma_4_31b` (thinking off) and `polypus_gemma_4_31b_thinking` (thinking on). The 8 Dec `9ae887d` pair stays on that competition.
+
+| Writer | Clone | Hook | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Featured (`polypus_gemma_4_31b`, thinking off) | `a440d7c2` | 8.9 lock, first compensate | conundrum (word band 327, roster cadence) | 9.5 min |
+| Featured thinking (`polypus_gemma_4_31b_thinking`, thinking on) | `4595e3b2` | 8.4 lock, first compensate | conundrum (word band 328 then 427, then two identical inference errors) | 7.5 min |
+
+## 2026-12-14 composition invert 845a114
+
+Competition pipelines tip `845a114-dirty` (ndjson `pipelines dev 845a114dd800-dirty`). Source `2c648910-bbfc-4b57-b221-5d7df3091745` not mutated. `--content-form video`. Command: `pipelines essays bench writers --invert-evaluator --copy-arc-from 596f6375-76eb-4eb2-8c4e-0da1c3bd3628`. Scorecard: `providers/content-pipelines/tmp/bench/essays-writers-invert-845a114.json`. Suite pass: false.
+
+New clones `b41c1304` and `80b7f83d` copied `trap_mechanism_reframe` from Luna r4 clone `596f6375`. Same invert overlays. Assembly change on this tip: keep the labeled journey plan when assembly rewrites the essay (#112).
+
+| Writer | Clone | Hook | Outcome | Time |
+| --- | --- | --- | --- | --- |
+| Luna 6 flex writes, Gemma thinking judges | `80b7f83d` | 9.2 lock try 1, middle 8.8, close 9.2, landing 9.5 | completed assembly 8.2 | 3.8 min |
+| Gemma 31B thinking writes, Luna judges | `b41c1304` | 7.6 pass try 3, middle 7.6 after compensate, close 8.9, landing 9.0 | died at assembly (actor_subject 0.43, standalone_worth 0.96) | 10.7 min |
+
+## 2026-12-14 composition invert a35364c r2
+
+Competition pipelines tip `a35364c-dirty` (ndjson `pipelines dev a35364c8ccf9-dirty`). Source `2c648910-bbfc-4b57-b221-5d7df3091745` not mutated. `--content-form video`. Command: `pipelines essays bench writers --invert-evaluator --copy-arc-from 596f6375-76eb-4eb2-8c4e-0da1c3bd3628`. Scorecard: `providers/content-pipelines/tmp/bench/essays-writers-invert-a35364c-r2.json`. Suite pass: false.
+
+New clones `817e0595` and `709631d6` copied `trap_mechanism_reframe` from Luna r4 clone `596f6375`. Same invert overlays as the first invert row. OpenRouter and System One recovered enough for a full walk to assembly.
+
+| Writer | Clone | Hook | Outcome | Time |
+| --- | --- | --- | --- | --- |
+| Gemma 31B thinking writes, Luna judges | `817e0595` | 9.1 lock try 1, middle 8.3, close 8.9, landing 8.8 after compensate | died at assembly (stitch missing required fields) | 7.7 min |
+| Luna 6 flex writes, Gemma thinking judges | `709631d6` | 9.7 lock try 1, middle 7.9, close 9.6, landing 9.5 | died at assembly (actor_subject 0.68, standalone_worth 0.88) | 5.6 min |
+
+## 2026-12-14 composition invert a35364c
+
+Competition pipelines tip `a35364c-dirty` (ndjson `pipelines dev a35364c8ccf9-dirty`). Source `2c648910-bbfc-4b57-b221-5d7df3091745` not mutated. `--content-form video`. Command: `pipelines essays bench writers --invert-evaluator --copy-arc-from 596f6375-76eb-4eb2-8c4e-0da1c3bd3628`. Scorecard: `providers/content-pipelines/tmp/bench/essays-writers-invert-a35364c.json`. Suite pass: false.
+
+Clones copied `trap_mechanism_reframe` and pending gate 6.69 from Luna r4 clone `596f6375` (new composition clones `90ffd5fb` and `f27b310d`). The source piece still has `tension_model_limits` v12. Overlays: Gemma thinking generator plus Luna feedback_analysis; Luna generator plus Gemma thinking feedback_analysis. Consolidator stayed Gemma 26B. JEV stayed System One.
+
+| Writer | Clone | Hook | Outcome | Time |
+| --- | --- | --- | --- | --- |
+| Gemma 31B thinking writes, Luna judges | `90ffd5fb` | 7.8 pass try 3, middle 8.7 | died at close (OpenRouter credits) | 5.4 min |
+| Luna 6 flex writes, Gemma thinking judges | `f27b310d` | no score | died at hook (System One 502) | 1.5 min |
+
+## 2026-12-13 arc weave 87db350 r4
+
+Competition pipelines tip `87db350-dirty` (ndjson `pipelines dev 87db350d81b0-dirty`). Source `2c648910-bbfc-4b57-b221-5d7df3091745` not mutated. `--content-form video`. Command: `pipelines essays bench arc`. Scorecard: `providers/content-pipelines/tmp/bench/essays-arc-87db350-r4.json`. Suite pass: true.
+
+Same tip and the same pair as the r3 row. New clones. Both lanes completed weave. Thinking: Gemma overlay `thinking: true`; Luna overlay has no thinking flag (`n/a`). Weave generations: Luna 5, Gemma 2.
+
+| Writer | Clone | Gate | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Luna 6 flex | `596f6375` | 6.69 | weave complete | 7.1 min |
+| Gemma 31B thinking | `d7e2bc55` | 5.86 | weave complete | 4.2 min |
+
+## 2026-12-13 arc weave 87db350 r3
+
+Competition pipelines tip `87db350-dirty` (ndjson `pipelines dev 87db350d81b0-dirty`). Source `2c648910-bbfc-4b57-b221-5d7df3091745` not mutated. `--content-form video`. Command: `pipelines essays bench arc`. Scorecard: `providers/content-pipelines/tmp/bench/essays-arc-87db350-r3.json`. Suite pass: true.
+
+Same tip and the same pair as the 87db350 row. New clones. Both lanes completed weave. Thinking: Gemma overlay `thinking: true`; Luna overlay has no thinking flag (`n/a`). Weave generations: Luna 3, Gemma 2.
+
+| Writer | Clone | Gate | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Luna 6 flex | `ee36a8c3` | 6.89 | weave complete | 4.4 min |
+| Gemma 31B thinking | `9a35f74b` | 6.08 | weave complete | 4.8 min |
+
+## 2026-12-13 arc weave 87db350
+
+Competition pipelines tip `87db350-dirty` (ndjson `pipelines dev 87db350d81b0-dirty`). Source `2c648910-bbfc-4b57-b221-5d7df3091745` not mutated. `--content-form video`. Command: `pipelines essays bench arc`. Scorecard: `providers/content-pipelines/tmp/bench/essays-arc-87db350-r2.json`. Suite pass: true.
+
+The installed `87db350` binary aborted both lanes at shortlist in about half a second (`INVALID_CONFIG`: no topic candidates on the clone). `bench arc` was not passing the topic-inventory repository that `bench writers` already passes. A local binary on `feat/arc-bench-topic-copy` copies that inventory. That rerun is this row.
+
+Both lanes completed weave. Thinking: Gemma overlay `thinking: true`; Luna overlay has no thinking flag (`n/a`).
+
+| Writer | Clone | Gate | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Luna 6 flex | `5383b0b1` | 8.04 | weave complete | 4.5 min |
+| Gemma 31B thinking | `7d082f0a` | 6.49 | weave complete | 7.9 min |
+
 ## 2026-12-13 arc weave r6
 
 Competition pipelines tip `3592f3f-dirty` (ndjson `pipelines bench-arc-fix4 3592f3fcd11f-dirty`). Source `2c648910-bbfc-4b57-b221-5d7df3091745` not mutated. `--content-form video`. Command: `pipelines essays bench arc`. Scorecard: `providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r6.json`. Suite pass: false.
@@ -570,7 +665,7 @@ Both lanes completed weave. Thinking: Gemma overlay `thinking: true`; Luna overl
 
 First live `pipelines essays bench arc` pair that finished a weave after overlay/topic-copy fixes. Pipelines tip `3592f3f-dirty` (local binary `bench-arc-fix4` on worktree `feat/bench-arc`; merged #106 is `f784a0b`). Source `2c648910-bbfc-4b57-b221-5d7df3091745`. `--content-form video`. Scorecard: `providers/content-pipelines/tmp/bench/essays-arc-f784a0b-r4.json`. Suite pass: false.
 
-Prior catalog row was composition `--until-phase hook` on `70cbb58`. Since that tip, essays-path commits include plan stitch (#104), arc weave (#105), and bench arc (#106).
+Prior catalog row was composition `--until-phase hook` on `0c742fc`. Since that tip, essays-path commits include arc weave (#105) and bench arc (#106).
 
 | Writer | Clone | Gate | Died at | Time |
 | --- | --- | --- | --- | --- |
@@ -578,6 +673,19 @@ Prior catalog row was composition `--until-phase hook` on `70cbb58`. Since that 
 | Luna 6 flex | `cd0f3fb9` | n/a | elaborate (exclude vs machine_consciousness_hypothesis) | 1.7 min |
 
 Luna ndjson: `EVALUATION_FAILED: exclude line "Treating machine consciousness as established fact." conflicts with selected topic "machine_consciousness_hypothesis"`.
+
+## 2026-12-12 precomposition hook 0c742fc
+
+Same pre-composition walk on content-pipelines `0c742fc` (#101 pronoun-after-name plus hook plan names rise and cost; also #100 roster reshape, #99 quoted actor-subject). Source `2c648910-bbfc-4b57-b221-5d7df3091745`. `--content-form video`. `--until-phase hook`. Live ndjson `pipelines dev 0c742fc1c8c4`.
+
+Earlier pair scorecard `essays-writers-precomp-0c742fc.json` (clones `c6790f40` / `11b9e86d`) 429'd both writers before a number. Serial overlays on the same tip: Gemma then Luna (`--max-parallel 1`). Combined scorecard: `providers/content-pipelines/tmp/bench/essays-writers-precomp-0c742fc-gemma.json` (lane dir holds both providers). Luna-only sidecar: `essays-writers-precomp-0c742fc-luna.json`. Combined suite pass: false.
+
+| Writer | Clone | Hook | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Gemma 31B thinking | `fad10a21` | 9.4 lock (second compensate) | hook (walk stopped) | 4.6 min |
+| Luna 6 flex | `0ea5310f` | 4.0 after 3 tries + 2 compensate | hook (roster cadence, then actor-subject and proximity voice) | 3.6 min |
+
+Gemma tries 1 to 3 scored 4.0 (will_know syllabus setup; actor-subject). Second compensate locked at 9.4. Luna tries 1 to 3 scored 4.0 (`roster_cadence` on a Researchers-can-treat line). Both compensate tries scored 4.0; the last error named `essays_actor_subject` (dropped a task-structure claim) and proximity voice (`attention, fatigue, and surprise change that stream`). No HTTP 429 on these two serial lanes.
 
 ## 2026-12-11 precomposition hook 70cbb58
 
@@ -603,11 +711,26 @@ Writers: `polypus_gemma_4_31b_thinking` and `polypus_gpt_6_luna_flex` as composi
 
 Both lanes stayed on `plan_step` hook only (no conundrum, fork, landing, or assembly). Each ndjson shows `phase_plan` in the hook generation stream.
 
+## 2026-12-10 video consciousness d1dc100
+
+Competition pipelines tip `d1dc100` (ndjson `pipelines dev d1dc1003959b`). Source `2c648910-bbfc-4b57-b221-5d7df3091745` not mutated. `--content-form video`. Scorecard: `tmp/bench/essays-writers-video-consciousness-d1dc100.json`. Suite pass: false. Operator exported `POLYPUS_BASE_URL` to the Tailscale Polypus host before the run.
+
+Difficulty 2 first suite. Arc `tension_model_limits` names the middle phase `model` (plan_step is still `conundrum`). Writers: `polypus_gemma_4_31b_thinking` only. Do not compare hook scores to Classroom Blind Spot.
+
+| Writer | Clone | Hook | Died at | Time |
+| --- | --- | --- | --- | --- |
+| Featured (`polypus_gemma_4_31b`, thinking off) | `6d9f611b` | 8.8 lock, try 2 | assembly (`essays_actor_subject` 0.40) | 12.7 min |
+| Thinking (`polypus_gemma_4_31b_thinking`, thinking on) | `14f070e5` | 8.0 lock, try 2 | conundrum / model (`roster_cadence`) | 5.1 min |
+
+Second pass 10 Dec added the featured lane (`--resume` skipped the terminal thinking lane). Featured cleared hook through landing and died once on assembly JEV (`essays_actor_subject` below 1.0). Thinking lane unchanged from the first run.
+
+Thinking: hook try 1 scored 4.0 (`will_know` syllabus setup, hook scope). Try 2 locked at 8.0. Model try 1 scored 4.0 (`roster_cadence`). Try 2 scored 4.0 (word band 432, `essays_paradox_uncured`). Try 3 plus two compensate tries scored 4.0. Final consolidated error is `roster_cadence` (abstraction-led "This stable screen" / "This process" sentences). Word band is not in the terminal error.
+
 ## 2026-12-09 thinking 472ec43
 
 Competition pipelines tip `472ec43` (ndjson `pipelines dev 472ec43ee157`). Source `a03acf5d-4e6e-4de7-a85c-1bfb7d190974` not mutated. `--content-form opinion_essay`. Scorecard: `tmp/bench/essays-writers-31b-thinking-472ec43.json`. Suite pass: false. Operator exported `POLYPUS_BASE_URL` to the Tailscale Polypus host before the run.
 
-Since catalog tip `9ae887d`: essay compensate prompts aligned with the rewriter contract (#92), strop pin for CDATA closer repair (#93), and benches doc for Polypus env (#94). Writers in this suite: `polypus_gemma_4_31b_thinking` only.
+Since catalog tip `88614a5`: strop pin for CDATA closer repair (#93), and benches doc for Polypus env (#94). Writers in this suite: `polypus_gemma_4_31b_thinking` only.
 
 | Writer | Clone | Hook | Died at | Time |
 | --- | --- | --- | --- | --- |
@@ -617,7 +740,7 @@ Hook tries 1 and 2 scored 4.0 (roster cadence, then transition into the cocaine-
 
 ## Where the pick stands
 
-Not made. The Gate accepted nobody.
+Not made. The Gate accepted nobody. Difficulty 2 also failed to complete a lane.
 
 The 2026-12-04 live bench locked hooks on Haiku and Gemma, then both died in the middle on the same stitch check. Landing was not reached.
 
