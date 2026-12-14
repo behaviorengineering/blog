@@ -6,7 +6,7 @@ type: panel
 heading_code: W44
 project: Cube-Cows 🐮📈
 title: The Sphinx
-description: "This week, our cube-cows raise every concern about the project (priorities, safety, what's next), and the cat gives the only answer she ever gives: a **blank stare**, **zero commitments**, and nothing anyone can **quote back** later."
+description: "This week, our cube-cows raise every concern about the project (priorities, safety, what's next), and the cow manager they call the Sphinx answers with a **blank stare**, **zero commitments**, and nothing anyone can **quote back** later."
 draft: false
 
 featuredImage: "the-sphinx.webp"
