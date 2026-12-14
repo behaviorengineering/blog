@@ -21,7 +21,7 @@ description: >-
 
 Load when the operator names **present the bench**, **bench canvas**, **bench history**, **visualize writer bench**, **show bench results**, **essay writer bench**, or **bench arc**, and ALWAYS in the same turn after a live `pipelines essays bench writers`, `pipelines essays bench arc`, polish, translation, or sayings run that wrote `tmp/bench/`. A chat-only scorecard is not a finished bench.
 
-**Catalog:** [`data/essay-writer-bench-competitions.yaml`](../../../data/essay-writer-bench-competitions.yaml) is the historical competition index (newest first in canvases). **Narrative:** [`notes/essay-writer-bench.md`](../../../notes/essay-writer-bench.md). Operator commands: `providers/content-pipelines` `pipelines essays bench writers` (composition hook/body) and `pipelines essays bench arc` (journey-plan weave / proposal `gate_score`). See `providers/content-pipelines/docs/testing/benches.md`, including **Polypus environment (live lanes)** when rerunning.
+**Catalog:** [`data/essay-writer-bench-competitions.yaml`](../../../data/essay-writer-bench-competitions.yaml) is the historical competition index (newest first in canvases) plus `source_pieces` (difficulty 1 Classroom Blind Spot; difficulty 2 Bach video pick). **Narrative:** [`notes/essay-writer-bench.md`](../../../notes/essay-writer-bench.md). Operator commands: `providers/content-pipelines` `pipelines essays bench writers` (composition hook/body) and `pipelines essays bench arc` (journey-plan weave / proposal `gate_score`). See `providers/content-pipelines/docs/testing/benches.md`, including **Polypus environment (live lanes)** when rerunning.
 
 ## Core constraints
 
@@ -207,10 +207,12 @@ Operator: put turbo and featured Gemma side by side on the 7th
 
 A **competition** is one fair writer bake-off. All lanes in that competition share:
 
-- The same `source_piece_id`
-- The same `--content-form` (for example `opinion_essay`)
+- The same `source_piece_id` (same catalog `source_pieces` difficulty)
+- The same `--content-form` (for example `opinion_essay` or `video`)
 - The same `providers/content-pipelines` commit at bench time (record short SHA as **pipelines tip**)
 - The same composition-relevant setup: gates, voicechecks, prompts, and plan steps that would change writer output or scores
+
+Difficulty 2 (`2c648910-bbfc-4b57-b221-5d7df3091745`, `content_form=video`) is not comparable to difficulty 1 Classroom Blind Spot suites. MUST NOT merge those lanes onto one competition id.
 
 Per-lane **writer** overlays (`config-overlay.yaml` generator provider, thinking, turbo model id) are variables **inside** the competition, not a new competition.
 
@@ -279,6 +281,16 @@ When the operator starts a new bake-off after pipeline or gate changes:
 2. Add matching `notes_heading` section in `notes/essay-writer-bench.md`.
 3. MUST fill `changed_from_previous` (never empty except the oldest seed competition).
 4. MUST NOT append a row without `previous_id` unless it is the first seed.
+5. IF the suite `source_piece_id` is not the catalog default: MUST set `source_piece_id` on that row and MUST NOT inherit difficulty 1.
+
+### Record new source piece (difficulty)
+
+When the operator names a new frozen source as the next difficulty:
+
+1. Append one item to catalog `source_pieces` (`difficulty`, `id`, `title`, `content_form`, `notes_heading`).
+2. Add matching `## The job (difficulty N)` in `notes/essay-writer-bench.md`.
+3. MUST NOT invent a `competitions` row until `pipelines essays bench writers` writes a suite JSON for that id.
+4. MUST NOT mutate the live WIP notes, arc, or `content_form` in order to catalog it.
 
 ## Step 1. Resolve inputs
 
@@ -337,7 +349,7 @@ For lanes that **locked** hook: embed the locked hook and title; embed the first
 MUST match this hierarchy (history first; see `reference.md` **History browser**):
 
 1. `H1` Essay writer bench history
-2. `Text` intro: scores comparable only inside the selected competition; shared `source_piece_id`
+2. `Text` intro: scores comparable only inside the selected competition; same `source_piece_id` and `content_form`
 3. Competition `Pill` row (catalog `label`, newest first; `useCanvasState` for `selectedCompetitionId`)
 4. `Callout` **Changed from previous** (pipelines tip old to new, `changed_from_previous`, optional git log subjects) when `previous_id` is set; omit on oldest seed
 5. Selected competition body only:
