@@ -3,13 +3,15 @@ name: site-preview-stack
 description: >-
   Merges the current feat branch into sibling worktree ../<repo>--preview on
   branch site-preview, regenerates the publish calendar, and pushes site-preview
-  so local Hugo can stack unpublished PRs. Reset points site-preview at
-  origin/main (or origin/master) with force-with-lease and does not stack feat
-  work. After a stack merge, repairs host go.mod checksum mismatches by bumping
-  to a newer tag (never rewriting the same version in go.sum) and tidies
-  go.mod/go.sum merge conflicts. Use after content or calendar changes on a feat
-  branch, or when the operator says preview this, stack preview, site-preview,
-  site-dev, site--preview, reset preview, preview reset, preview-reset, or sync
+  so local Hugo can stack unpublished PRs. After a feat-branch git commit that
+  includes content/ or the publish calendar, stack in the same turn without
+  asking. Reset points site-preview at origin/main (or origin/master) with
+  force-with-lease and does not stack feat work. After a stack merge, repairs
+  host go.mod checksum mismatches by bumping to a newer tag (never rewriting the
+  same version in go.sum) and tidies go.mod/go.sum merge conflicts. Use after a
+  feat content commit, after content or calendar changes on a feat branch, or
+  when the operator says preview this, stack preview, site-preview, site-dev,
+  site--preview, reset preview, preview reset, preview-reset, or sync
   site-preview from main.
 ---
 
@@ -19,7 +21,7 @@ description: >-
 
 ## When to load
 
-Load after a content or calendar change on a feat branch that MUST appear on the local preview site, or when the operator names **preview this**, **stack preview**, **site-preview**, **site-dev**, **site--preview**, **reset preview**, **preview reset**, **preview-reset**, or **sync site-preview from main**.
+Load after a successful feat-branch `git commit` that includes **`content/`** or **`static/calendar/publish-calendar.json`**, after a content or calendar change on a feat branch that MUST appear on the local preview site, or when the operator names **preview this**, **stack preview**, **site-preview**, **site-dev**, **site--preview**, **reset preview**, **preview reset**, **preview-reset**, or **sync site-preview from main**.
 
 ## Core constraints
 
@@ -43,6 +45,24 @@ PROHIBITED:
 ```text
 git -C ../site--preview checkout feat/classroom-blind-spot
 git -C ../site--preview checkout main
+```
+
+**CONSTRAINT:** After a successful `git commit` on a feat branch whose commit includes **`content/`** or **`static/calendar/publish-calendar.json`**, MUST complete **After git commit**, then run **Stack steps** in the same turn when that gate is STACK. MUST NOT ask to stack. MUST NOT ask to push **`origin site-preview`**. Pack human-interaction still treats merge, publish, delete, send, spend, and `git push` of **`main`** as ask-first; the **`site-preview`** push from this runner is not that ask.
+
+- Enforcement: `git show --name-only --pretty='' HEAD` lists those paths; command log contains `go tool task preview-stack` or `scripts/preview-stack.sh`; user-facing reply has no question about stacking or pushing `site-preview`
+- Violation: STOP, run `go tool task preview-stack`, delete the question
+
+CORRECT:
+```text
+feat/spin-is-leadership commit includes content/cognitive-memetics/raymond/...
+→ go tool task preview-stack
+→ report that site-preview was stacked
+```
+
+PROHIBITED:
+```text
+feat content commit succeeded
+→ ask: want me to stack onto site-preview?
 ```
 
 **CONSTRAINT:** MUST NOT treat **`site-preview`** (or legacy **`site-dev`**) as the publish branch. MUST NOT merge **`site-preview`** into **`main`**. MUST NOT `git push` **`main`**. MUST NOT force-push **`main`**.
@@ -119,7 +139,7 @@ Complete this gate in working memory. MUST NOT run a runner until the gate is co
 ```text
 Candidate: [operator quote or current branch]
 Operator asked to reset, replace, or sync site-preview from main or master: YES: [quote] / NO
-Operator asked to stack unpublished feat work, or this session changed content/ or publish-calendar.json on a feat branch: YES: [quote] / NO
+Operator asked to stack unpublished feat work, this session changed content/ or publish-calendar.json on a feat branch, or this turn committed those paths on a feat branch: YES: [quote] / NO
 Decision: RESET | STACK | SKIP
 ```
 
@@ -157,7 +177,7 @@ Complete this gate in working memory. MUST NOT run `preview-stack` until the gat
 Candidate: [current branch]
 Default or preview branch (main, master, develop, trunk, site-preview, site-dev): YES: [quote HEAD] / NO
 Operator said skip preview: YES: [quote] / NO
-This session changed content/ or publish-calendar.json, or operator asked to preview: YES: [quote] / NO
+This session changed content/ or publish-calendar.json, this turn committed those paths, or operator asked to preview: YES: [quote] / NO
 Decision: RUN | SKIP
 ```
 
@@ -183,6 +203,43 @@ Decision: RUN
 PROHIBITED:
 ```text
 preview-stack while HEAD is main
+```
+
+## After git commit (same turn)
+
+Complete this gate when `git commit` succeeded in this turn. MUST NOT run `preview-stack` for that commit until the gate is complete.
+
+```text
+Candidate: [commit SHA]
+Feat branch (not main, master, develop, trunk, site-preview, site-dev): YES: [HEAD] / NO
+Commit includes content/ or static/calendar/publish-calendar.json: YES: [path] / NO
+Operator said skip preview: YES: [quote] / NO
+Decision: STACK | SKIP
+```
+
+If the feat line is NO → Decision is SKIP.
+
+If the skip-preview line is YES → Decision is SKIP.
+
+If the commit-includes line is NO → Decision is SKIP.
+
+If Decision is STACK → Job gate is STACK; complete **Stack gate**; MUST NOT ask.
+
+If Decision is SKIP → MUST NOT run `preview-stack` for this commit.
+
+CORRECT:
+```text
+Candidate: dca5fe369f
+Feat branch: YES: feat/spin-is-leadership
+Commit includes: YES: content/cognitive-memetics/raymond/2026-12-25-spin-is-leadership/index.md
+Skip preview: NO
+Decision: STACK
+```
+
+PROHIBITED:
+```text
+feat content commit succeeded
+→ wait for the operator to name preview-stack
 ```
 
 ## Reset steps
@@ -211,8 +268,12 @@ On merge conflict: STOP. Leave the feat worktree untouched. MUST NOT `git reset 
       Fail: STOP, complete the gate
 - [ ] **Stack gate ran when STACK:** Decision is RUN or SKIP with quoted evidence
       Method: Read the Stack gate block when Job is STACK
-      Pass: SKIP has a quoted skip or default-branch reason; RUN quotes a content/calendar change or preview ask
+      Pass: SKIP has a quoted skip or default-branch reason; RUN quotes a content/calendar change, a feat content commit, or a preview ask
       Fail: STOP, complete the Stack gate, or skip it when Job is not STACK
+- [ ] **After-commit gate:** When this turn ran `git commit`, After git commit Decision is STACK or SKIP with quoted evidence
+      Method: Read the After git commit block when a commit succeeded this turn
+      Pass: STACK quotes a feat HEAD and a `content/` or calendar path; SKIP quotes default-branch, skip-preview, or a commit without those paths; or this turn did not commit
+      Fail: STOP, complete the After git commit gate
 - [ ] **Preview HEAD:** `site-preview` in the preview worktree
       Method: `git -C <preview-tree> rev-parse --abbrev-ref HEAD`
       Pass: `site-preview`
@@ -229,6 +290,10 @@ On merge conflict: STOP. Leave the feat worktree untouched. MUST NOT `git reset 
       Method: Command log
       Pass: No `git push` of `main`
       Fail: STOP, report
+- [ ] **No stack ask:** When Job is STACK and Stack gate is RUN, this turn did not ask to stack or to push `site-preview`
+      Method: User-facing reply
+      Pass: No question about stacking or pushing `site-preview`, or this turn was RESET / SKIP
+      Fail: STOP, run `preview-stack`, delete the question
 - [ ] **Serve builds (STACK only):** Host `go build ./cmd/...` and linked MCP / content-pipelines builds exit 0 after any checksum bump
       Method: `GOPROXY=direct go -C <preview-tree> build ./cmd/...` plus `go build -C providers/content-pipelines-mcp ./cmd/content-pipelines-mcp` and `go build -C providers/content-pipelines ./cmd/...` when those go.mod files exist
       Pass: those builds exit 0, or this turn was RESET / SKIP
