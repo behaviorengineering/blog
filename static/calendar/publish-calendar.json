@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:58:28Z",
+  "generatedAt": "2026-12-15T05:49:56Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6681,6 +6681,35 @@
         "Cube-Cows"
       ],
       "planned": "2026-12-23",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/raymond/2026-12-25-spin-is-leadership",
+      "section": "cognitive-memetics",
+      "title": "Spin is leadership",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Raymond"
+      ],
+      "planned": "2026-12-25",
       "draft": false,
       "channels": {
         "facebook": {
