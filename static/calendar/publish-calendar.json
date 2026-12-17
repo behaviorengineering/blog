@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:49:56Z",
+  "generatedAt": "2026-12-17T21:57:27Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6665,6 +6665,34 @@
         },
         "site-es": {
           "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "mind-infrastructure/2026-12-18-the-mind-constructs-the-now",
+      "section": "mind-infrastructure",
+      "title": "The Mind Constructs the Now",
+      "type": "video",
+      "categories": [
+        "Mind-Infrastructure"
+      ],
+      "planned": "2026-12-18",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "missing"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "missing"
         },
         "substack-en": {
           "status": "missing"
