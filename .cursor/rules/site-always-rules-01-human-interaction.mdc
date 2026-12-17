@@ -7,7 +7,7 @@ description: >-
   Facebook, LinkedIn, Substack, claims, video pick, Spanish translation,
   essay, arc, essay arc, Reptilocracy Gemma, Reptilocracy themes, format chat, content/,
   preview this, stack preview, site-preview, site-dev, site--preview,
-  reset preview, preview reset, preview-reset, present the bench, bench canvas,
+  reset preview, preview reset, preview-reset, feat content commit, present the bench, bench canvas,
   visualize writer bench, show bench results, essay writer bench, bench history,
   run a bench, bench writers, bench arc.
 ---
@@ -29,3 +29,11 @@ MUST treat these as skill-named (run the skill; load neither Intent-First nor Co
 A live `pipelines` bench that writes `tmp/bench/` MUST follow `.cursor/rules/site-always-rules-bench-visible.mdc` (canvas in the same turn).
 
 Skip Consultant when a skill or rule already decides the shape (for example carousel JSON, claims front matter, no em dash, US English).
+
+## Feat content commit stacks onto site-preview
+
+Pack human-interaction treats merge, publish, delete, send, spend, and `git push` of a default branch as ask-first. That ask MUST NOT apply to stacking blog work onto **`site-preview`**.
+
+- After a successful feat-branch `git commit` that includes **`content/`** or **`static/calendar/publish-calendar.json`**, MUST load **`.cursor/skills/site-preview-stack/SKILL.md`** and stack in the same turn.
+- MUST NOT ask to stack or to push **`origin site-preview`**.
+- MUST still ask for `git push` of **`main`**, merge to publish, delete, send, or spend.
