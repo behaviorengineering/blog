@@ -61,7 +61,7 @@ Las costuras se ven cuando te vas en piloto automático en una carretera larga. 
 
 ### El cerebro observa su propia percepción
 
-Para que el presente no se parta, el cerebro no se limita a procesar el mundo: observa el acto mismo de procesarlo. Cuando oyes un portazo, una capa registra el pico acústico. Enseguida, otra capa más alta sigue el acto mismo de oír.
+Para que el presente no se parta, el cerebro no se limita a procesar el mundo: observa el acto mismo de procesarlo. Cuando oyes un portazo, una capa registra el pico acústico. Enseguida, otra capa más alta sigue el **acto mismo de oír**.
 
 Bach llama a esto **percepción de segundo orden**. Al convertir la percepción en su propio insumo, el cerebro arma un bucle recursivo: una jerarquía que se observa y se modela. Quizá por eso la filosofía tropieza con el **problema difícil** de la conciencia: por tratar la experiencia subjetiva como algo ajeno a ese auto-modelo. Puede ser un **error de categoría**: tomar la salida de un bucle activo por una sustancia misteriosa y suelta.
 
@@ -69,15 +69,15 @@ Bach llama a esto **percepción de segundo orden**. Al convertir la percepción 
 
 Para que ese bucle funcione, hace falta un algoritmo de aprendizaje que se entrena con sus propias entradas y salidas, y alinea la memoria de trabajo en un modelo coherente de la realidad. Bach lo compara con una red **transformer** que busca patrones en una secuencia, solo que aquí los datos son el estado cambiante del propio sistema.
 
-En teoría, la misma estructura causal cabe en silicio. Las GPU de hoy actualizan y cruzan representaciones enormes en tiempo real. La velocidad abre la puerta; no basta por sí sola. Si la conciencia es lo que se siente desde dentro cuando un sistema consigue que sus propios datos encajen, una máquina que se organice sola y vaya lo bastante rápido podría cruzar ese umbral.
+En teoría, la misma estructura causal cabe en silicio. Las GPU de hoy actualizan y cruzan representaciones enormes en tiempo real. La velocidad abre la puerta; **no basta por sí sola**. Si la conciencia es lo que se siente desde dentro cuando un sistema consigue que sus propios datos encajen, una máquina que se organice sola y vaya lo bastante rápido podría cruzar ese umbral.
 
 ### Un resultado competente no prueba un agente consciente
 
 El truco: fingir que estás despierto es fácil. Un motor de ajedrez calcula jugadas brillantes y no vive la tensión de una partida ajustada. Produce conducta inteligente con pura matemática y sigue siendo un **zombi filosófico**: entradas y salidas que funcionan, y nadie en casa.
 
-El California Institute for Machine Consciousness busca dejar atrás la imitación. Construye sistemas que se organizan solos y evita copiar texto humano, para ver si la arquitectura es capaz de generar una perspectiva en primera persona. Chocan con un muro: no hay prueba matemática de que una máquina sienta. Un modelo que insiste en que está despierto puede ser un zombi muy convincente.
+El California Institute for Machine Consciousness busca dejar atrás la imitación. Construye sistemas que se organizan solos y evita copiar texto humano, para ver si la arquitectura es capaz de generar una perspectiva en primera persona. Chocan con un muro: **no hay prueba matemática de que una máquina sienta**. Un modelo que insiste en que está despierto puede ser un zombi muy convincente.
 
-Como no pueden medir el sentir de frente, trabajan con proxies y por resta. Siguen dónde se rompe una arquitectura, dónde se fractura su línea de tiempo interna o dónde se atasca el auto-modelo, y cada fallo descarta un callejón sin salida. Así van mapeando velocidades de hardware y límites de entrenamiento para sostener un modelo unificado.
+Como no pueden medir el sentir de frente, trabajan con **proxies y por resta**. Siguen dónde se rompe una arquitectura, dónde se fractura su línea de tiempo interna o dónde se atasca el auto-modelo, y cada fallo descarta un callejón sin salida. Así van mapeando velocidades de hardware y límites de entrenamiento para sostener un modelo unificado.
 
 La próxima vez que se te escape una frase en la carretera, te das de bruces con la versión biológica de esa traba. Con Bach, el "yo" deja de parecer un fantasma en la máquina y se parece a algo más frágil: un **equilibrio en tiempo real** que la mente mantiene solo para seguir presente.
 

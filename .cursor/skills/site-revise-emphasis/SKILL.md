@@ -41,7 +41,20 @@ Goal: **guide the eye** to the twist, risk, or anchor term. If almost every cont
 
 ### Global rules
 
-- Prefer **a few** bold spans per short block (rough guide: about **2–5** for a one-paragraph card field; scale up slightly for long paragraphs, but keep most sentences plain).
+- Walk **each paragraph**. A paragraph that states a mechanism, a stake, or a turn gets **one** idea mark (a short phrase or the punch sentence). Other sentences in that paragraph stay plain. A one-paragraph card may carry **2–5** marks. MUST NOT treat a multi-paragraph `###` section as one card with a 2–5 cap, and MUST NOT skip a later paragraph because the section already has two marks.
+
+CORRECT:
+```text
+Paragraph stake: no mathematical test can prove whether a machine actually feels anything
+→ bold that punch sentence
+→ the chess-engine sentences stay plain because that earlier paragraph already marks philosophical zombie
+```
+
+PROHIBITED:
+```text
+Section already has philosophical zombie and real-time balancing act
+→ leave the "no mathematical test" sentence plain
+```
 - Bold **ideas** first; MAY also bold **contrast / turn** words (*only*, *but*, *not*) when they complete the idea—not instead of it.
 - **Standalone concept test (MUST):** If you bold only the surrounding words and read the bold span alone, it must still mean something (*flat ideals*, **nested control**, **the people who eat the cost**). **Fail:** lone *layers*, *rank*, *near money*, *delete button* without their frame. Prefer a **short phrase** (2–5 words) or a **full punch sentence** (*Perception is layered.*).
 - Do **not** bold articles, conjunctions, and light filler (*the*, *and*, *each*) unless the author deliberately stresses them.
@@ -53,8 +66,9 @@ Goal: **guide the eye** to the twist, risk, or anchor term. If almost every cont
 |---------|--------|
 | **`type: claims`** **`description` (Claim)** | One or two **ideas** (thesis turn or stake); see **Bold for ideas**. Must read as a sentence, not a tag cloud. |
 | **`type: claims`** **`grounding`** | Construct names and one mechanism anchor; see **Bold for ideas** and **`.cursor/skills/site-claims-content/SKILL.md`** for digest length. |
-| **`type: claims`** **body (Thoughts)** | Bold **ideas** per section (delegation, agency story, metaphor, consequence); each span passes **standalone concept test**. Use blockquotes for full lines that already work alone. |
+| **`type: claims`** **body (Thoughts)** | One **idea** per paragraph that carries a stake (delegation, agency story, metaphor, consequence). A scene paragraph may stay plain when the stake is marked in the next paragraph. Each span passes **standalone concept test**. Use blockquotes for full lines that already work alone. |
 | **`type: video`** **`description`** (lead) | Light; lead reads as prose above the embed. |
+| **`type: video`** **body** | Same paragraph walk as claims Thoughts. One idea per stake paragraph. The lead stays light. |
 | **`type: panel`** **`description`** (Teaser) | Same restraint as other teasers. |
 | **`type: sayings`** **`description`**, **`tldr`**, **`fluff`** | Follow **Sayings** below and **`.cursor/skills/site-cognitive-memetics-content/SKILL.md`** (Sayings card teaser for **`description`** derives only from **`title`**, **`tldr`**, **`fluff`**). |
 
