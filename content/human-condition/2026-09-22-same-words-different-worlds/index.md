@@ -28,15 +28,6 @@ reader_landing:
     - "Honest conflict is how a **shared picture** absorbs a new fact; endless fighting and empty small talk both starve that update."
     - "Ask whether the last fight added information, or only noise and status."
   explore:
-    - type: related
-      label: "Why you always have two reasons"
-      path: "/human-condition/2026-07-31-why-you-always-have-two-reasons/"
-    - type: related
-      label: "Why facts trigger rage"
-      path: "/human-condition/2026-08-06-why-facts-trigger-rage/"
-    - type: source
-      label: "Common ground and the sharing of meaning (PMC)"
-      url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4224066/"
     - type: perplexity_query
       label: "When does conflict build common ground?"
       query: "In close relationships, when does constructive conflict increase common ground and shared reality, and when does hostile conflict erode the bond? Summarize peer-reviewed findings with primary sources."
