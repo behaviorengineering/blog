@@ -28,15 +28,6 @@ reader_landing:
     - "El conflicto honesto es cómo una **imagen compartida** incorpora un hecho nuevo; la pelea interminable y la charla vacía ahogan esa actualización."
     - "Pregúntate si la última pelea aportó información, o solo ruido y estatus."
   explore:
-    - type: related
-      label: "Por qué siempre tienes dos razones"
-      path: "/human-condition/2026-07-31-why-you-always-have-two-reasons/"
-    - type: related
-      label: "Por qué los hechos encienden la rabia"
-      path: "/human-condition/2026-08-06-why-facts-trigger-rage/"
-    - type: source
-      label: "Common ground and the sharing of meaning (PMC)"
-      url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4224066/"
     - type: perplexity_query
       label: "¿Cuándo el conflicto construye terreno común?"
       query: "In close relationships, when does constructive conflict increase common ground and shared reality, and when does hostile conflict erode the bond? Summarize peer-reviewed findings with primary sources."
