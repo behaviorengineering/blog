@@ -31,7 +31,7 @@ related:
 
 reader_landing:
   why_it_matters: |
-    Si el "yo" es una función de un sistema que se organiza solo, el debate deja de ser metafísica pura y se vuelve un problema de ingeniería. Los despistes de cada día se leen como una ventana a cómo tu mente fabrica la realidad.
+    Si el "yo" es una función de un **sistema que se organiza solo**, el debate deja de ser metafísica pura y se vuelve un problema de ingeniería. Los despistes de cada día se leen como una ventana a cómo tu mente fabrica la realidad.
   takeaways:
     - "El cerebro sujeta el presente con **percepción de segundo orden**: modela el acto mismo de percibir."
     - "Tratar la conciencia como algo aparte del **auto-modelo** puede ser un **error de categoría**, no un misterio sin solución."
@@ -58,9 +58,9 @@ reader_landing:
 
 ### Este ahora tan liso es un cálculo
 
-Das por hecho el presente: sonidos, imágenes y pensamientos llegan juntos, en un flujo continuo. El científico cognitivo Joscha Bach dice que ese flujo no viene de serie. Es un resultado calculado: un modelo dinámico que el cerebro construye para sincronizar sus propias señales.
+Das por hecho el presente: sonidos, imágenes y pensamientos llegan juntos, en un flujo continuo. El científico cognitivo Joscha Bach dice que ese flujo no viene de serie. Es un **resultado calculado**: un modelo dinámico que el cerebro construye para sincronizar sus propias señales.
 
-Las costuras se ven cuando te vas en piloto automático en una carretera larga. Quien va de copiloto sigue hablando y el sonido te llega a los oídos, pero se te pierde el hilo. Entra el audio crudo y se rompe el "ahora" que lo une. Cuando ese bucle interno resbala, la experiencia se deshace en datos sueltos.
+Las costuras se ven cuando te vas en piloto automático en una carretera larga. Quien va de copiloto sigue hablando y el sonido te llega a los oídos, pero se te pierde el hilo. Entra el audio crudo y se rompe el "ahora" que lo une. Cuando ese **bucle interno** resbala, la experiencia se deshace en datos sueltos.
 
 ### El cerebro observa su propia percepción
 
@@ -82,7 +82,7 @@ El California Institute for Machine Consciousness busca dejar atrás la imitaci�
 
 Como no pueden medir el sentir de frente, trabajan con proxies y por resta. Siguen dónde se rompe una arquitectura, dónde se fractura su línea de tiempo interna o dónde se atasca el auto-modelo, y cada fallo descarta un callejón sin salida. Así van mapeando velocidades de hardware y límites de entrenamiento para sostener un modelo unificado.
 
-La próxima vez que se te escape una frase en la carretera, te das de bruces con la versión biológica de esa traba. Con Bach, el "yo" deja de parecer un fantasma en la máquina y se parece a algo más frágil: un equilibrio en tiempo real que la mente mantiene solo para seguir presente.
+La próxima vez que se te escape una frase en la carretera, te das de bruces con la versión biológica de esa traba. Con Bach, el "yo" deja de parecer un fantasma en la máquina y se parece a algo más frágil: un **equilibrio en tiempo real** que la mente mantiene solo para seguir presente.
 
 ### Guía de capítulos
 

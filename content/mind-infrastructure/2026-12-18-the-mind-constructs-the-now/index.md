@@ -31,10 +31,10 @@ related:
 
 reader_landing:
   why_it_matters: |
-    Reframing the "I" as a functional property of a self-organizing system turns an abstract philosophical debate into an engineering problem, and makes everyday lapses in attention feel like a window into how your own mind builds reality.
+    Reframing the "I" as a functional property of a **self-organizing system** turns an abstract philosophical debate into an engineering problem, and makes everyday lapses in attention feel like a window into how your own mind builds reality.
   takeaways:
     - "The brain stabilizes the present moment through **second-order perception**, modeling the act of perceiving itself."
-    - "Treating consciousness as separate from self-modeling may be a **category error** rather than an unsolvable mystery."
+    - "Treating consciousness as separate from **self-modeling** may be a **category error** rather than an unsolvable mystery."
     - "Self-organizing systems that train on their own internal states could theoretically develop **subjective experience** once they reach sufficient speed and coherence."
     - "Because intelligent output can occur with no inner awareness (a **zombie** state), verifying machine consciousness remains an unsolved testing problem."
   explore:
@@ -58,31 +58,31 @@ reader_landing:
 
 ### This smooth now is a calculated output
 
-You probably take the present moment for granted: sounds, sights, and thoughts arriving together in a single, seamless stream. Cognitive scientist Joscha Bach argues that this smooth flow isn't a given. It is a calculated output: a running model the brain builds to keep its own signals in sync.
+You probably take the present moment for granted: sounds, sights, and thoughts arriving together in a single, seamless stream. Cognitive scientist Joscha Bach argues that this smooth flow isn't a given. It is a **calculated output**: a running model the brain builds to keep its own signals in sync.
 
-You can glimpse the seams when you zone out behind the wheel on a long highway. Someone in the passenger seat keeps talking, and the words still hit your ears, yet the thread vanishes. The raw audio arrives, but the connected "now" breaks down. When that internal loop slips, coherent experience dissolves into fragmented data.
+You can glimpse the seams when you zone out behind the wheel on a long highway. Someone in the passenger seat keeps talking, and the words still hit your ears, yet the thread vanishes. The raw audio arrives, but the connected "now" breaks down. When that **internal loop** slips, coherent experience dissolves into fragmented data.
 
 ### The brain watches itself process the world
 
 To keep the present from fracturing, the brain doesn't just process the world; it watches itself process the world. When you hear a door slam, one layer of neurons registers the raw acoustic spike. Almost immediately, a higher layer tracks the act of hearing itself.
 
-Bach calls this **second-order perception**. By turning perception into its own input, the brain builds a recursive loop, a hierarchy where it observes and models its own activity. Treating subjective experience as something separate from this self-modeling may be why philosophers stumble over the "hard problem" of consciousness. It could be a category error, mistaking the output of an active feedback loop for a mysterious, detached substance.
+Bach calls this **second-order perception**. By turning perception into its own input, the brain builds a recursive loop, a hierarchy where it observes and models its own activity. Treating subjective experience as something separate from this self-modeling may be why philosophers stumble over the **"hard problem"** of consciousness. It could be a **category error**, mistaking the output of an active feedback loop for a mysterious, detached substance.
 
 ### The same loop could run on silicon
 
-Running that loop requires a learning algorithm that trains on its own internal inputs and outputs, constantly aligning working memory into a consistent model of reality. Bach compares this biological process to a transformer network scanning sequences of data for patterns, only here, the data is the system's own shifting state.
+Running that loop requires a learning algorithm that trains on its own internal inputs and outputs, constantly aligning working memory into a consistent model of reality. Bach compares this biological process to a **transformer** network scanning sequences of data for patterns, only here, the data is the system's own shifting state.
 
 In theory, the same causal structure could run on silicon. Modern GPUs are fast enough to update and cross-check massive internal representations in real time. Speed alone doesn't guarantee feeling, of course. But if consciousness is simply what it feels like from the inside for a system to solve the problem of making its own data coherent, a fast enough self-organizing machine might cross that threshold on its own.
 
 ### Competent output does not prove a conscious agent
 
-Here is the catch: acting aware is easy to fake. A chess engine calculates brilliant moves without experiencing the tension of a close game. It produces intelligent behavior through raw math while remaining a philosophical zombie: a system with functioning inputs and outputs, but no inner lights on.
+Here is the catch: acting aware is easy to fake. A chess engine calculates brilliant moves without experiencing the tension of a close game. It produces intelligent behavior through raw math while remaining a **philosophical zombie**: a system with functioning inputs and outputs, but no inner lights on.
 
 At the California Institute for Machine Consciousness, researchers try to move past mimicry by building self-organizing systems that avoid human-text imitation altogether. Their goal is to see if a first-person perspective emerges from the architecture alone. Yet they run into a fundamental wall: no mathematical test can prove whether a machine actually feels anything. Even a model that insists it is awake could still be a very convincing zombie.
 
 Because they cannot test for feeling directly, the team relies on proxies and subtraction. They track where an architecture breaks down, where its internal timeline fractures, or where self-modeling stalls, treating each failure as a data point that rules out a dead-end design. Step by step, they map the hardware speeds and training constraints required to hold a unified model together.
 
-The next time you lose a sentence on the highway, you are feeling the biological version of that constraint in action. Viewed through Bach's lens, the "I" stops looking like a ghost in the machine and starts looking like something far more fragile and fascinating: a real-time balancing act that the mind runs just to stay present.
+The next time you lose a sentence on the highway, you are feeling the biological version of that constraint in action. Viewed through Bach's lens, the "I" stops looking like a ghost in the machine and starts looking like something far more fragile and fascinating: a **real-time balancing act** that the mind runs just to stay present.
 
 ### Chapter Guide
 
