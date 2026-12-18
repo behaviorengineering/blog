@@ -44,7 +44,7 @@ description: >-
 | **`description`** | **Opinion**: the stance in plain language. Cold-read on cards; follow **`.cursor/skills/site-revise-hooks/SKILL.md`**. |
 | **Body** | **Essay**: 600–800 word stanceful argument when generated via MCP; hook sections use **`###`** under the template **Essay** band. |
 | **`grounding`** | Optional short support (definitions, **Source** lines with `[title](url)`). Omit when the essay stands on scenes and logic alone. |
-| **`reader_landing`** | Optional **Dig deeper**: `why_it_matters`, `takeaways`, `explore`. See **`layouts/partials/reader-landing.html`**. |
+| **`reader_landing`** | Optional **Dig deeper**: `why_it_matters`, `takeaways`, `explore`. **Explore further** is Perplexity only. Internal keep-reading paths stay in **`related`**. See **`.cursor/skills/site-essay-extend-explore/SKILL.md`**. |
 | **`related`** | Optional keep-reading paths; same rules as claims (**`.cursor/skills/site-claims-content/SKILL.md`** → **`related`**). |
 | **`image_credit`** | Same as claims: detail meta and list row under thumbnail when a featured image exists. |
 

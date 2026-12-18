@@ -29,6 +29,11 @@ When the operator says **just link**, **only link**, **no export**, or pastes Pe
 
 On **`type: video`** posts, explore MUST NOT repeat the page YouTube URL as `type: source`.
 
+**CONSTRAINT:** **Explore further** lists Perplexity questions only (`perplexity_thread` or `perplexity_query`). MUST NOT put an internal site link in `reader_landing.explore` (`type: related` or a site path). Those paths stay in front matter **`related`**, which renders the Related shelf, not Explore further.
+
+- Enforcement: explore rows in the diff are Perplexity types; no `type: related` and no site path under `explore`
+- Violation: STOP, move the path to `related`, delete it from `explore`
+
 ## Loop (full pipeline batch)
 
 1. **Source:** Read English `index.md`; name settled thesis and one unpaid hinge.
