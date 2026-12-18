@@ -4,14 +4,14 @@ date: '2026-12-18T01:00:00+11:00'
 title: "¿Qué pasa cuando una máquina observa su propia percepción?"
 type: video
 description: |
-  - Un **algoritmo de aprendizaje** sencillo podría producir la sensación de estar vivo.
-  - Un sistema entrenado con **sus propios datos internos** podría despertar por sí solo.
-  - El **problema difícil** de la conciencia (por qué existe el sentir) puede ser un error de categoría.
+  - Un **algoritmo de aprendizaje** sencillo puede generar la sensación de estar vivo.
+  - Un sistema entrenado con **sus propios datos internos** puede despertar por sí solo.
+  - El **problema difícil** de la conciencia, la razón por la que existe el sentir, puede ser un error de categoría.
 sowhat: |
   El cerebro **se entrena solo** para estabilizar el presente, y eso abre la puerta a que una máquina desarrolle **experiencia subjetiva**.
 draft: false
 
-subtitle: "Joscha Bach sobre la conciencia como algoritmo que se entrena solo"
+subtitle: "Joscha Bach: la conciencia es un algoritmo que se entrena solo"
 
 youtube_id: yW_ngvMFlYs
 images:
@@ -58,19 +58,19 @@ reader_landing:
 
 ### Este ahora tan liso es un cálculo
 
-Das por hecho el presente: sonidos, imágenes y pensamientos llegan juntos, en un solo chorro. El científico cognitivo Joscha Bach dice que ese flujo no viene de serie. Es un resultado calculado: un modelo en marcha con el que el cerebro sincroniza sus propias señales.
+Das por hecho el presente: sonidos, imágenes y pensamientos llegan juntos, en un flujo continuo. El científico cognitivo Joscha Bach dice que ese flujo no viene de serie. Es un resultado calculado: un modelo dinámico que el cerebro construye para sincronizar sus propias señales.
 
 Las costuras se ven cuando te vas en piloto automático en una carretera larga. Quien va de copiloto sigue hablando y el sonido te llega a los oídos, pero se te pierde el hilo. Entra el audio crudo y se rompe el "ahora" que lo une. Cuando ese bucle interno resbala, la experiencia se deshace en datos sueltos.
 
-### El cerebro se mira percibir el mundo
+### El cerebro observa su propia percepción
 
-Para que el presente no se parta, el cerebro no se limita a procesar el mundo: se mira procesarlo. Cuando oyes un portazo, una capa registra el pico acústico. Enseguida, otra capa más alta sigue el acto mismo de oír.
+Para que el presente no se parta, el cerebro no se limita a procesar el mundo: observa el acto mismo de procesarlo. Cuando oyes un portazo, una capa registra el pico acústico. Enseguida, otra capa más alta sigue el acto mismo de oír.
 
-Bach llama a esto **percepción de segundo orden**. Al convertir la percepción en su propio insumo, el cerebro arma un bucle recursivo: una jerarquía que se observa y se modela. Tratar la experiencia subjetiva como algo aparte de ese auto-modelo es, quizá, por qué la filosofía tropieza con el **problema difícil** de la conciencia. Puede ser un **error de categoría**: tomar la salida de un bucle activo por una sustancia misteriosa y suelta.
+Bach llama a esto **percepción de segundo orden**. Al convertir la percepción en su propio insumo, el cerebro arma un bucle recursivo: una jerarquía que se observa y se modela. Quizá por eso la filosofía tropieza con el **problema difícil** de la conciencia: por tratar la experiencia subjetiva como algo ajeno a ese auto-modelo. Puede ser un **error de categoría**: tomar la salida de un bucle activo por una sustancia misteriosa y suelta.
 
 ### El mismo bucle cabe en silicio
 
-Ese bucle pide un algoritmo de aprendizaje que se entrena con sus propias entradas y salidas, y alinea la memoria de trabajo en un modelo coherente de la realidad. Bach lo compara con una red **transformer** que busca patrones en una secuencia, solo que aquí los datos son el estado cambiante del propio sistema.
+Para que ese bucle funcione, hace falta un algoritmo de aprendizaje que se entrena con sus propias entradas y salidas, y alinea la memoria de trabajo en un modelo coherente de la realidad. Bach lo compara con una red **transformer** que busca patrones en una secuencia, solo que aquí los datos son el estado cambiante del propio sistema.
 
 En teoría, la misma estructura causal cabe en silicio. Las GPU de hoy actualizan y cruzan representaciones enormes en tiempo real. La velocidad abre la puerta; no basta por sí sola. Si la conciencia es lo que se siente desde dentro cuando un sistema consigue que sus propios datos encajen, una máquina que se organice sola y vaya lo bastante rápido podría cruzar ese umbral.
 
@@ -78,11 +78,11 @@ En teoría, la misma estructura causal cabe en silicio. Las GPU de hoy actualiza
 
 El truco: fingir que estás despierto es fácil. Un motor de ajedrez calcula jugadas brillantes y no vive la tensión de una partida ajustada. Produce conducta inteligente con pura matemática y sigue siendo un **zombi filosófico**: entradas y salidas que funcionan, y nadie en casa.
 
-En el California Institute for Machine Consciousness intentan dejar atrás la imitación. Construyen sistemas que se organizan solos y evitan copiar texto humano, a ver si una perspectiva en primera persona sale de la arquitectura. Chocan con un muro: no hay prueba matemática de que una máquina sienta. Un modelo que insiste en que está despierto puede ser un zombi muy convincente.
+El California Institute for Machine Consciousness busca dejar atrás la imitación. Construye sistemas que se organizan solos y evita copiar texto humano, para ver si la arquitectura es capaz de generar una perspectiva en primera persona. Chocan con un muro: no hay prueba matemática de que una máquina sienta. Un modelo que insiste en que está despierto puede ser un zombi muy convincente.
 
 Como no pueden medir el sentir de frente, trabajan con proxies y por resta. Siguen dónde se rompe una arquitectura, dónde se fractura su línea de tiempo interna o dónde se atasca el auto-modelo, y cada fallo descarta un callejón sin salida. Así van mapeando velocidades de hardware y límites de entrenamiento para sostener un modelo unificado.
 
-La próxima vez que se te escape una frase en la carretera, te das de bruces con la versión biológica de esa traba. Con Bach, el "yo" deja de parecer un fantasma en la máquina y se parece a algo más frágil: un equilibrio en tiempo real que la mente corre solo para seguir presente.
+La próxima vez que se te escape una frase en la carretera, te das de bruces con la versión biológica de esa traba. Con Bach, el "yo" deja de parecer un fantasma en la máquina y se parece a algo más frágil: un equilibrio en tiempo real que la mente mantiene solo para seguir presente.
 
 ### Guía de capítulos
 
