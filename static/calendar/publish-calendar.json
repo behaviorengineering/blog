@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:57:27Z",
+  "generatedAt": "2026-12-18T00:01:59Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6674,7 +6674,7 @@
     {
       "bundle": "mind-infrastructure/2026-12-18-the-mind-constructs-the-now",
       "section": "mind-infrastructure",
-      "title": "The Mind Constructs the Now",
+      "title": "What happens when a machine watches itself perceive?",
       "type": "video",
       "categories": [
         "Mind-Infrastructure"
@@ -6686,13 +6686,13 @@
           "status": "missing"
         },
         "linkedin": {
-          "status": "missing"
+          "status": "present"
         },
         "site-en": {
           "status": "present"
         },
         "site-es": {
-          "status": "missing"
+          "status": "present"
         },
         "substack-en": {
           "status": "missing"

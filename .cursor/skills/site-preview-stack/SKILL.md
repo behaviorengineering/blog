@@ -3,9 +3,11 @@ name: site-preview-stack
 description: >-
   Merges the current feat branch into sibling worktree ../<repo>--preview on
   branch site-preview, regenerates the publish calendar, and pushes site-preview
-  so local Hugo can stack unpublished PRs. After a feat-branch git commit that
+  so local Hugo can stack unpublished PRs.   After a feat-branch git commit that
   includes content/ or the publish calendar, stack in the same turn without
-  asking. Reset points site-preview at origin/main (or origin/master) with
+  asking. After feat-branch content or calendar edits that the operator is
+  meant to see on local Hugo, commit those paths first if they are still
+  uncommitted, then stack in the same turn. Reset points site-preview at origin/main (or origin/master) with
   force-with-lease and does not stack feat work. After a stack merge, repairs
   host go.mod checksum mismatches by bumping to a newer tag (never rewriting the
   same version in go.sum) and tidies go.mod/go.sum merge conflicts. Use after a
@@ -21,7 +23,7 @@ description: >-
 
 ## When to load
 
-Load after a successful feat-branch `git commit` that includes **`content/`** or **`static/calendar/publish-calendar.json`**, after a content or calendar change on a feat branch that MUST appear on the local preview site, or when the operator names **preview this**, **stack preview**, **site-preview**, **site-dev**, **site--preview**, **reset preview**, **preview reset**, **preview-reset**, or **sync site-preview from main**.
+Load after a successful feat-branch `git commit` that includes **`content/`** or **`static/calendar/publish-calendar.json`**, after a content or calendar change on a feat branch that MUST appear on the local preview site (including uncommitted edits), when the operator cannot see the preview or asks to update **`site-preview`** with all changes, or when the operator names **preview this**, **stack preview**, **site-preview**, **site-dev**, **site--preview**, **reset preview**, **preview reset**, **preview-reset**, or **sync site-preview from main**.
 
 ## Core constraints
 
@@ -47,7 +49,29 @@ git -C ../site--preview checkout feat/classroom-blind-spot
 git -C ../site--preview checkout main
 ```
 
-**CONSTRAINT:** After a successful `git commit` on a feat branch whose commit includes **`content/`** or **`static/calendar/publish-calendar.json`**, MUST complete **After git commit**, then run **Stack steps** in the same turn when that gate is STACK. MUST NOT ask to stack. MUST NOT ask to push **`origin site-preview`**. Pack human-interaction still treats merge, publish, delete, send, spend, and `git push` of **`main`** as ask-first; the **`site-preview`** push from this runner is not that ask.
+**CONSTRAINT:** After a successful `git commit` on a feat branch whose commit includes **`content/`** or **`static/calendar/publish-calendar.json`**, MUST complete **After git commit**, then run **Stack steps** in the same turn when that gate is STACK. MUST NOT ask to stack. MUST NOT ask to push **`origin site-preview`**. Pack human-interaction still treats merge, publish, delete, send, spend, and `git push` of **`main`** as ask-first; the feat-branch commit needed to stack, and the **`site-preview`** push from this runner, are not that ask.
+
+**CONSTRAINT:** After feat-branch edits to **`content/`** or **`static/calendar/publish-calendar.json`** that the operator is meant to see on local Hugo, MUST complete **After content edit**. If that gate is COMMIT_THEN_STACK, MUST `git commit` those paths on the feat branch in this turn, then run **Stack steps**. MUST NOT leave those edits uncommitted in the feat worktree while **`../<repo>--preview`** still serves an older SHA. MUST NOT treat a Hugo server in the feat worktree as a substitute for stacking. MUST NOT wait for "preview this", a later commit ask, or end-of-session cleanup.
+
+- Enforcement: feat `git status` is clean for those paths before `preview-stack`; command log contains the feat commit then `go tool task preview-stack` or `scripts/preview-stack.sh`; user-facing reply does not send the operator to feat Hugo instead of the preview tree
+- Violation: STOP, commit the paths on the feat branch, run `go tool task preview-stack`, delete any question about stacking
+
+CORRECT:
+```text
+title, Explore further, and index.es.md still uncommitted on feat/mind-constructs-the-now
+→ git commit those paths on the feat branch
+→ go tool task preview-stack
+→ site--preview picks up the merge
+```
+
+PROHIBITED:
+```text
+those files sit uncommitted in the feat tree
+→ tell the operator to look at feat Hugo :1414
+→ site--preview still on the first publish SHA
+```
+
+**CONSTRAINT:** MUST NOT author by checking out the feat branch inside **`../<repo>--preview`**. Author on the feat sibling, then stack. Working on **`site-preview`** directly is only when the operator explicitly overrides this after a stack still failed.
 
 - Enforcement: `git show --name-only --pretty='' HEAD` lists those paths; command log contains `go tool task preview-stack` or `scripts/preview-stack.sh`; user-facing reply has no question about stacking or pushing `site-preview`
 - Violation: STOP, run `go tool task preview-stack`, delete the question
@@ -151,7 +175,7 @@ If both lines are NO → Decision is SKIP.
 
 If Decision is RESET → run **Reset steps**. MUST NOT run `preview-stack`.
 
-If Decision is STACK → run **Stack steps**.
+If Decision is STACK → complete **After content edit** when those paths are still dirty on the feat branch; then complete **Stack gate**.
 
 If Decision is SKIP → MUST NOT merge, reset, or push **`site-preview`**.
 
@@ -205,6 +229,44 @@ PROHIBITED:
 preview-stack while HEAD is main
 ```
 
+## After content edit (same turn)
+
+Complete this gate when this session edited **`content/`** or **`static/calendar/publish-calendar.json`** on a feat branch and **`site-preview`** does not yet contain those bytes. MUST NOT run `preview-stack` until dirty paths are committed or this gate is SKIP.
+
+```text
+Candidate: [paths]
+Feat branch (not main, master, develop, trunk, site-preview, site-dev): YES: [HEAD] / NO
+Uncommitted content/ or publish-calendar.json, or operator cannot see preview / asked to update site-preview with all changes: YES: [quote] / NO
+Operator said skip preview: YES: [quote] / NO
+Decision: COMMIT_THEN_STACK | SKIP
+```
+
+If the feat line is NO → Decision is SKIP.
+
+If the skip-preview line is YES → Decision is SKIP.
+
+If the uncommitted-or-cannot-see line is NO → Decision is SKIP.
+
+If Decision is COMMIT_THEN_STACK → `git commit` those paths on the feat branch in this turn; Job gate is STACK; complete **After git commit**; MUST NOT ask.
+
+If Decision is SKIP → MUST NOT commit only to stack, and MUST NOT run `preview-stack` for this edit.
+
+CORRECT:
+```text
+Candidate: index.md, index.es.md, linkedin.txt
+Feat branch: YES: feat/mind-constructs-the-now
+Uncommitted: YES: git status shows those paths
+Skip preview: NO
+Decision: COMMIT_THEN_STACK
+```
+
+PROHIBITED:
+```text
+those files sit uncommitted
+→ skip commit because the operator did not say "commit"
+→ site-preview stays stale
+```
+
 ## After git commit (same turn)
 
 Complete this gate when `git commit` succeeded in this turn. MUST NOT run `preview-stack` for that commit until the gate is complete.
@@ -254,9 +316,10 @@ MUST NOT `git reset --hard` the feat branch or **`main`**. MUST NOT run calendar
 ## Stack steps
 
 1. **Gate** — Job gate Decision is STACK, and Stack gate Decision is RUN.
-2. **Run** — from the feat worktree: `go tool task preview-stack`. The script fetches, ensures `../<repo>--preview` on `site-preview` (renames legacy `site-dev` if needed), merges `origin/main`, merges the feat branch, auto-resolves only calendar JSON and host `go.mod`/`go.sum` conflicts (tidy), runs `go tool task calendar`, repairs host and linked serve-provider module checksums, and pushes `origin site-preview` unless `SKIP_PUSH=1`.
-3. **Pass** — `git -C <preview-tree> rev-parse --abbrev-ref HEAD` is `site-preview`. Feat worktree HEAD is unchanged. Preview `static/calendar/publish-calendar.json` contains the stacked bundle when the feat branch added one. Host `go build ./cmd/...` exits 0. Linked MCP and content-pipelines builds exit 0 (their `go.mod` may be dirty in those other clones and uncommitted).
-4. **Serve note** — if Hugo is not running in the preview tree, say so. MUST NOT start it unless the operator asked.
+2. **Commit if dirty** — IF feat `git status` still lists **`content/`** or **`static/calendar/publish-calendar.json`** → complete **After content edit** and commit those paths on the feat branch before the runner. MUST NOT merge a feat branch whose working tree still holds the bytes the operator needs to see.
+3. **Run** — from the feat worktree: `go tool task preview-stack`. The script fetches, ensures `../<repo>--preview` on `site-preview` (renames legacy `site-dev` if needed), merges `origin/main`, merges the feat branch, auto-resolves only calendar JSON and host `go.mod`/`go.sum` conflicts (tidy), runs `go tool task calendar`, repairs host and linked serve-provider module checksums, and pushes `origin site-preview` unless `SKIP_PUSH=1`.
+4. **Pass** — `git -C <preview-tree> rev-parse --abbrev-ref HEAD` is `site-preview`. Feat worktree HEAD is unchanged. Preview `static/calendar/publish-calendar.json` contains the stacked bundle when the feat branch added one. Host `go build ./cmd/...` exits 0. Linked MCP and content-pipelines builds exit 0 (their `go.mod` may be dirty in those other clones and uncommitted).
+5. **Serve note** — if Hugo is not running in the preview tree, say so. MUST NOT start it unless the operator asked.
 
 On merge conflict: STOP. Leave the feat worktree untouched. MUST NOT `git reset --hard` the feat branch. Report conflicted paths in the preview tree.
 
@@ -270,6 +333,10 @@ On merge conflict: STOP. Leave the feat worktree untouched. MUST NOT `git reset 
       Method: Read the Stack gate block when Job is STACK
       Pass: SKIP has a quoted skip or default-branch reason; RUN quotes a content/calendar change, a feat content commit, or a preview ask
       Fail: STOP, complete the Stack gate, or skip it when Job is not STACK
+- [ ] **After-content-edit gate:** When this session edited `content/` or the publish calendar on a feat branch and those bytes are not on site-preview, After content edit Decision is COMMIT_THEN_STACK or SKIP with quoted evidence
+      Method: Read the After content edit block; `git status` in the feat tree
+      Pass: COMMIT_THEN_STACK quotes dirty paths or a cannot-see-preview ask, then those paths are committed; SKIP quotes default-branch, skip-preview, or already-stacked bytes; or this turn had no such edits
+      Fail: STOP, complete After content edit, commit if needed, then stack
 - [ ] **After-commit gate:** When this turn ran `git commit`, After git commit Decision is STACK or SKIP with quoted evidence
       Method: Read the After git commit block when a commit succeeded this turn
       Pass: STACK quotes a feat HEAD and a `content/` or calendar path; SKIP quotes default-branch, skip-preview, or a commit without those paths; or this turn did not commit
