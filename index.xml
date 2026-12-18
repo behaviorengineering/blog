@@ -1,4 +1,39 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:sync="https://behaviorengineering.ai/xmlns/rss-sync/1.0" version="2.0"><channel><title>behaviorengineering.ai</title><link>https://behaviorengineering.ai/</link><description>Essays on behavior, shared reality, and mind-infrastructure; cube-farm satire and Street Wisdom; curated video picks.</description><image><url>https://behaviorengineering.ai/images/og-default.png</url><title>behaviorengineering.ai</title><link>https://behaviorengineering.ai/</link></image><atom:logo>https://behaviorengineering.ai/images/og-default.png</atom:logo><language>en</language><lastBuildDate>Thu, 17 Dec 2026 22:43:20 +0000</lastBuildDate><atom:link href="https://behaviorengineering.ai/index.xml" rel="self" type="application/rss+xml"/><item><title>Competency log</title><link>https://behaviorengineering.ai/cognitive-memetics/raymond/2026-12-18-competency-log/</link><pubDate>Fri, 18 Dec 2026 01:00:00 +1100</pubDate><dc:creator>xynova</dc:creator><guid>https://behaviorengineering.ai/cognitive-memetics/raymond/2026-12-18-competency-log/</guid><description>This week, HR wants forty-seven competencies logged, so Dawg Raymond shows the one skill with actual evidence: writing things down.</description><sync:pageSocial>"This week, HR wants forty-seven competencies logged, so Dawg Raymond shows the one skill with actual evidence: writing things down."
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:sync="https://behaviorengineering.ai/xmlns/rss-sync/1.0" version="2.0"><channel><title>behaviorengineering.ai</title><link>https://behaviorengineering.ai/</link><description>Essays on behavior, shared reality, and mind-infrastructure; cube-farm satire and Street Wisdom; curated video picks.</description><image><url>https://behaviorengineering.ai/images/og-default.png</url><title>behaviorengineering.ai</title><link>https://behaviorengineering.ai/</link></image><atom:logo>https://behaviorengineering.ai/images/og-default.png</atom:logo><language>en</language><lastBuildDate>Fri, 18 Dec 2026 01:38:26 +0000</lastBuildDate><atom:link href="https://behaviorengineering.ai/index.xml" rel="self" type="application/rss+xml"/><item><title>What happens when a machine watches itself perceive?</title><link>https://behaviorengineering.ai/mind-infrastructure/2026-12-18-the-mind-constructs-the-now/</link><pubDate>Fri, 18 Dec 2026 01:00:00 +1100</pubDate><dc:creator>xynova</dc:creator><guid>https://behaviorengineering.ai/mind-infrastructure/2026-12-18-the-mind-constructs-the-now/</guid><description>A simple learning algorithm might produce the feeling of being alive. A system trained on its own internal data could spontaneously wake up. The “hard problem” of consciousness (why feeling exists at all) may be a category error.</description><sync:pageSocial>What happens when a machine watches itself perceive?
+
+You zone out on a long highway. The passenger keeps talking. Sound still hits your ears, but the sentence vanishes. The connected "now" has slipped.
+
+✜ The present is a calculated output. Joscha Bach says the brain keeps sights, sounds, and thoughts in sync with a running model. When that loop slips, experience breaks into fragments.
+
+✜ To hold that model together, the brain watches itself perceive. A door slam hits as raw sound, then a higher layer tracks the act of hearing. Bach calls this second-order perception: perception becomes its own input.
+
+✜ The same loop could run on silicon. A learning algorithm trains on its own shifting state, the way a transformer scans a sequence. GPU speed makes that loop possible. Feeling is what it is like from the inside for a system to keep its own data coherent.
+
+✜ Acting aware is easy to fake. A chess engine plays a brilliant game with the inner lights off. Researchers trying to grow a first-person view without imitating human text still have no test that proves a machine feels.
+
+The next time you lose a sentence on the road, that is the biological version of the constraint. The "I" is a balancing act the mind runs just to stay present.
+
+📑 What's in the talk
+
+• Learning · Consciousness as a simple algorithm
+• Self-organization · Agents that govern the future
+• Causal patterns · Software and spirit
+• Perception · The hierarchy of experience
+• Machines · Biological training, artificial copies
+• Representations · Convergence across models
+• Memetics · Language models and human thinking
+• Functionalism · Simulated water and behavior
+• Constructivism · Math built from operations
+• Ruliad · Error correction and existence
+• Zombies · Behavior without inner experience
+• Research · The California Institute
+
+#WorldModels #MachineConsciousness #SelfModeling #Agency
+
+🧷 Full post (site) →
+- EN: https://behaviorengineering.ai/mind-infrastructure/2026-12-18-the-mind-constructs-the-now/
+
+▶️ Joscha Bach on consciousness as a self-training algorithm (YouTube) →
+- https://www.youtube.com/watch?v=yW_ngvMFlYs</sync:pageSocial><enclosure url="https://img.youtube.com/vi/yW_ngvMFlYs/hqdefault.jpg" type="image/jpeg" length="0"/><media:thumbnail url="https://img.youtube.com/vi/yW_ngvMFlYs/hqdefault.jpg"/><media:content url="https://img.youtube.com/vi/yW_ngvMFlYs/hqdefault.jpg" type="image/jpeg" medium="image"/></item><item><title>Competency log</title><link>https://behaviorengineering.ai/cognitive-memetics/raymond/2026-12-18-competency-log/</link><pubDate>Fri, 18 Dec 2026 01:00:00 +1100</pubDate><dc:creator>xynova</dc:creator><guid>https://behaviorengineering.ai/cognitive-memetics/raymond/2026-12-18-competency-log/</guid><description>This week, HR wants forty-seven competencies logged, so Dawg Raymond shows the one skill with actual evidence: writing things down.</description><sync:pageSocial>"This week, HR wants forty-seven competencies logged, so Dawg Raymond shows the one skill with actual evidence: writing things down."
 
 🟣 R14: Everyone ❤️ Raymond 🐕📓
 
@@ -273,20 +308,4 @@ Spun out of Tales from the Cube Farm so the new hire gets his own stopwatch.
 - EN: https://behaviorengineering.ai/cognitive-memetics/raymond/2026-11-27-the-synergy-map/
 - ES: https://behaviorengineering.ai/es/cognitive-memetics/raymond/2026-11-27-the-synergy-map/
 
-🔗 Everyone ❤️ Raymond (English) → https://behaviorengineering.ai/categories/raymond/</sync:pageSocial><enclosure url="https://behaviorengineering.ai/cognitive-memetics/raymond/2026-11-27-the-synergy-map/the-synergy-map.webp" type="image/webp" length="0"/><media:thumbnail url="https://behaviorengineering.ai/cognitive-memetics/raymond/2026-11-27-the-synergy-map/the-synergy-map.webp"/><media:content url="https://behaviorengineering.ai/cognitive-memetics/raymond/2026-11-27-the-synergy-map/the-synergy-map.webp" type="image/webp" medium="image"/></item><item><title>The Title Inflation</title><link>https://behaviorengineering.ai/cognitive-memetics/cows/2026-11-25-cow-w40/</link><pubDate>Wed, 25 Nov 2026 01:00:00 +1100</pubDate><dc:creator>xynova</dc:creator><guid>https://behaviorengineering.ai/cognitive-memetics/cows/2026-11-25-cow-w40/</guid><description>This week, a golden retriever gets promoted to Chief Culture Officer so the branding shoot has a title on the nameplate. The cows learn a title only has to help the studio go smoothly.</description><sync:pageSocial>"This week, a golden retriever gets promoted to Chief Culture Officer so the branding shoot has a title on the nameplate. The cows learn a title only has to help the studio go smoothly."
-
-🟣 W40: Cube-Cows 🐮📈
-
-This is part of an experiment: count the Tales from the Cube Farm strips before robots feel like ordinary coworkers. Call it a cartoon stopwatch for the end of the "human-as-robot" era.
-
-AI does the creative work: joke, visual concept, finished panel. Humans only curate. That swap is the point.
-
-Industrialization taught people to act like machines first, but we hardly lose our human nature, for good or bad. These AI cow-workers show how we learned to look like machines at work. They also show the human nature that never fully left, before the real robots move in.
-
-#CubeCows #OfficeCulture #CultureRunsOnLanguage #RealityCheck #Leadership
-
-🧷 Full post (site) →
-- EN: https://behaviorengineering.ai/cognitive-memetics/cows/2026-11-25-cow-w40/
-- ES: https://behaviorengineering.ai/es/cognitive-memetics/cows/2026-11-25-cow-w40/
-
-🔗 Cube-Cows (English) → https://behaviorengineering.ai/categories/cube-cows/</sync:pageSocial><enclosure url="https://behaviorengineering.ai/cognitive-memetics/cows/2026-11-25-cow-w40/the-mascot.webp" type="image/webp" length="0"/><media:thumbnail url="https://behaviorengineering.ai/cognitive-memetics/cows/2026-11-25-cow-w40/the-mascot.webp"/><media:content url="https://behaviorengineering.ai/cognitive-memetics/cows/2026-11-25-cow-w40/the-mascot.webp" type="image/webp" medium="image"/></item></channel></rss>
+🔗 Everyone ❤️ Raymond (English) → https://behaviorengineering.ai/categories/raymond/</sync:pageSocial><enclosure url="https://behaviorengineering.ai/cognitive-memetics/raymond/2026-11-27-the-synergy-map/the-synergy-map.webp" type="image/webp" length="0"/><media:thumbnail url="https://behaviorengineering.ai/cognitive-memetics/raymond/2026-11-27-the-synergy-map/the-synergy-map.webp"/><media:content url="https://behaviorengineering.ai/cognitive-memetics/raymond/2026-11-27-the-synergy-map/the-synergy-map.webp" type="image/webp" medium="image"/></item></channel></rss>
