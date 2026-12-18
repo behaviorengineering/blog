@@ -16,9 +16,12 @@ description: >-
 
 - **Section:** Reader landing panel on the post (i18n H3 **Explore further**), below **Go further** takeaways.
 - **Template:** `layouts/partials/reader-landing.html` renders `Params.reader_landing.explore`.
-- **Keep:** Existing `type: related` rows unless the operator asks to remove them.
-- **Video picks (`type: video`):** MUST NOT add a `type: source` row in **Explore further** for the same YouTube watch URL or `youtube_id` already embedded on the page. The embed is the source; explore is for Perplexity threads and queries only.
 - **Add or replace:** `perplexity_thread` (completed research URL) and/or `perplexity_query` (prefilled new search). Each perplexity row MUST have `label`, `hook`, and `url` or `query`.
+
+**CONSTRAINT:** **Explore further** is Perplexity only. Rows MUST be `perplexity_thread` or `perplexity_query`. MUST NOT add `type: related`, a site path, or any other internal link in `reader_landing.explore`. Keep-reading paths belong in front matter **`related`** (the Related shelf under the post). On **`type: video`**, MUST NOT add a `type: source` row for the YouTube URL or `youtube_id` already embedded on the page.
+
+- Enforcement: `reader_landing.explore` entries are `perplexity_thread` or `perplexity_query` only; internal paths appear under front matter `related`, not under `explore`
+- Violation: STOP, delete the internal explore row, leave the path on `related` if the shelf should still show it
 
 MUST NOT create a sibling `content/` bundle for extension research unless the operator explicitly asked for a published companion page. MUST NOT dump research only in chat when the goal is to extend the article for readers.
 
@@ -26,9 +29,6 @@ CORRECT:
 ```yaml
 reader_landing:
   explore:
-    - type: related
-      label: "..."
-      path: "/x-minds/..."
     - type: perplexity_thread
       label: "..."
       hook: "One-line why click"
@@ -37,11 +37,14 @@ reader_landing:
       label: "..."
       hook: "One-line teaser"
       query: "Full pasteable question?"
+related:
+  - "/x-minds/..."
 ```
 
 PROHIBITED:
 ```text
 Save research as extension.md in tmp and never patch index.md explore
+Put a site path in reader_landing.explore as type: related
 ```
 
 **Moral (explore rows):** Explore links are new research doors, not SEO keywords and not a summary of the piece.

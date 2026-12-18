@@ -38,9 +38,6 @@ reader_landing:
     - "Self-organizing systems that train on their own internal states could theoretically develop **subjective experience** once they reach sufficient speed and coherence."
     - "Because intelligent output can occur with no inner awareness (a **zombie** state), verifying machine consciousness remains an unsolved testing problem."
   explore:
-    - type: related
-      label: "Our brain doesn't even fit in our brain"
-      path: "/mind-infrastructure/2026-05-21-brain-is-not-a-computer/"
     - type: perplexity_thread
       label: "The illusion of linguistic mastery"
       hook: "Explore why architectural fluency in language models does not necessarily imply the presence of a subjective inner life."

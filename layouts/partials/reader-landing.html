@@ -13,13 +13,9 @@
         label: "Short link text"
         hook: "One-line curiosity (optional; replaces generic hint)"
         query: "Full research question"
-      - type: source
-        label: "Paper or article title"
-        url: "https://..."
-      - type: related
-        label: "Related post title"
-        path: "/human-condition/some-slug/"
       - type: perplexity_thread  # only when a real completed thread URL exists
+        # Explore further is Perplexity only. Internal keep-reading paths
+        # belong in front matter related, not type: related here.
         label: "Completed research"
         hook: "One-line curiosity (optional; replaces generic hint)"
         url: "https://www.perplexity.ai/search/..."

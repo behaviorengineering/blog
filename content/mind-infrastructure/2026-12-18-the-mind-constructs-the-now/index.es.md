@@ -38,9 +38,6 @@ reader_landing:
     - "Un sistema que se entrena con sus propios estados internos podría, con suficiente velocidad y coherencia, desarrollar **experiencia subjetiva**."
     - "La salida inteligente puede ocurrir **sin nadie dentro** (un **zombi**); comprobar si una máquina siente sigue siendo un problema abierto."
   explore:
-    - type: related
-      label: "Nuestro cerebro ni siquiera cabe en nuestro cerebro"
-      path: "/mind-infrastructure/2026-05-21-brain-is-not-a-computer/"
     - type: perplexity_thread
       label: "La fluidez no es una vida interior"
       hook: "Un transformer puede dominar el lenguaje sin construir un yo que tenga algo en juego."
