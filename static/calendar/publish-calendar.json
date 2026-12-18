@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:49:56Z",
+  "generatedAt": "2026-12-18T01:31:53Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6650,6 +6650,34 @@
       "categories": [
         "Cognitive-Memetics",
         "Raymond"
+      ],
+      "planned": "2026-12-18",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "mind-infrastructure/2026-12-18-the-mind-constructs-the-now",
+      "section": "mind-infrastructure",
+      "title": "What happens when a machine watches itself perceive?",
+      "type": "video",
+      "categories": [
+        "Mind-Infrastructure"
       ],
       "planned": "2026-12-18",
       "draft": false,

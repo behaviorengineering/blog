@@ -4,50 +4,52 @@
 
 ## Active tags
 # Columns: tag<TAB>file_count (each file counts at most once per distinct tag)
-Leadership	111
-RealityCheck	96
-OfficeCulture	95
-ArepaContigo	91
-CulturalStopwatch	91
-StreetWisdom	91
-TakeBackYourMcDonaldsCulture	91
-VenezuelanSayings	91
-CubeCows	83
-PsychFitness	74
-Reptilocracy	61
+Leadership	120
+OfficeCulture	100
+RealityCheck	99
+ArepaContigo	97
+CulturalStopwatch	97
+StreetWisdom	97
+TakeBackYourMcDonaldsCulture	97
+VenezuelanSayings	97
+CubeCows	86
+PsychFitness	78
+Reptilocracy	65
+NarrativeControl	59
 EN9806	56
 MentalFitness	56
-NarrativeControl	55
 Petition	52
-KnowledgeWork	45
-OfficeSatire	36
-AccountabilityGap	31
-EveryoneLovesRaymond	30
-PetLife	30
-TheCutestDog	30
+KnowledgeWork	46
+OfficeSatire	38
+AccountabilityGap	35
+EveryoneLovesRaymond	32
+PetLife	32
+TheCutestDog	32
 SeeTheGame	24
 Stress	22
 AGIHype	20
 Accountability	18
 CheapNarratives	18
-Agency	16
+Agency	17
 Denial	16
 SystemsCanHijackYou	16
 TShirtArt	16
+PerformanceReview	14
 StillYourChoice	14
 TribeBeforeTruth	14
-PerformanceReview	13
-CultureRunsOnLanguage	11
+CultureRunsOnLanguage	12
 BlameDeflection	10
 CoverUpCost	10
 FearChain	10
 FutureOfWork	10
+Misdiagnosis	10
 PredictiveProcessing	10
 SharedIllusionsRunTheWorld	10
+AttentionPatterns	8
 Automation	8
 IdeasBecomeIdentity	8
-Misdiagnosis	8
-AttentionPatterns	6
+SymptomChecklists	8
+WorldModels	7
 BodyAsThinkingTool	6
 CognitiveCapacity	6
 CorporateJargon	6
@@ -67,14 +69,13 @@ PublicMandate	6
 Resilience	6
 RewriteTheRules	6
 RiskExport	6
-SymptomChecklists	6
 TargetedTreatment	6
 WeekNote	6
 WhenChoiceBitesBack	6
-WorldModels	6
 Oversight	5
 AlgorithmicDecay	4
 BellCurve	4
+BuzzwordHell	4
 CalendarManagement	4
 ControlledHallucination	4
 CreditTheft	4
@@ -115,9 +116,9 @@ BlameTheInterpreter	2
 BrainImaging	2
 BubbleStrength	2
 BuiltToFail	2
-BuzzwordHell	2
 Chaos	2
 CharacterPathology	2
+CleanBreak	2
 CollateralDamage	2
 CommentaryNotConstraint	2
 ComplianceTheatre	2
@@ -136,6 +137,7 @@ DilutedOwnership	2
 DissentManagement	2
 DistinctRoles	2
 DogInTheManger	2
+DontLookAGiftHorse	2
 DoublePenalty	2
 DoubleStandards	2
 DrinkingCulture	2
@@ -151,6 +153,7 @@ FifthLeg	2
 FinalInch	2
 FixedEnergyBudget	2
 FragilityHidden	2
+FreeFavor	2
 FreeRange	2
 FutureBlindness	2
 FutureDread	2
@@ -175,6 +178,7 @@ InvisibleHarm	2
 IteratedPrisonersDilemma	2
 KnowYourPolitics	2
 LanguageAndMind	2
+LeftInTheDust	2
 LegitimacyMachines	2
 LeverageDeficit	2
 LiveLaughScroll	2
@@ -201,6 +205,7 @@ Pain	2
 PatienceAndResistance	2
 PawtropolisUnderFire	2
 PerceptionEngineering	2
+PerfectFit	2
 Planning	2
 PlasticityWindow	2
 PointOfNoReturn	2
@@ -218,6 +223,7 @@ RejectionSensitivity	2
 ReputationFilter	2
 ResourceAllocation	2
 ReturnToOffice	2
+RightPerson	2
 RiskMetrics	2
 RubberDuckDebugging	2
 RulesForTheRest	2
@@ -244,6 +250,7 @@ SubscriptionEconomy	2
 Sycophancy	2
 SynchronyIsNotWisdom	2
 SystemAbstraction	2
+TeacherTraining	2
 ThinCulture	2
 TimeThatCounts	2
 TinyBandAid	2
@@ -260,8 +267,10 @@ WorkplaceBullying	2
 ZeroSumTraps	2
 ClosedLoop	1
 HandsOff	1
+MachineConsciousness	1
+SelfModeling	1
 
 ## Deprecated tags
 # Source: data/tag-deprecations.toml. Prefer "to" for new content instead of "from".
 # Columns: from<TAB>to<TAB>files_still_using_from
-ArepaContigo	ArepaContigo	91
+ArepaContigo	ArepaContigo	97

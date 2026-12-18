@@ -18,6 +18,7 @@ description: >-
 - **Renders as:** Purple link = `label`; gray subline = `hook` (when set), else generic Perplexity hint strings from i18n.
 - **Thread row:** Reader opens your completed Perplexity answer set (`type: perplexity_thread` + real `url`).
 - **Query row:** Reader opens a new search with the full question prefilled (`type: perplexity_query` + `query`).
+- **Not an internal link:** MUST NOT add `type: related` or a site path under **Explore further**. Keep-reading paths belong in front matter `related`.
 
 Load after explore targets exist (real thread URL and/or full pasteable query). For **link-only** URL wiring with unchanged label/hook, see `.cursor/skills/site-essay-extend-explore/SKILL.md` → **Link-only mode**; do not load this skill. Full pipeline batch: load only for **research-review-approved** candidates (see `site-explore-research-review`). MUST load before any patch that adds or changes `label` or `hook`.
 
