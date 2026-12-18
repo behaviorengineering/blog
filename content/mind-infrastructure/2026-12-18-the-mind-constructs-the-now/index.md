@@ -1,7 +1,7 @@
 ---
 translationKey: "2026-12-18-the-mind-constructs-the-now"
 date: '2026-12-18T01:00:00+11:00'
-title: "The Mind Constructs the Now"
+title: "What happens when a machine watches itself perceive?"
 type: video
 description: |
   - A simple **learning algorithm** might produce the feeling of being alive.
@@ -38,12 +38,21 @@ reader_landing:
     - "Self-organizing systems that train on their own internal states could theoretically develop **subjective experience** once they reach sufficient speed and coherence."
     - "Because intelligent output can occur with no inner awareness (a **zombie** state), verifying machine consciousness remains an unsolved testing problem."
   explore:
-    - type: source
-      label: "Why Consciousness Might Not Be Hard At All"
-      url: "https://www.youtube.com/watch?v=yW_ngvMFlYs"
     - type: related
       label: "Our brain doesn't even fit in our brain"
       path: "/mind-infrastructure/2026-05-21-brain-is-not-a-computer/"
+    - type: perplexity_thread
+      label: "The illusion of linguistic mastery"
+      hook: "Explore why architectural fluency in language models does not necessarily imply the presence of a subjective inner life."
+      url: "https://www.perplexity.ai/session/96e6cd45-174b-4d05-91f5-4a687368f091"
+    - type: perplexity_thread
+      label: "How your brain stabilizes reality"
+      hook: "Discover the neurological feedback loops that prevent your conscious experience from dissolving into raw sensory noise."
+      url: "https://www.perplexity.ai/session/58aca22f-9db0-4cd8-9e19-12f3b6547f0a"
+    - type: perplexity_thread
+      label: "When mimicry contaminates the evidence"
+      hook: "We cannot prove consciousness exists, so we must decide which errors carry the highest moral cost."
+      url: "https://www.perplexity.ai/session/307ac7fd-ab2d-4c50-8c97-23febc1f430b"
 
 ---
 
