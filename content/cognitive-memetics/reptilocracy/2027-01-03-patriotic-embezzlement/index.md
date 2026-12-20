@@ -7,7 +7,7 @@ title: Patriotic Embezzlement
 type: sayings
 description: "The quickest way to rob a country is to convince the crowd that the **sacrifice** is shared."
 tldr: |
-  When theft wraps itself in **public service**, nobody stops to check the speaker for **honesty** or **fitness**. You do not argue with a leader who turned his bank account into a **national project**.
+  Call the theft **public service** and nobody asks whether the speaker is **honest** or **fit** to hold power. You do not argue with a leader who turned his bank account into a **national project**.
 fluff: |
   He takes the silver off the table, looks you dead in the eye, and tells you he is doing it for **the family**. Question the missing spoons and you are the one failing the **solidarity test**.
 draft: false
