@@ -9,7 +9,7 @@ description: "Lo peor no es el **precio**, sino la cara de **fastidio** con la q
 tldr: |
   Cuando **sentirse dueño de todo** se vuelve trámite normal, nadie revisa si quien cobra detrás del mostrador tiene **empatía** o **freno**. Solo pagas y dejas avanzar la fila.
 fluff: |
-  Uno espera que quien te quita **todo lo que tienes** al menos ponga cara de **villano**. En cambio bosteza, abre la caja y te pregunta si quieres una **bolsa** para lo que te queda.
+  Uno pensaría que quitarte **todo lo que tienes** costaría algo de **esfuerzo**. En cambio es un formulario, un suspiro y un "¿algo más?" muy amable.
 draft: false
 
 featuredImage: "standard-deduction.webp"

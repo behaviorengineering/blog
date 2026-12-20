@@ -9,7 +9,7 @@ description: "The worst part is not the **price**, it is how **bored** the clerk
 tldr: |
   When **entitlement** turns into standard procedure, nobody checks the people behind the counter for **empathy** or **restraint**. You just pay and keep the line moving.
 fluff: |
-  You expect someone taking **everything you have** to at least look **villainous** about it. Instead he yawns, opens the drawer, and asks if you want a **bag** for what is left.
+  You would think taking **everything you have** would take some **effort**. Instead it is a form, a sigh, and a cheerful "anything else today?"
 draft: false
 
 featuredImage: "standard-deduction.webp"
