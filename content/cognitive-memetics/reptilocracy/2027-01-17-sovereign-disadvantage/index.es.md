@@ -5,11 +5,11 @@ heading_code: W37
 project: Reptilocracy 🦎🏛️
 title: Desventaja soberana
 type: sayings
-description: "El gran logro de la política moderna es convencer al público de que elegir a quién te **roba** cuenta como **autodeterminación**. Mientras la firma del contrato sea **local**, nadie pregunta por qué el tesoro está vacío."
+description: "Puedes elegir quién te **roba**. La **cuenta** llega igual."
 tldr: |
-  A los líderes les encanta disfrazar la **explotación** de hito cívico, porque convierte la **sumisión** en un ejercicio de orgullo nacional. La **aptitud psicológica** no entra en el debate una vez que entregar la billetera se celebra como **soberanía**.
+  Llámalo **independencia** cuando la gente elige quién se queda con su dinero, y nadie pregunta si los candidatos son **honestos** o **aptos** para manejarlo.
 fluff: |
-  Te dan a elegir entre dos monopolios que te cobran de más, y el comité espera que te sientas **orgulloso** porque te dejaron depositar un **voto** a favor de la factura.
+  Dos empresas te cobran de más, y te piden que te sientas **orgulloso** porque pudiste elegir cuál.
 draft: false
 
 featuredImage: "sovereign-disadvantage.webp"
