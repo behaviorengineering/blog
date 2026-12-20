@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:48:05Z",
+  "generatedAt": "2026-12-20T07:54:17Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6767,6 +6767,35 @@
         "Raymond"
       ],
       "planned": "2026-12-25",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2027-01-10-preparing-for-winter",
+      "section": "cognitive-memetics",
+      "title": "Preparing for Winter",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2027-01-10",
       "draft": false,
       "channels": {
         "facebook": {
