@@ -5,7 +5,7 @@ heading_code: W35
 project: Reptilocracy 🦎🏛️
 title: Malversación patriótica
 type: sayings
-description: "Declara que el desfalco es un acto **patriótico** y de golpe pedir cuentas suena a **traición**. La forma más rápida de saquear un país es convencer a la gente de que el **sacrificio** es de todos."
+description: "La forma más rápida de saquear un país es convencer a la gente de que el **sacrificio** es de todos."
 tldr: |
   Cuando el robo se disfraza de **servicio público**, nadie se detiene a revisar si quien habla tiene **honestidad** o **aptitud**. No hay cómo discutir con un líder que convirtió su cuenta bancaria en un **proyecto nacional**.
 fluff: |
