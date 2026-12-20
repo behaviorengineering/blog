@@ -5,11 +5,11 @@ heading_code: W36
 project: Reptilocracy 🦎🏛️
 title: Preparándose para el invierno
 type: sayings
-description: "Alaba la **ética de trabajo** de las hormigas mientras te llenas los bolsillos con **toda su cosecha**. Lo más difícil del servicio público es encontrar un sastre que refuerce las **costuras**."
+description: "Las hormigas hicieron la **recolección**. El gabinete se queda con la **cosecha**, y a las hormigas les toca el **invierno**."
 tldr: |
-  A los líderes les encanta compararse con **trabajadores diligentes** porque convierte un saqueo a plena luz en un relato inspirador sobre **previsión**. La **aptitud psicológica** no entra en escena cuando el pillaje se archiva como **preparativos de invierno**.
+  Compárate con gente trabajadora y nadie pregunta si eres **honesto** o **apto** para cuidar la cosecha. El invierno preguntará por ellos.
 fluff: |
-  Es el jefe que les dice a todos que hay que **apretarse el cinturón** justo antes de irse temprano en un auto nuevo. Le señalas los bolsillos rebosantes y te felicita por el **ahorro** compartido.
+  "Todos tenemos que **apretarnos el cinturón**", dice el hombre que acaba de comprarse un auto nuevo.
 draft: false
 
 featuredImage: "preparing-for-winter.webp"

@@ -5,11 +5,11 @@ heading_code: W36
 project: Reptilocracy 🦎🏛️
 title: Preparing for Winter
 type: sayings
-description: "Praise the **work ethic** of the ants while stuffing your pockets with their **entire harvest**. The hardest part of public service is finding a tailor who can reinforce the **seams**."
+description: "The ants did the **gathering**. The cabinet keeps the **harvest**, and the ants get the **winter**."
 tldr: |
-  Leaders love comparing themselves to **diligent workers** because it turns an active robbery into an inspiring story about **prudence**. **Psychological fitness** never enters the frame when looting gets filed under **winter prep**.
+  Compare yourself to hard workers and nobody asks whether you are **honest** or **fit** to guard the harvest. Winter will ask for them.
 fluff: |
-  It is the boss who tells the team they all need to **tighten their belts** right before leaving early in a brand-new sports car. Point out the bulging pockets and he praises your shared commitment to **thrift**.
+  "We all have to **tighten our belts**," says the man who just bought a new car.
 draft: false
 
 featuredImage: "preparing-for-winter.webp"
