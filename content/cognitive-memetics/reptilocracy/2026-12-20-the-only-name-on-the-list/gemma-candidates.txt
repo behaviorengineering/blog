@@ -1,0 +1,32 @@
+W33: The Only Name on the List
+
+The English description and TLDR below were selected and approved before bundle creation.
+
+DESCRIPTION_1 (selected):
+The Ministry evaluates the success of the holiday address based on the brightness of the leader's smile rather than the actual audience.
+
+TLDR (approved):
+The institution mistakes grandiose narcissism for public warmth. It audits the tone of the message while omitting psychological fitness from the agenda.
+
+FLUFF (one reprompt after the first candidate introduced a second scene):
+She spends forty minutes choosing a dress just to see if she looks like the person she wants everyone else to believe she is.
+
+Spanish adaptation (raw Gemma candidates; the final copy was adapted after the native-Spanish evaluation; see index.es.md):
+
+TITLE_ES:
+El único nombre en la lista
+
+DESCRIPTION_ES_1 (selected):
+El Ministerio mide el éxito del mensaje navideño basándose en la brillantez de la sonrisa del líder y no en la recepción de la audiencia.
+
+DESCRIPTION_ES_2:
+La institución prioriza la estética del carisma sobre el impacto real del discurso en la ciudadanía.
+
+DESCRIPTION_ES_3:
+El protocolo oficial valida la eficacia de la comunicación según el reflejo del mandatario, ignorando la existencia de un público real.
+
+TLDR_ES:
+La institución confunde el narcisismo grandioso con calidez hacia el pueblo. Audita el tono del mensaje pero omite la aptitud psicológica en su agenda.
+
+FLUFF_ES:
+Pasa cuarenta minutos eligiendo un vestido solo para ver si logra parecerse a la persona que quiere que todos los demás crean que es.
