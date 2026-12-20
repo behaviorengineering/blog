@@ -243,7 +243,7 @@ MAY call via **`.cursor/skills/site_local_eval_common/common.py`** → **`chat_c
 
 ### Shared
 
-- **`date`**, **`title`**, **`draft`** — **`date`** MUST follow **`.cursor/rules/site-content-markdown-writing.mdc`** → **Publish `date`** (default **`date: 'YYYY-MM-DDT01:00:00+11:00'`**).
+- **`date`**, **`title`**, **`draft`**: **`date`** MUST follow **`.cursor/rules/site-content-markdown-writing.mdc`** → **Publish `date`** (default **`date: 'YYYY-MM-DDT01:00:00+11:00'`**).
 - **`title`**: MUST **not** use **leading emoji** in **`title`**. **Cognitive-Memetics** opts out of **Optional leading emoji in `title`** in **`.cursor/rules/site-content-markdown-writing.mdc`** (which applies to **`social-protocols`**, **`human-condition`**, **`mind-infrastructure`**, and **`x-minds`** only). Keep the episode or saying line in plain words; use optional **`heading_code`** when you want a compact prefix in the UI.
 - **`heading_code`** (optional): short label before the title (e.g. `W6`, `W13`). Rendered via `layouts/partials/heading-title-markup.html` with class `heading-code--tldr`.
 - **`categories`**: Use **two** terms so each post belongs to the section **and** to a **project hub** you can link to (Hugo taxonomy list pages under `/categories/<slug>/`).
@@ -268,7 +268,7 @@ MAY call via **`.cursor/skills/site_local_eval_common/common.py`** → **`chat_c
   ```
 
   Hugo flattens categories (no true parent/child in core), but two terms give a **shareable URL** for “everything in this project” while the section path still scopes content by folder.
-- **`tags`**: Punchy **PascalCase** hooks (no placeholder terms). Prefer three to five tags; see **`content/cognitive-memetics/`** examples. Align with **`.cursor/skills/site-claims-content/SKILL.md`** *Tag voice* for shape and reuse, but topics here are cube-cows, sayings, and culture notes—not Claim/Grounding jargon unless you intend it.
+- **`tags`**: Punchy **PascalCase** hooks (no placeholder terms). Prefer three to five tags; see **`content/cognitive-memetics/`** examples. Align with **`.cursor/skills/site-claims-content/SKILL.md`** *Tag voice* for shape and reuse, but topics here are cube-cows, sayings, and culture notes, not Claim/Grounding jargon unless you intend it.
 - **Featured image**: Prefer **`featuredImage: "file.ext"`** and optional **`featuredImagePreview: "file.ext"`** (page-bundle local resource). Use this for the card / detail hero image (put the file in the page bundle). If you need advanced resource metadata, you MAY instead use `resources` with `name: "featured-image"` and `src: "file.ext"`.
 
 ### `type: panel`
@@ -290,6 +290,89 @@ The **Hugo category** (second `categories` term) for these posts is **`Cube-Cows
 **Tags for `panel`:** Always include **`CubeCows`**. Add **recurring theme** tags when the joke fits (for example **`AGIHype`** when the strip is about AI hype). Add **one or two episode-specific** tags for that week’s punchline; do not force-reuse narrow joke tags across unrelated weeks.
 
 **LinkedIn post format:** Use **`.cursor/skills/site-linkedin-post/SKILL.md`** (*Cube cows / Tales from the Cube Farm* **fold-first layout**): quoted `description` teaser on **line one** only, then **`🟣`** + **`{heading_code}: Cube-Cows 🐮📈`** and series paragraphs from **`cowsProjectAboutBody`** (no `❓ BUT WHY:` label on image-only strips), one hashtag line with **all** `tags` from front matter, **`🧷 Full post (site) →`** (EN then ES when bilingual), then **English** **`Cube-Cows`** category URL (`/categories/cube-cows/`). Save as `linkedin.txt` in the page bundle.
+
+#### Cube-Cows Art Prompt Recipe (Hand-Drawn Doodle Style)
+
+Cube-Cows single-panel cartoons use a hand-drawn scribble-style notebook-doodle aesthetic. Art prompts MUST follow this structure and constraints:
+
+- **Format:** Square (1:1) cartoon.
+- **Setting:** Minimalist, uncluttered office or meeting room: plain pale-grey background, one simple desk edge or small table, generous negative space around characters and dialogue.
+- **Drawing style:** Loose, hand-drawn scribble-style notebook-doodle with wobbly black lines, simple shapes, expressive cartoon animal faces, and flat muted colors.
+- **Palette:** Classic black-and-white cow spots, pale beige and grey office tones, soft muted accent colors (e.g. soft blue, muted green), and one small warning-red accent on the focal failure, discarded card, or warning indicator.
+- **Compositional focus:** Keep the focal characters, labeled props, and dialogue as the entire focus. No busy backgrounds or decorative clutter.
+- **Labeled physical metaphor:** Corporate abstractions are turned into physical props with clear labels (e.g. name badges, weather vanes, shiny forms, cards).
+- **Speech bubbles:** Short, sharp dialogue between characters capturing the absurdity.
+- **Bottom caption:** An exact caption along the bottom in the format: `“Title - [one-line diagnosis / definition of the corporate behavior]”`.
+
+##### Gold Prompt Example 1: The Whisker Test
+
+```text
+Create a funny, hand-drawn scribble-style square cartoon (1:1) titled “The Whisker Test” about an office cat who waits to see which side wins before claiming she agreed all along. Use a minimalist, uncluttered meeting-room setting with a plain pale-grey background, one small table, and generous negative space.
+
+Make the main focus a sleek cat manager in a blazer standing in the middle of two opposing groups. Her whiskers should be dramatically stretched sideways like wind sensors, with little motion lines showing them testing the “political wind.” Give her a cautious, unreadable expression and a tiny name badge reading:
+
+“Strategic Alignment”
+
+On the left, show one cow holding a simple sign:
+
+“Launch now”
+
+On the right, show another cow holding an opposing sign:
+
+“Delay launch”
+
+Above both sides, draw a simple office-political weather vane or arrow labelled:
+
+“Leadership mood”
+
+The arrow should clearly be swinging toward the “Delay launch” side. The cat watches it closely, holding two tiny speech cards behind her back: one card says “I support launch” and the other says “I support delay.”
+
+Show the “Delay launch” side now celebrating with a small green tick. The cat should instantly step over to them, throw away the “I support launch” card, and proudly hold up the other one.
+
+Use a clear speech bubble from the cat:
+
+Cat: “As I’ve said from the beginning, delay was the sensible choice.”
+
+Show the losing cow staring at the discarded card with a deadpan expression.
+
+Add a clear caption along the bottom with the exact text:
+
+“The Whisker Test: reads the political wind before taking any position, then acts like she always agreed with whoever ended up winning.”
+
+Draw everything in a loose, hand-drawn scribble-style notebook-doodle style with wobbly black lines, simple shapes, expressive animal faces, and flat muted colours. Use classic black-and-white cow spots, soft grey or cream fur for the cat, pale grey office tones, soft blue for “Launch now,” muted green for “Delay launch,” and one small warning-red accent on the discarded opinion card. Keep the cat, whiskers, weather vane, two cows, and competing signs as the entire focus - no busy background, decorative clutter, or extra characters. The joke uses the “political weather vane” idea: changing a stated position to follow the prevailing direction rather than holding a consistent view.
+```
+
+##### Gold Prompt Example 2: The Mirror PIP
+
+```text
+Create a funny, hand-drawn scribble-style square cartoon (1:1) about a manager using performance management without recognising their own failures. Use a minimalist, uncluttered office setting: a plain pale-grey wall, one simple desk edge, and plenty of empty space around the two characters and their speech bubbles.
+
+Show a manager cow in a blazer standing proudly in front of a seated employee cow. The manager holds up a large, glossy folder with the exact heading:
+
+“Performance Improvement Plan”
+
+Make the PIP form so shiny that it acts like a mirror. In its reflection, clearly show the manager cow’s own distorted reflection surrounded by four bold labels:
+
+“No direction”
+“Takes credit”
+“Avoids feedback”
+“Changes priorities daily”
+
+The manager cow should look cheerful, official, and completely unaware of the reflection. Give them a confident smile, polished shoes, a pen in one pocket, and a self-satisfied presenting pose.
+
+Show the employee cow sitting at the desk, looking tired but dryly amused. They should look directly at the shiny PIP form, then toward the manager, with one hoof lightly pointing at the reflective surface.
+
+Use clear speech bubbles with the exact dialogue:
+
+Manager Cow: “This is to help you improve.”
+Employee Cow: “Have you tried reading it first?”
+
+Add a clear caption along the bottom with the exact text:
+
+“Performance management begins at the nearest mirror.”
+
+Draw everything in a loose, hand-drawn scribble-style notebook-doodle style with wobbly black lines, simple shapes, expressive cartoon cow faces, and flat muted colours. Use classic black-and-white cow spots, pale beige and grey office tones, a slightly metallic pale-blue shine on the PIP form, and small warning-red accents on the reflected failure labels. Keep the shiny form, reflection, characters, and dialogue as the dominant focus - no extra background details or decorative clutter.
+```
 
 #### Raymond (Cube-Cows spinoff)
 
@@ -381,7 +464,7 @@ Single pages for **`panel`** and **`sayings`** follow the same UX pattern as **`
 - Use `###` headings for body extensions (e.g. `### In English`, `### Why the devil, why the underwear`).
 - Keep extensions concise: focus on cross-language mapping (English equivalents) and specific nuances (e.g. "forsaken" vs "far") rather than general cultural rhetoric.
 - Use blockquotes (`>`) for lists of equivalent expressions, including the introductory line (e.g. `> Closest English equivalents include:`).
-- MUST NOT use em dashes (—) in body copy; use semicolon or colon instead.
+- MUST NOT use em dashes (U+2014) in body copy; use semicolon or colon instead.
 
 **Body complements, does not repeat:**
 - The body should **add depth**, not restate what `tldr` and `fluff` already said.
