@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:31:53Z",
+  "generatedAt": "2026-12-20T04:48:05Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6680,6 +6680,35 @@
         "Mind-Infrastructure"
       ],
       "planned": "2026-12-18",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2026-12-20-the-only-name-on-the-list",
+      "section": "cognitive-memetics",
+      "title": "The Only Name on the List",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2026-12-20",
       "draft": false,
       "channels": {
         "facebook": {
