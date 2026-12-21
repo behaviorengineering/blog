@@ -16,10 +16,14 @@ CubeCows	86
 PsychFitness	82
 Reptilocracy	69
 <<<<<<< HEAD
+<<<<<<< HEAD
 NarrativeControl	61
 =======
 NarrativeControl	63
 >>>>>>> feat/reptilocracy-patriotic-embezzlement
+=======
+NarrativeControl	63
+>>>>>>> feat/reptilocracy-preparing-for-winter
 EN9806	56
 MentalFitness	56
 Petition	52
