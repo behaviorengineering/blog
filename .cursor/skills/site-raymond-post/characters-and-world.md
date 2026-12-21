@@ -14,13 +14,13 @@ Consistency across panels, prompts, and copy depends on keeping Raymond's world 
 
 ### Raymond (Dawg Raymond)
 
-- **Species & Design:** Small tan cartoon dog. Short fur, floppy or expressive ears, large round observant eyes.
+- **Species & Design:** Small tan cartoon dog with a distinct brown patch over his left eye. Short fur, floppy ears, bored half-lidded deadpan eyes with horizontal cutoff.
 - **Costume & Props:**
   - Forest-green collar with a round brass tag.
   - Spiral-bound paper notepad (always held in paws or open on table/lap).
   - Classic yellow wooden pencil.
 - **Attitude & Expression:**
-  - Earnest, observant, deadpan, polite. Bored, half-lidded eyes and calm expression.
+  - Earnest, observant, deadpan, polite. Bored, half-lidded eyes, flat neutral mouth.
   - Never angry, cynical, aggressive, or smug.
   - Avoid wide eyes, raised eyebrows, or surprised open mouths.
   - He is not a rebel trying to burn the company down; he is a junior hire straight from university who takes notes because he assumes someone will test him on this.

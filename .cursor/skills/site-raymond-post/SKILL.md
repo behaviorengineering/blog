@@ -110,12 +110,15 @@ Every Raymond strip must satisfy this contrast:
 
 ## Nano Banana Prompt Recipe
 
-Nano Banana requires high specificity in setting, wardrobe, character posture, and palette. Always format art prompts using this exact schema:
+Nano Banana requires high specificity in style, setting, wardrobe, character posture, text budget, and palette. Always format art prompts using this exact schema:
 
 ```text
 IMAGE RATIO: 1:1 (square)
 
 SCENE & VARIATION DIRECTIVE:
+
+Style:
+Single-panel 2D newspaper comic strip art, bold uniform black ink outlines, flat cel-shaded coloring, uncluttered background. High-contrast white speech bubbles with rounded corners and thick black borders. Large, readable sans-serif comic lettering.
 
 Scenario / Setting: [Specific corporate space: e.g. Executive strategy room with a dusty-rose accent wall, slate-gray carpet, and a large mounted glass whiteboard showing...]
 
@@ -123,13 +126,19 @@ Wardrobe / Palette:
 
 [Manager / Cow / Hyena]: [Species, clothing style and colors, accessories like badge or lanyard, posture, facial expression]
 
-Raymond: Forest-green collar with a round brass tag, small tan cartoon dog, spiral notepad, and pencil. [Specific posture, where he sits or stands]
+Raymond: Small tan cartoon dog with a distinct brown patch over his left eye, forest-green collar with a round brass tag, spiral notepad, and yellow pencil. [Specific posture, where he sits or stands; bored, half-lidded eyes, flat neutral mouth]
 
 Palette: Dusty rose, slate blue, charcoal gray, cream, forest green, [1-2 accent colors], dry-erase black.
 
 Gag & Dialogue:
 
-[Detailed visual action: What the manager is pointing at or announcing. The exact text on the whiteboard, screen, or flyer. Raymond's quiet forensic reaction and the exact words written on his notepad.]
+[Display or whiteboard: 1 short header + 1 metric, strictly under 6 words total]
+
+Speech Bubble ([Manager]): "[Oblivious corporate mandate, strictly under 10 words]"
+Speech Bubble (Raymond): "[Dry forensic observation, strictly under 10 words]"
+
+Raymond's Notepad:
+“[2 to 4 large block words, e.g. WRITING THINGS DOWN ✓ or INCIDENTS: 0]”
 ```
 
 ---
