@@ -10,7 +10,8 @@ description: >-
   per **revise-emphasis**. Footer "But why" cards share one gradient in
   **`assets/css/_custom.scss`**. Plain **title**. Ask before changing existing author
   prose (exceptions: sayings emphasis; Por-Estas-Calles card teaser; Gemma teaser when
-  drafting or when the user asks to rewrite the teaser).
+  drafting or when the user asks to rewrite the teaser). Unpublished episodes share
+  **one feat worktree** until that queue merges to **`main`**.
 ---
 
 # Cognitive-Memetics section content
@@ -36,6 +37,28 @@ For **`type: claims`** (Claim / Thoughts / Grounding), use **`.cursor/skills/sit
 - MUST NOT use the em dash character (U+2014). Use comma, semicolon, colon, or parentheses.
 - MUST use Markdown **`**bold**`** for scan-style emphasis on key verbs and nouns in the body (restrained density per **`.cursor/skills/site-revise-emphasis/SKILL.md`**).
 - MUST keep code, identifiers, and user-facing strings in **English** (see workspace AI protocol).
+
+### Unpublished queue (one worktree)
+
+**CONSTRAINT:** Unpublished Cognitive-Memetics episodes that are not yet on **`main`** MUST share **one** feat worktree and **one** feat branch. MUST NOT add `../site--<episode-slug>` for the next Cube-Cows, Reptilocracy, Raymond, Street Wisdom, or other hub post while that queue is still open.
+
+- MUST: stay on the existing unpublished-queue checkout (currently **`../site--unpublished-calendar`** on **`feat/unpublished-calendar`**, unless the operator named another)
+- MUST: stack that one branch onto **`site-preview`** (see **`.cursor/skills/site-preview-stack/SKILL.md`**)
+- MUST NOT: open a sibling **`feat/`** only because the episode title, hub, or date changed
+- Split a new worktree only when the operator asked to split, or after that queue has merged to **`main`**
+
+CORRECT:
+```text
+feat/unpublished-calendar already has W34
+→ add W35 on the same branch
+→ go tool task preview-stack
+```
+
+PROHIBITED:
+```text
+W34 on site--reptilocracy-standard-deduction
+→ git worktree add ../site--reptilocracy-patriotic-embezzlement for W35
+```
 
 ### Ask before changing existing copy
 

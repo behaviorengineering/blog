@@ -4,35 +4,23 @@
 
 ## Active tags
 # Columns: tag<TAB>file_count (each file counts at most once per distinct tag)
-Leadership	124
-OfficeCulture	100
-RealityCheck	99
-ArepaContigo	97
-CulturalStopwatch	97
-StreetWisdom	97
-TakeBackYourMcDonaldsCulture	97
-VenezuelanSayings	97
-CubeCows	86
-PsychFitness	82
-Reptilocracy	69
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-NarrativeControl	61
-=======
-NarrativeControl	63
->>>>>>> feat/reptilocracy-patriotic-embezzlement
-=======
-NarrativeControl	63
->>>>>>> feat/reptilocracy-preparing-for-winter
-=======
-NarrativeControl	63
->>>>>>> feat/reptilocracy-sovereign-disadvantage
+Leadership	136
+OfficeCulture	106
+RealityCheck	105
+ArepaContigo	99
+CulturalStopwatch	99
+StreetWisdom	99
+TakeBackYourMcDonaldsCulture	99
+VenezuelanSayings	99
+CubeCows	92
+PsychFitness	88
+Reptilocracy	75
+NarrativeControl	67
 EN9806	56
 MentalFitness	56
+KnowledgeWork	52
 Petition	52
-KnowledgeWork	46
-AccountabilityGap	39
+AccountabilityGap	45
 OfficeSatire	38
 EveryoneLovesRaymond	32
 PetLife	32
@@ -59,10 +47,12 @@ PredictiveProcessing	10
 SharedIllusionsRunTheWorld	10
 AttentionPatterns	8
 Automation	8
+HiddenCosts	8
 IdeasBecomeIdentity	8
 SymptomChecklists	8
 WorldModels	8
 BodyAsThinkingTool	6
+CalendarManagement	6
 CognitiveCapacity	6
 CorporateJargon	6
 Democracy	6
@@ -70,7 +60,6 @@ EmpathyGap	6
 EpistemicFog	6
 EvolutionVsCulture	6
 GoBackToOfficeFad	6
-HiddenCosts	6
 LetsDefineBad	6
 MetricsShapeMinds	6
 Moderation	6
@@ -89,7 +78,6 @@ Oversight	5
 AlgorithmicDecay	4
 BellCurve	4
 BuzzwordHell	4
-CalendarManagement	4
 ControlledHallucination	4
 CreditTheft	4
 DeniabilityHood	4
@@ -285,4 +273,4 @@ HandsOff	1
 ## Deprecated tags
 # Source: data/tag-deprecations.toml. Prefer "to" for new content instead of "from".
 # Columns: from<TAB>to<TAB>files_still_using_from
-ArepaContigo	ArepaContigo	97
+ArepaContigo	ArepaContigo	99

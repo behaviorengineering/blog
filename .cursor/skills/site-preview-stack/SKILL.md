@@ -19,7 +19,7 @@ description: >-
 
 # Site preview stack
 
-**Moral:** Author on feat worktrees. Local `/calendar/` and Hugo follow the clone that is serving. Stack unpublished work onto **`site-preview`** in **`../<repo>--preview`**. Reset **`site-preview`** onto **`origin/main`** when the operator wants a clean publish baseline. **`main`** stays GitHub Pages publish.
+**Moral:** Author unpublished calendar work on **one** feat worktree (currently **`../site--unpublished-calendar`** on **`feat/unpublished-calendar`**). Local `/calendar/` and Hugo follow the clone that is serving. Stack that one branch onto **`site-preview`** in **`../<repo>--preview`**. Reset **`site-preview`** onto **`origin/main`** when the operator wants a clean publish baseline. **`main`** stays GitHub Pages publish. MUST NOT add a sibling feat worktree per episode title while that unpublished queue is still open.
 
 ## When to load
 

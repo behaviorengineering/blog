@@ -40,6 +40,7 @@ Pack human-interaction treats merge, publish, delete, send, spend, and `git push
 - MUST NOT wait for "preview this", a later commit ask, or end-of-session cleanup.
 - MUST NOT treat a Hugo server in the feat worktree as a substitute for stacking onto **`site-preview`**. The operator's local site is the clone running **`go tool task serve`** (the preview tree).
 - MUST NOT author today's post by checking out the feat branch inside **`../<repo>--preview`**. Author on the feat sibling, then stack.
+- MUST author continuing unpublished calendar or Cognitive-Memetics episodes on the **same** feat worktree already holding unpublished posts (currently **`../site--unpublished-calendar`** on **`feat/unpublished-calendar`**). MUST NOT add a sibling **`feat/`** worktree per episode title, hub, or date while that queue is still open. Split only when the operator asked to split, or after that queue merged to **`main`**.
 - MUST NOT ask to stack or to push **`origin site-preview`**.
 - MUST still ask for `git push` of **`main`**, merge to publish, delete, send, or spend.
 
