@@ -5,13 +5,13 @@
 ## Active tags
 # Columns: tag<TAB>file_count (each file counts at most once per distinct tag)
 Leadership	136
-OfficeCulture	106
-RealityCheck	105
-ArepaContigo	99
-CulturalStopwatch	99
-StreetWisdom	99
-TakeBackYourMcDonaldsCulture	99
-VenezuelanSayings	99
+OfficeCulture	110
+ArepaContigo	109
+CulturalStopwatch	109
+StreetWisdom	109
+TakeBackYourMcDonaldsCulture	109
+VenezuelanSayings	109
+RealityCheck	107
 CubeCows	92
 PsychFitness	88
 Reptilocracy	75
@@ -21,17 +21,17 @@ MentalFitness	56
 KnowledgeWork	52
 Petition	52
 AccountabilityGap	45
-OfficeSatire	38
-EveryoneLovesRaymond	32
-PetLife	32
-TheCutestDog	32
+OfficeSatire	42
+EveryoneLovesRaymond	36
+PetLife	36
+TheCutestDog	36
 SeeTheGame	24
 Stress	22
 AGIHype	20
-Accountability	18
+Accountability	20
+CheapNarratives	20
 Agency	18
-CheapNarratives	18
-Denial	16
+Denial	18
 SystemsCanHijackYou	16
 TShirtArt	16
 PerformanceReview	14
@@ -39,20 +39,20 @@ StillYourChoice	14
 TribeBeforeTruth	14
 CultureRunsOnLanguage	12
 BlameDeflection	10
+CalendarManagement	10
 CoverUpCost	10
 FearChain	10
 FutureOfWork	10
+HiddenCosts	10
 Misdiagnosis	10
 PredictiveProcessing	10
 SharedIllusionsRunTheWorld	10
 AttentionPatterns	8
 Automation	8
-HiddenCosts	8
 IdeasBecomeIdentity	8
 SymptomChecklists	8
 WorldModels	8
 BodyAsThinkingTool	6
-CalendarManagement	6
 CognitiveCapacity	6
 CorporateJargon	6
 Democracy	6
@@ -75,6 +75,7 @@ TargetedTreatment	6
 WeekNote	6
 WhenChoiceBitesBack	6
 Oversight	5
+AdminNightmare	4
 AlgorithmicDecay	4
 BellCurve	4
 BuzzwordHell	4
@@ -105,7 +106,6 @@ ThreeLetterAcronyms	4
 TransparencyTheatre	4
 WhoCarriesTheWork	4
 BadNews	3
-AdminNightmare	2
 AgenticNervousness	2
 AhaMoment	2
 Alignment	2
@@ -273,4 +273,4 @@ HandsOff	1
 ## Deprecated tags
 # Source: data/tag-deprecations.toml. Prefer "to" for new content instead of "from".
 # Columns: from<TAB>to<TAB>files_still_using_from
-ArepaContigo	ArepaContigo	99
+ArepaContigo	ArepaContigo	109

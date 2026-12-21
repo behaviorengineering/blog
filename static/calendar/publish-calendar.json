@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:19:51Z",
+  "generatedAt": "2026-12-21T09:25:57Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6845,6 +6845,35 @@
       }
     },
     {
+      "bundle": "cognitive-memetics/sayings/2026-12-28-saying-51",
+      "section": "cognitive-memetics",
+      "title": "Año viejo que se va, que se lleve lo malo.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2026-12-28",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
       "bundle": "cognitive-memetics/cows/2026-12-30-cow-w45",
       "section": "cognitive-memetics",
       "title": "Hitting the ground running",
@@ -6912,6 +6941,35 @@
         "Reptilocracy"
       ],
       "planned": "2027-01-03",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/sayings/2027-01-04-saying-52",
+      "section": "cognitive-memetics",
+      "title": "Año nuevo, vida nueva… pero con las mismas deudas de diciembre.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2027-01-04",
       "draft": false,
       "channels": {
         "facebook": {
@@ -7019,6 +7077,35 @@
       }
     },
     {
+      "bundle": "cognitive-memetics/sayings/2027-01-11-saying-53",
+      "section": "cognitive-memetics",
+      "title": "Quien se acuesta con niños amanece mojado",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2027-01-11",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
       "bundle": "cognitive-memetics/cows/2027-01-13-cow-w47",
       "section": "cognitive-memetics",
       "title": "The Sphinx",
@@ -7057,6 +7144,64 @@
         "Reptilocracy"
       ],
       "planned": "2027-01-17",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/sayings/2027-01-18-saying-54",
+      "section": "cognitive-memetics",
+      "title": "Es pura pantalla.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2027-01-18",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/sayings/2027-01-25-saying-55",
+      "section": "cognitive-memetics",
+      "title": "Por defender al diablo, termina oliendo a azufre.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2027-01-25",
       "draft": false,
       "channels": {
         "facebook": {
