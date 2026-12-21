@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:48:05Z",
+  "generatedAt": "2026-12-21T00:25:58Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6731,7 +6731,7 @@
     {
       "bundle": "cognitive-memetics/cows/2026-12-23-cow-w44",
       "section": "cognitive-memetics",
-      "title": "The Sphinx",
+      "title": "The holiday drop",
       "type": "panel",
       "categories": [
         "Cognitive-Memetics",
@@ -6767,6 +6767,93 @@
         "Raymond"
       ],
       "planned": "2026-12-25",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2026-12-30-cow-w45",
+      "section": "cognitive-memetics",
+      "title": "Hitting the ground running",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2026-12-30",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-01-06-cow-w46",
+      "section": "cognitive-memetics",
+      "title": "The collision zone",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-01-06",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-01-13-cow-w47",
+      "section": "cognitive-memetics",
+      "title": "The Sphinx",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-01-13",
       "draft": false,
       "channels": {
         "facebook": {
