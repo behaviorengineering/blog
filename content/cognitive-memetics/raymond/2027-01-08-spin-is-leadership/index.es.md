@@ -1,8 +1,8 @@
 ---
 
-translationKey: "2026-12-25-spin-is-leadership"
-date: '2026-12-25T01:00:00+11:00'
-heading_code: R16
+translationKey: "2027-01-08-spin-is-leadership"
+date: '2027-01-08T01:00:00+11:00'
+heading_code: R18
 project: 'Everyone ❤️ Raymond 🐕📓'
 title: "Vender humo es liderazgo"
 type: panel
@@ -28,5 +28,7 @@ tags:
   - "BuzzwordHell"
   - "Leadership"
 categories: ["Cognitive-Memetics", "Raymond"]
+aliases:
+  - "/es/cognitive-memetics/raymond/2026-12-25-spin-is-leadership/"
 
 ---
