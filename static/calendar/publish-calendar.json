@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:52:26Z",
+  "generatedAt": "2026-12-21T07:19:51Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6760,7 +6760,7 @@
     {
       "bundle": "cognitive-memetics/cows/2026-12-23-cow-w44",
       "section": "cognitive-memetics",
-      "title": "The Sphinx",
+      "title": "The holiday drop",
       "type": "panel",
       "categories": [
         "Cognitive-Memetics",
@@ -6787,7 +6787,181 @@
       }
     },
     {
-      "bundle": "cognitive-memetics/raymond/2026-12-25-spin-is-leadership",
+      "bundle": "cognitive-memetics/raymond/2026-12-25-the-skeleton-crew",
+      "section": "cognitive-memetics",
+      "title": "The skeleton crew",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Raymond"
+      ],
+      "planned": "2026-12-25",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2026-12-27-standard-deduction",
+      "section": "cognitive-memetics",
+      "title": "Standard Deduction",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2026-12-27",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2026-12-30-cow-w45",
+      "section": "cognitive-memetics",
+      "title": "Hitting the ground running",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2026-12-30",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/raymond/2027-01-01-the-meeting-free-resolution",
+      "section": "cognitive-memetics",
+      "title": "The meeting-free resolution",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Raymond"
+      ],
+      "planned": "2027-01-01",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2027-01-03-patriotic-embezzlement",
+      "section": "cognitive-memetics",
+      "title": "Patriotic Embezzlement",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2027-01-03",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-01-06-cow-w46",
+      "section": "cognitive-memetics",
+      "title": "The collision zone",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-01-06",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/raymond/2027-01-08-spin-is-leadership",
       "section": "cognitive-memetics",
       "title": "Spin is leadership",
       "type": "panel",
@@ -6795,7 +6969,94 @@
         "Cognitive-Memetics",
         "Raymond"
       ],
-      "planned": "2026-12-25",
+      "planned": "2027-01-08",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2027-01-10-preparing-for-winter",
+      "section": "cognitive-memetics",
+      "title": "Preparing for Winter",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2027-01-10",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-01-13-cow-w47",
+      "section": "cognitive-memetics",
+      "title": "The Sphinx",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-01-13",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2027-01-17-sovereign-disadvantage",
+      "section": "cognitive-memetics",
+      "title": "Sovereign Disadvantage",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2027-01-17",
       "draft": false,
       "channels": {
         "facebook": {

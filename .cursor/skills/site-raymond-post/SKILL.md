@@ -89,6 +89,12 @@ Every Raymond strip must satisfy this contrast:
 - Spanish `description` in `index.es.md` MUST include **`Raymond el perro`** (or `perros`).
 - MUST NOT use the em dash (U+2014) in any output.
 
+**CONSTRAINT:** Strict text budget in Nano Banana image prompts:
+- Speech bubbles: Maximum 6 to 10 words per bubble. Short, punchy, spoken conversational beats.
+- In-scene displays or whiteboards: Maximum 1 short header and 1 to 2 visual metrics (e.g. `SYSTEM STATUS: 0 ACTIVE USERS` or `COMPETENCY LOG: 0/47 SELECTED`). MUST NOT put detailed schedules, multi-line agendas, or long lists.
+- Raymond's notepad: Maximum 2 to 4 large block words (e.g. `WRITING THINGS DOWN ✓`, `INCIDENTS: 0 / DOGS: 1`, `MEETINGS TODAY: 7`). MUST NOT put multi-line sentences or paragraphs.
+- Zero redundant text: Do not add wall banners or background signs when the whiteboard or screen already carries the premise.
+
 **CONSTRAINT:** LinkedIn sidecar (`linkedin.txt`) formatting:
 - Line 1: Plain-text copy of English `description` (with Markdown bold stripped).
 - Blank line.
@@ -104,12 +110,15 @@ Every Raymond strip must satisfy this contrast:
 
 ## Nano Banana Prompt Recipe
 
-Nano Banana requires high specificity in setting, wardrobe, character posture, and palette. Always format art prompts using this exact schema:
+Nano Banana requires high specificity in style, setting, wardrobe, character posture, text budget, and palette. Always format art prompts using this exact schema:
 
 ```text
 IMAGE RATIO: 1:1 (square)
 
 SCENE & VARIATION DIRECTIVE:
+
+Style:
+Single-panel 2D newspaper comic strip art, bold uniform black ink outlines, flat cel-shaded coloring, uncluttered background. High-contrast white speech bubbles with rounded corners and thick black borders. Large, readable sans-serif comic lettering.
 
 Scenario / Setting: [Specific corporate space: e.g. Executive strategy room with a dusty-rose accent wall, slate-gray carpet, and a large mounted glass whiteboard showing...]
 
@@ -117,13 +126,69 @@ Wardrobe / Palette:
 
 [Manager / Cow / Hyena]: [Species, clothing style and colors, accessories like badge or lanyard, posture, facial expression]
 
-Raymond: Forest-green collar with a round brass tag, small tan cartoon dog, spiral notepad, and pencil. [Specific posture, where he sits or stands]
+Raymond: Small tan cartoon dog with a distinct brown patch over his left eye, forest-green collar with a round brass tag, spiral notepad, and yellow pencil. [Specific posture, where he sits or stands; bored, half-lidded eyes, flat neutral mouth]
 
 Palette: Dusty rose, slate blue, charcoal gray, cream, forest green, [1-2 accent colors], dry-erase black.
 
 Gag & Dialogue:
 
-[Detailed visual action: What the manager is pointing at or announcing. The exact text on the whiteboard, screen, or flyer. Raymond's quiet forensic reaction and the exact words written on his notepad.]
+[Display or whiteboard: 1 short header + 1 metric, strictly under 6 words total]
+
+Speech Bubble ([Manager]): "[Oblivious corporate mandate, strictly under 10 words]"
+Speech Bubble (Raymond): "[Dry forensic observation, strictly under 10 words]"
+
+Raymond's Notepad:
+“[2 to 4 large block words, e.g. WRITING THINGS DOWN ✓ or INCIDENTS: 0]”
+```
+
+---
+
+## Proven Prompt Examples
+
+### 1. From-Scratch Scene Generation (Dual Speech Bubbles)
+
+Use this pattern when drafting a fresh scene panel. Notice the explicit speech bubbles for both the cow executive and Raymond, the contrast between the vacant space and management's mandate, and Raymond's deadpan posture:
+
+```text
+IMAGE RATIO: 1:1 (square)
+SCENE & VARIATION DIRECTIVE:
+
+Scenario / Setting: Cavernous, mostly vacant open-plan office / cafeteria commons with a muted slate-blue accent wall, light polished concrete floor, endless rows of empty modular workstations, and a large central six-person wooden bench table.
+
+Wardrobe / Palette:
+Cow: Heather-gray zip cardigan over a pale lavender collared shirt, charcoal trousers.
+Raymond: Forest-green collar with a round brass tag.
+Palette: Slate blue, heather gray, pale lavender, charcoal, warm natural wood, forest green, and concrete gray.
+
+Gag & Dialogue:
+An oversized humanoid cow executive stands proudly in the middle of the empty, echoing office floor, gesturing with an enthusiastic, open-palmed sweep toward a long stretch of completely unoccupied desks with a calm, self-satisfied, oblivious smile. At the massive six-person wooden bench table in the foreground, Raymond the small tan cartoon dog sits entirely alone with a small metal lunchbox, a half-eaten sandwich, and his spiral notepad. Raymond stares straight ahead with a flat, deadpan, quietly skeptical expression and one eyebrow slightly raised.
+
+Speech Bubble (Cow, gesturing to empty office): "We just think collaboration happens best in person."
+Speech Bubble (Raymond, sitting alone at the large table): "Collaborating. With myself. Very productive lunch so far."
+```
+
+### 2. Iterative Image Refinement / Text & Expression Fix
+
+Use this pattern when editing an existing generated image where the composition and environment are solid, but Raymond's expression, speech bubble, or notepad text need surgical correction:
+
+```text
+Edit the existing image. Preserve the room, cows, printer, paper stack, colors, composition, and the manager’s speech bubble exactly as they are.
+
+Keep Raymond’s original bored, half-lidded eyes and calm deadpan expression. Do not give him wide eyes, raised eyebrows, or a surprised open mouth.
+
+Show Raymond writing in his spiral notepad with the yellow pencil while speaking the same thought out loud.
+
+Replace Raymond’s current speech bubble with this shorter, fully readable bubble:
+
+“We schedule meetings
+to stay in the loop.”
+
+Write the same exact text clearly in the notepad:
+
+“We schedule meetings
+to stay in the loop.”
+
+Preserve the exact spelling and wording. Do not add any other text, labels, or speech bubbles. Do not change Raymond’s collar, tag, size, or position.
 ```
 
 ---
