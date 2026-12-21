@@ -20,8 +20,9 @@ Consistency across panels, prompts, and copy depends on keeping Raymond's world 
   - Spiral-bound paper notepad (always held in paws or open on table/lap).
   - Classic yellow wooden pencil.
 - **Attitude & Expression:**
-  - Earnest, observant, deadpan, polite.
+  - Earnest, observant, deadpan, polite. Bored, half-lidded eyes and calm expression.
   - Never angry, cynical, aggressive, or smug.
+  - Avoid wide eyes, raised eyebrows, or surprised open mouths.
   - He is not a rebel trying to burn the company down; he is a junior hire straight from university who takes notes because he assumes someone will test him on this.
 - **Voice in Copy:**
   - Referred to as **Dawg Raymond** in English front matter and captions.
@@ -101,3 +102,4 @@ Nano Banana prompts and illustrations must adhere to the warm, restrained corpor
    - An empty swivel chair sitting in front of a sign saying "COLLABORATION HUB".
 2. **Raymond's Notepad is the Anchor:** In every panel, Raymond's notepad is open. What is written or drawn on his notepad (or Raymond's quiet posture looking at it) provides the second beat of the gag.
 3. **Scale Contrast:** Emphasize the visual scale difference between the small, upright junior dog and the towering humanoid cows or executive presentation screens.
+4. **Strict Text Budget:** Single-panel gags fail when crowded with text. Speech bubbles must stay under 10 words, display props under 6 words (e.g. one title and one metric), and Raymond's notepad strictly 2 to 4 large block words. Never put itineraries, agendas, or paragraphs into the artwork.

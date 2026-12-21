@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:48:05Z",
+  "generatedAt": "2026-12-21T00:50:59Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6758,7 +6758,65 @@
       }
     },
     {
-      "bundle": "cognitive-memetics/raymond/2026-12-25-spin-is-leadership",
+      "bundle": "cognitive-memetics/raymond/2026-12-25-the-skeleton-crew",
+      "section": "cognitive-memetics",
+      "title": "The skeleton crew",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Raymond"
+      ],
+      "planned": "2026-12-25",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/raymond/2027-01-01-the-meeting-free-resolution",
+      "section": "cognitive-memetics",
+      "title": "The meeting-free resolution",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Raymond"
+      ],
+      "planned": "2027-01-01",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/raymond/2027-01-08-spin-is-leadership",
       "section": "cognitive-memetics",
       "title": "Spin is leadership",
       "type": "panel",
@@ -6766,7 +6824,7 @@
         "Cognitive-Memetics",
         "Raymond"
       ],
-      "planned": "2026-12-25",
+      "planned": "2027-01-08",
       "draft": false,
       "channels": {
         "facebook": {
