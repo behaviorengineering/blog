@@ -15,7 +15,11 @@ VenezuelanSayings	97
 CubeCows	86
 PsychFitness	82
 Reptilocracy	69
+<<<<<<< HEAD
 NarrativeControl	61
+=======
+NarrativeControl	63
+>>>>>>> feat/reptilocracy-patriotic-embezzlement
 EN9806	56
 MentalFitness	56
 Petition	52

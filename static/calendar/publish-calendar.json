@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:58:55Z",
+  "generatedAt": "2026-12-21T06:58:57Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6854,6 +6854,35 @@
         "Cube-Cows"
       ],
       "planned": "2026-12-30",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/reptilocracy/2027-01-03-patriotic-embezzlement",
+      "section": "cognitive-memetics",
+      "title": "Patriotic Embezzlement",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Reptilocracy"
+      ],
+      "planned": "2027-01-03",
       "draft": false,
       "channels": {
         "facebook": {
