@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:48:05Z",
+  "generatedAt": "2026-12-21T06:52:26Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6709,6 +6709,35 @@
         "Reptilocracy"
       ],
       "planned": "2026-12-20",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/sayings/2026-12-21-saying-50",
+      "section": "cognitive-memetics",
+      "title": "Diciembre es el mes en que todo se arregla… o se deja para enero.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2026-12-21",
       "draft": false,
       "channels": {
         "facebook": {
