@@ -6,7 +6,7 @@ type: panel
 heading_code: W68
 project: Cube-Cows 🐮📈
 title: Equilibrio vida-trabajo
-description: "Raymond oye que puede desconectarse cuando se sienta centrado, y encuentra sobre el escritorio un **plazo al amanecer**. El neón pregona equilibrio mientras la carpeta se come la noche."
+description: "Aunque el toro le dice a Raymond que se desconecte cuando se sienta centrado, le deja en el escritorio un **plazo que vence al amanecer**. El neón promete equilibrio; la carpeta se sigue comiendo la noche."
 draft: false
 
 featuredImage: "work-life-balance.webp"

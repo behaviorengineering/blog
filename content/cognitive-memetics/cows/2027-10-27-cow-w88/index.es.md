@@ -6,7 +6,7 @@ type: panel
 heading_code: W88
 project: Cube-Cows 🐮📈
 title: Ronda siete
-description: "Meses después de la primera prueba técnica en casa, el mapache sigue en la séptima de nueve etapas. Le piden consultoría gratuita y lo dejan **esperando otra ronda de entrevistas**."
+description: "Han pasado meses desde la primera prueba y el mapache sigue exprimido en la **séptima de las nueve rondas**. No solo le sacan consultoría gratis, sino que encima le piden otra entrevista."
 draft: false
 
 featuredImage: "round-seven.webp"

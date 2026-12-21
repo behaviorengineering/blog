@@ -6,7 +6,7 @@ type: panel
 heading_code: W56
 project: Cube-Cows 🐮📈
 title: Lealtad al marco
-description: "El toro saca la tercera religión de proceso del trimestre y pide un juramento. La vaca se arrodilla: sin el **pase de estacionamiento** no hay sitio, y para conservarlo tiene que parecer convencida."
+description: "Esta semana el toro saca la tercera religión de proceso del trimestre y pide un juramento. La vaca se arrodilla y finge convicción; no quiere perder su **pase de estacionamiento**."
 draft: false
 
 featuredImage: "fealty-to-the-framework.webp"

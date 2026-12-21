@@ -6,7 +6,7 @@ type: panel
 heading_code: W91
 project: Cube-Cows 🐮📈
 title: La publicación de vulnerabilidad
-description: "El equipo saca las plantas. El toro publica en directo lo que aprendió sobre la empatía y **usa esa salida ajena como valor de marca** antes de que caduquen las credenciales."
+description: "Mientras el equipo saca sus plantas, el toro aprovecha el despido para publicarlo como lección de empatía. Convierte **el despido ajeno** en combustible para su marca personal antes de que les corten las credenciales."
 draft: false
 
 featuredImage: "the-vulnerability-post.webp"

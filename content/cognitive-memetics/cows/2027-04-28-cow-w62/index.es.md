@@ -6,7 +6,7 @@ type: panel
 heading_code: W62
 project: Cube-Cows 🐮📈
 title: Despliegue en sitio
-description: "Cobran un ingeniero senior para tenerlo en la oficina, y a continuación cierran los puertos que le dejarían empezar. La cultura se vende cálida; el portátil **tira del punto de acceso del móvil**."
+description: "Facturan a un ingeniero senior para tenerlo en la oficina, solo para bloquearle los puertos y que no pueda empezar. Venden una cultura cálida; el portátil **funciona con el hotspot del móvil**."
 draft: false
 
 featuredImage: "on-site-deployment.webp"
