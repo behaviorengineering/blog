@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:19:51Z",
+  "generatedAt": "2026-12-23T03:40:30Z",
   "channels": [
     "site-en",
     "site-es",
@@ -6845,6 +6845,35 @@
       }
     },
     {
+      "bundle": "cognitive-memetics/sayings/2026-12-28-saying-51",
+      "section": "cognitive-memetics",
+      "title": "Año viejo que se va, que se lleve lo malo.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2026-12-28",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
       "bundle": "cognitive-memetics/cows/2026-12-30-cow-w45",
       "section": "cognitive-memetics",
       "title": "Hitting the ground running",
@@ -6912,6 +6941,35 @@
         "Reptilocracy"
       ],
       "planned": "2027-01-03",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/sayings/2027-01-04-saying-52",
+      "section": "cognitive-memetics",
+      "title": "Año nuevo, vida nueva… pero con las mismas deudas de diciembre.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2027-01-04",
       "draft": false,
       "channels": {
         "facebook": {
@@ -7019,6 +7077,35 @@
       }
     },
     {
+      "bundle": "cognitive-memetics/sayings/2027-01-11-saying-53",
+      "section": "cognitive-memetics",
+      "title": "Quien se acuesta con niños amanece mojado",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2027-01-11",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
       "bundle": "cognitive-memetics/cows/2027-01-13-cow-w47",
       "section": "cognitive-memetics",
       "title": "The Sphinx",
@@ -7048,6 +7135,35 @@
       }
     },
     {
+      "bundle": "cognitive-memetics/raymond/2027-01-15-the-greatest-asset",
+      "section": "cognitive-memetics",
+      "title": "The Greatest Asset",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Raymond"
+      ],
+      "planned": "2027-01-15",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
       "bundle": "cognitive-memetics/reptilocracy/2027-01-17-sovereign-disadvantage",
       "section": "cognitive-memetics",
       "title": "Sovereign Disadvantage",
@@ -7057,6 +7173,1688 @@
         "Reptilocracy"
       ],
       "planned": "2027-01-17",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/sayings/2027-01-18-saying-54",
+      "section": "cognitive-memetics",
+      "title": "Es pura pantalla.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2027-01-18",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-01-20-cow-w48",
+      "section": "cognitive-memetics",
+      "title": "Consensus Engineering",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-01-20",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/raymond/2027-01-22-radical-transparency",
+      "section": "cognitive-memetics",
+      "title": "Radical Transparency",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Raymond"
+      ],
+      "planned": "2027-01-22",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/sayings/2027-01-25-saying-55",
+      "section": "cognitive-memetics",
+      "title": "Por defender al diablo, termina oliendo a azufre.",
+      "type": "sayings",
+      "categories": [
+        "Cognitive-Memetics",
+        "Por-Estas-Calles"
+      ],
+      "planned": "2027-01-25",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-01-27-cow-w49",
+      "section": "cognitive-memetics",
+      "title": "The Backup Audit",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-01-27",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/raymond/2027-01-29-work-life-balance",
+      "section": "cognitive-memetics",
+      "title": "Work-Life Balance",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Raymond"
+      ],
+      "planned": "2027-01-29",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-02-03-cow-w50",
+      "section": "cognitive-memetics",
+      "title": "Executive Version Control",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-02-03",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-02-10-cow-w51",
+      "section": "cognitive-memetics",
+      "title": "The Million-Dollar Email",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-02-10",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-02-17-cow-w52",
+      "section": "cognitive-memetics",
+      "title": "Planning Poker",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-02-17",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-02-24-cow-w53",
+      "section": "cognitive-memetics",
+      "title": "The Strategic Epiphany",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-02-24",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-03-03-cow-w54",
+      "section": "cognitive-memetics",
+      "title": "The Spite Architecture",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-03-03",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-03-10-cow-w55",
+      "section": "cognitive-memetics",
+      "title": "The Discretionary Trap",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-03-10",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-03-17-cow-w56",
+      "section": "cognitive-memetics",
+      "title": "Fealty to the Framework",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-03-17",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-03-24-cow-w57",
+      "section": "cognitive-memetics",
+      "title": "Synthetic Alignment",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-03-24",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-03-31-cow-w58",
+      "section": "cognitive-memetics",
+      "title": "The Fragile Prototype",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-03-31",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-04-07-cow-w59",
+      "section": "cognitive-memetics",
+      "title": "The Red Invite",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-04-07",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-04-14-cow-w60",
+      "section": "cognitive-memetics",
+      "title": "The Meerkat Standup",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-04-14",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-04-21-cow-w61",
+      "section": "cognitive-memetics",
+      "title": "The Architecture Gap",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-04-21",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-04-28-cow-w62",
+      "section": "cognitive-memetics",
+      "title": "On-Site Deployment",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-04-28",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-05-05-cow-w63",
+      "section": "cognitive-memetics",
+      "title": "Prompt Paralysis",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-05-05",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-05-12-cow-w64",
+      "section": "cognitive-memetics",
+      "title": "The Voluntary Gift",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-05-12",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-05-19-cow-w65",
+      "section": "cognitive-memetics",
+      "title": "The Retro Loop",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-05-19",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-05-26-cow-w66",
+      "section": "cognitive-memetics",
+      "title": "The Boundary Backlash",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-05-26",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-06-02-cow-w67",
+      "section": "cognitive-memetics",
+      "title": "The Threat Actor",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-06-02",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-06-09-cow-w68",
+      "section": "cognitive-memetics",
+      "title": "The All-Hands Howl",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-06-09",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-06-16-cow-w69",
+      "section": "cognitive-memetics",
+      "title": "The Exit Interview",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-06-16",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-06-23-cow-w70",
+      "section": "cognitive-memetics",
+      "title": "The Implementation Handoff",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-06-23",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-06-30-cow-w71",
+      "section": "cognitive-memetics",
+      "title": "The Horizon Chart",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-06-30",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-07-07-cow-w72",
+      "section": "cognitive-memetics",
+      "title": "T-Shirt Sizing",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-07-07",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-07-14-cow-w73",
+      "section": "cognitive-memetics",
+      "title": "The Phishing Drill",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-07-14",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-07-21-cow-w74",
+      "section": "cognitive-memetics",
+      "title": "The Culture Lead",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-07-21",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-07-28-cow-w75",
+      "section": "cognitive-memetics",
+      "title": "The Swivel Throne",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-07-28",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-08-04-cow-w76",
+      "section": "cognitive-memetics",
+      "title": "The Social Blocker",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-08-04",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-08-11-cow-w77",
+      "section": "cognitive-memetics",
+      "title": "The Ceremony Nomads",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-08-11",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-08-18-cow-w78",
+      "section": "cognitive-memetics",
+      "title": "The Liquid Paradigm",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-08-18",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-08-25-cow-w79",
+      "section": "cognitive-memetics",
+      "title": "The Human Router",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-08-25",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-09-01-cow-w80",
+      "section": "cognitive-memetics",
+      "title": "The Discovery Bill",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-09-01",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-09-08-cow-w81",
+      "section": "cognitive-memetics",
+      "title": "The Junior Role",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-09-08",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-09-15-cow-w82",
+      "section": "cognitive-memetics",
+      "title": "The Efficiency Dividend",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-09-15",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-09-22-cow-w83",
+      "section": "cognitive-memetics",
+      "title": "The Spectator Pack",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-09-22",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-09-29-cow-w84",
+      "section": "cognitive-memetics",
+      "title": "Breakroom Forensics",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-09-29",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-10-06-cow-w85",
+      "section": "cognitive-memetics",
+      "title": "The Burndown Miracle",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-10-06",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-10-13-cow-w86",
+      "section": "cognitive-memetics",
+      "title": "The Diagnostic Revelation",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-10-13",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-10-20-cow-w87",
+      "section": "cognitive-memetics",
+      "title": "Shadow Infrastructure",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-10-20",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-10-27-cow-w88",
+      "section": "cognitive-memetics",
+      "title": "Round Seven",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-10-27",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-11-03-cow-w89",
+      "section": "cognitive-memetics",
+      "title": "The In-Flight Rewrite",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-11-03",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-11-10-cow-w90",
+      "section": "cognitive-memetics",
+      "title": "Spontaneous Alertness",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-11-10",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-11-17-cow-w91",
+      "section": "cognitive-memetics",
+      "title": "The Vulnerability Post",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-11-17",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-11-24-cow-w92",
+      "section": "cognitive-memetics",
+      "title": "The Archive Wipe",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-11-24",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-12-01-cow-w93",
+      "section": "cognitive-memetics",
+      "title": "The 48-Hour Boundary",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-12-01",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-12-08-cow-w94",
+      "section": "cognitive-memetics",
+      "title": "The Enterprise Wrapper",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-12-08",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-12-15-cow-w95",
+      "section": "cognitive-memetics",
+      "title": "The Legacy Watch",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-12-15",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-12-22-cow-w96",
+      "section": "cognitive-memetics",
+      "title": "The Salary Dance",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-12-22",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2027-12-29-cow-w97",
+      "section": "cognitive-memetics",
+      "title": "Taking It Offline",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2027-12-29",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2028-01-05-cow-w98",
+      "section": "cognitive-memetics",
+      "title": "The Keynote Architect",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2028-01-05",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2028-01-12-cow-w99",
+      "section": "cognitive-memetics",
+      "title": "Cloud Native Leadership",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2028-01-12",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2028-01-19-cow-w100",
+      "section": "cognitive-memetics",
+      "title": "The Family Culture",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2028-01-19",
+      "draft": false,
+      "channels": {
+        "facebook": {
+          "status": "missing"
+        },
+        "linkedin": {
+          "status": "present"
+        },
+        "site-en": {
+          "status": "present"
+        },
+        "site-es": {
+          "status": "present"
+        },
+        "substack-en": {
+          "status": "missing"
+        }
+      }
+    },
+    {
+      "bundle": "cognitive-memetics/cows/2028-01-26-cow-w101",
+      "section": "cognitive-memetics",
+      "title": "The Herding Reflex",
+      "type": "panel",
+      "categories": [
+        "Cognitive-Memetics",
+        "Cube-Cows"
+      ],
+      "planned": "2028-01-26",
       "draft": false,
       "channels": {
         "facebook": {
