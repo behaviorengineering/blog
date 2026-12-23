@@ -5,21 +5,21 @@ date: '2027-05-26T01:00:00+11:00'
 type: panel
 heading_code: W66
 project: Cube-Cows 🐮📈
-title: Transparencia radical
-description: "El toro promete transparencia y, sin embargo, se planta junto a una **puerta insonorizada**. Raymond ya lo anotó: transparencia cero, cerrojos echados."
+title: El rebote del límite
+description: "Esta semana RR. HH. enseña a decir que no, y la dirección amonesta a la vaca que usó la lección. Los límites se fomentan hasta que alguien de verdad **pone uno**."
 draft: false
 
-featuredImage: "radical-transparency.webp"
-featuredImagePreview: "radical-transparency.webp"
+featuredImage: "the-boundary-backlash.webp"
+featuredImagePreview: "the-boundary-backlash.webp"
 
 images:
-  - radical-transparency.webp
+  - the-boundary-backlash.webp
 
 resources:
-  - src: radical-transparency.webp
+  - src: the-boundary-backlash.webp
     name: featured-image
 
-tags: ["CubeCows", "OfficeCulture", "Leadership", "CultureRunsOnLanguage", "RealityCheck"]
+tags: ["CubeCows", "OfficeCulture", "Leadership", "PerformanceReview", "RealityCheck"]
 categories: ["Cognitive-Memetics", "Cube-Cows"]
 
 ---

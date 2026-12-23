@@ -5,21 +5,21 @@ date: '2027-02-03T01:00:00+11:00'
 type: panel
 heading_code: W50
 project: Cube-Cows 🐮📈
-title: El mayor activo
-description: "Esta semana RR. HH. sigue con el discurso del **mayor activo** mientras el recorte ya va en marcha. Raymond anota la única cifra honesta: a quienes no se podían reemplazar los acaban de **recortar**."
+title: Control de versiones ejecutivo
+description: "Esta semana el toro anuncia que fusionó el release entregando un Word llamado Final_v2_EDITS. El despliegue continuo sigue corriendo sobre **adjuntos de correo sin formato**."
 draft: false
 
-featuredImage: "the-greatest-asset.webp"
-featuredImagePreview: "the-greatest-asset.webp"
+featuredImage: "executive-version-control.webp"
+featuredImagePreview: "executive-version-control.webp"
 
 images:
-  - the-greatest-asset.webp
+  - executive-version-control.webp
 
 resources:
-  - src: the-greatest-asset.webp
+  - src: executive-version-control.webp
     name: featured-image
 
-tags: ["CubeCows", "OfficeCulture", "Leadership", "RealityCheck", "BlameDeflection"]
+tags: ["CubeCows", "OfficeCulture", "Leadership", "KnowledgeWork", "RealityCheck"]
 categories: ["Cognitive-Memetics", "Cube-Cows"]
 
 ---

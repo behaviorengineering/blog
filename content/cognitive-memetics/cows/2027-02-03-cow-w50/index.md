@@ -5,21 +5,21 @@ date: '2027-02-03T01:00:00+11:00'
 type: panel
 heading_code: W50
 project: Cube-Cows 🐮📈
-title: The Greatest Asset
-description: "This week, HR keeps the **greatest-asset** speech running while the cut is already underway. Raymond writes down the only honest metric: the people they cannot replace just got **downsized**."
+title: Executive Version Control
+description: "This week, the bull announces he merged the release by handing over a Word file named Final_v2_EDITS. Continuous deployment still runs on **unformatted email attachments**."
 draft: false
 
-featuredImage: "the-greatest-asset.webp"
-featuredImagePreview: "the-greatest-asset.webp"
+featuredImage: "executive-version-control.webp"
+featuredImagePreview: "executive-version-control.webp"
 
 images:
-  - the-greatest-asset.webp
+  - executive-version-control.webp
 
 resources:
-  - src: the-greatest-asset.webp
+  - src: executive-version-control.webp
     name: featured-image
 
-tags: ["CubeCows", "OfficeCulture", "Leadership", "RealityCheck", "BlameDeflection"]
+tags: ["CubeCows", "OfficeCulture", "Leadership", "KnowledgeWork", "RealityCheck"]
 categories: ["Cognitive-Memetics", "Cube-Cows"]
 
 ---

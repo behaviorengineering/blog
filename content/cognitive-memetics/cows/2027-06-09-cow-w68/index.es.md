@@ -5,21 +5,21 @@ date: '2027-06-09T01:00:00+11:00'
 type: panel
 heading_code: W68
 project: Cube-Cows 🐮📈
-title: Equilibrio vida-trabajo
-description: "Aunque el toro le dice a Raymond que se desconecte cuando se sienta centrado, le deja en el escritorio un **plazo que vence al amanecer**. El neón promete equilibrio; la carpeta se sigue comiendo la noche."
+title: El aullido de la asamblea
+description: "Esta semana un nuevo portal de gastos desata una renuncia teatral. La vaca de al lado lleva oyendo el mismo aullido desde el martes, y la nómina sigue corriendo."
 draft: false
 
-featuredImage: "work-life-balance.webp"
-featuredImagePreview: "work-life-balance.webp"
+featuredImage: "the-all-hands-howl.webp"
+featuredImagePreview: "the-all-hands-howl.webp"
 
 images:
-  - work-life-balance.webp
+  - the-all-hands-howl.webp
 
 resources:
-  - src: work-life-balance.webp
+  - src: the-all-hands-howl.webp
     name: featured-image
 
-tags: ["CubeCows", "OfficeCulture", "Stress", "Leadership", "RealityCheck"]
+tags: ["CubeCows", "OfficeCulture", "RealityCheck", "Stress", "KnowledgeWork"]
 categories: ["Cognitive-Memetics", "Cube-Cows"]
 
 ---
