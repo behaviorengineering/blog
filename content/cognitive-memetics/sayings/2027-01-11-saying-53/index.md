@@ -5,11 +5,11 @@ heading_code: W53
 project: Street-Wisdom 💬🇻🇪
 title: Quien se acuesta con niños amanece mojado
 type: sayings
-description: "You'd rather **pick your company** than keep acting surprised when the **mess lands on you**."
+description: "You keep the **exciting disaster** in your inner circle until you're the one **cleaning up the wreckage**."
 tldr: |
-  You **share the bed with chaos**, then act shocked when you **wake up soaked**. You keep the loud friend, the leaky project, the crew that never plans, and then you complain about the **splash**. You reach for this when someone still expects a **dry morning** after a night with **unpredictable company**.
+  Hanging out with **unreliable people** isn't a harmless friendship; it's a **liability**. You vouch for a **wild card** to get them into a party, then spend the whole night apologizing to the host while your own **reputation** takes the hit.
 fluff: |
-  You let the **unpredictable roommate** crash on the sofa again, then mop the floor at dawn. You'd rather **pick your company** than keep acting surprised when the **mess lands on you**.
+  You lend **high-end gear** to a friend who always has a plan, then feel that **stomach-drop** when they stop answering your texts. You spend three weeks chasing them down, realizing your kindness just bought you a second job as a **debt collector**.
 draft: false
 
 featuredImage: "se-acuesta-con-ninos.jpg"
@@ -36,19 +36,18 @@ aliases:
 ---
 <!--more-->
 
-Two tired parents share the mattress with a **toddler in the middle**, all of them **awake too early**.
+Tired parents lie next to a smiling child, knowing that **proximity to chaos** always comes with a **messy cost**.
 
 ### In English
 
 > Closest English equivalents include:
 >
 > - *Lie down with dogs, wake up with fleas*
+> - *Birds of a feather flock together*
 > - *You are the company you keep*
-> - *Play with fire, get burned*
-> - *Don't be surprised by the splash*
 
-### The Sofa You Keep Offering
+### The Reputation Tax
 
-The proverb is not really about children. It is about staying close to people and projects that leak, then acting betrayed by the wet sheet. You already knew the pattern. You booked the night anyway.
+When you stay in the inner circle of a disaster magnet, you become a package deal with the chaos. Eventually, you take the blame for a mistake you didn't even make, simply because you're the only one in the group who actually answers the phone.
 
-You reach for this when a friend still looks shocked that the same crew produced the same mess.
+You reach for this when you realize that being "loyal" to the wrong person is a bet against your own credibility.

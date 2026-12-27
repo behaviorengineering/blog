@@ -5,11 +5,11 @@ heading_code: W55
 project: Street-Wisdom 💬🇻🇪
 title: Por defender al diablo, termina oliendo a azufre.
 type: sayings
-description: "You'd rather **drop the alibi** than keep people **stepping back** when you arrive."
+description: "You realize too late that **your loyalty** has become **your biggest liability**."
 tldr: |
-  You **cover for the liar**, then you **smell like the lie**. You repeat their excuse in the group chat, and by Thursday the room treats you as **part of the stink**. You reach for this when loyalty to a **bad actor** starts **staining your name**.
+  You lose your own **reputation** when you **cover for a liar**. You defend a partner who cheats, only to find your friends **don't trust you** either.
 fluff: |
-  You keep **explaining away** a friend's missing receipts, then notice people **step back** when you walk in. You'd rather **drop the alibi** than keep **catching the smell**.
+  You **vouch for a friend** during a heated fight, only for the room to go quiet when they **admit they lied** to everyone.
 draft: false
 
 featuredImage: "oliendo-a-azufre.jpg"
@@ -36,19 +36,19 @@ aliases:
 ---
 <!--more-->
 
-A grinning little devil stands next to a man **pinching his nose**, smoke rising from the **sulfur**.
+A person pinches their nose in disgust beside a cynical devil because **defending the corrupt** leaves you **smelling like them**.
 
 ### In English
 
 > Closest English equivalents include:
 >
-> - *If you lie with dogs, you get fleas*
+> - *If you lie down with dogs, you'll wake up with fleas*
 > - *Guilt by association*
-> - *You are judged by the company you keep*
-> - *When you sup with the devil, use a long spoon*
+> - *Playing with fire*
+> - *To dance with the devil*
 
-### The Stink That Rubs Off
+### The Scent of Complicity
 
-Defending a liar is not a private kindness. It is a public transfer of smell. You thought you were being loyal. The room heard you repeat the excuse, and now the missing receipts are yours too.
+When you play lawyer for a partner who cheats, you aren't just helping them. You're signing your name to the lie. Once the truth comes out, the social circle doesn't just blame the cheater. They look at you and see the person who helped hide it. Every story you tell after that gets a side-eye because you've proven you'll vouch for a fake.
 
-You reach for this when a friend still wants you on the alibi after the sulfur is already on your shirt.
+You reach for it when the cost of loyalty outweighs the value of your own name.
