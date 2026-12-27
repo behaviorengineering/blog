@@ -5,11 +5,11 @@ heading_code: W53
 project: Street-Wisdom 💬🇻🇪
 title: Quien se acuesta con niños amanece mojado
 type: sayings
-description: "Prefieres **elegir con quién te juntas** a seguir sorprendiéndote cuando el **lío te cae encima**."
+description: "El **desastre emocionante** se queda en tu círculo hasta que te toca **recoger los escombros**."
 tldr: |
-  **Compartes cama con el caos** y luego te haces el sorprendido cuando **amaneces empapado**. Sigues al amigo ruidoso, al proyecto que gotea, a la peña que nunca planea, y después te quejas del **salpicón**. El dicho aparece cuando alguien todavía espera una **mañana seca** después de una noche con **compañía impredecible**.
+  Juntarte con **gente poco fiable** no es una amistad inofensiva: es un **lastre**. Avalas a un **comodín** para que entre a una fiesta, y te pasas la noche pidiendo disculpas al anfitrión mientras **tu nombre** se lleva el golpe.
 fluff: |
-  Dejas que el **compañero impredecible** se quede otra vez en el sofá, y al amanecer estás trapeando. Prefieres **elegir con quién te juntas** a seguir sorprendiéndote cuando el **lío te cae encima**.
+  Prestas **equipo caro** a un amigo que siempre tiene un plan, y se te **cae el estómago** cuando deja de contestarte. Pasas tres semanas persiguiéndolo; al final, tu amabilidad te compró un segundo trabajo de **cobrador**.
 draft: false
 
 featuredImage: "se-acuesta-con-ninos.jpg"
@@ -36,19 +36,18 @@ aliases:
 ---
 <!--more-->
 
-Dos padres rendidos comparten el colchón con un **niño en el medio**, y los tres **amanecen demasiado temprano**.
+Hay padres agotados al lado de un niño que sonríe, conscientes de que **acercarse al caos** siempre **deja un rastro sucio**.
 
 ### En inglés
 
 > Equivalentes en inglés:
 >
 > - *Lie down with dogs, wake up with fleas*
+> - *Birds of a feather flock together*
 > - *You are the company you keep*
-> - *Play with fire, get burned*
-> - *Don't be surprised by the splash*
 
-### El sofá que sigues ofreciendo
+### El impuesto de la reputación
 
-El dicho no va tanto de niños. Va de quedarte cerca de gente y proyectos que gotean, y luego hacerte la víctima de la sábana mojada. Ya conocías el patrón. Igual reservaste la noche.
+Si te quedas en el círculo de un imán de desastres, **te terminas manchando con su caos**. Al final te echan la culpa de un error que ni cometiste, solo porque eres el único del grupo que todavía contesta el teléfono.
 
-El dicho cobra sentido cuando un amigo sigue sorprendido de que la misma peña produzca el mismo lío.
+Lo sacas cuando te das cuenta de que ser "leal" a la persona equivocada es apostar contra tu propio nombre.
