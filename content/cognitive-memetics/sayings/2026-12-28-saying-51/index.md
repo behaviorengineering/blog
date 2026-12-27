@@ -5,11 +5,11 @@ heading_code: W51
 project: Street-Wisdom 💬🇻🇪
 title: Año viejo que se va, que se lleve lo malo.
 type: sayings
-description: "You'd rather **close the ledger** tonight than start the next round still **nursing the same bruise**."
+description: "You'd rather **leave it on the sidewalk** at midnight than **import the same weight**."
 tldr: |
-  You dump the **grudge** and the **broken habit** on New Year's Eve, then walk into January lighter. You watch the clock hit twelve, whisper the names of the fights you refuse to import, and let the last hour of December **carry them out**. You reach for this when the calendar is about to flip and you still have a **score to settle with yourself**.
+  You stop dragging **old ghosts** into the new year. At a family toast, you realize a past failure is **too heavy to carry into January**. You **leave the baggage behind** so you don't spend the next twelve months paying for a mistake that already happened.
 fluff: |
-  You text a cousin after a year of silence, not to reopen the fight, but because you **refuse to drag that weight** into January. You'd rather **close the ledger** tonight than start January still **nursing the same bruise**.
+  You take a quiet **midnight walk**, list every hardship of the year, and **leave them all on the sidewalk**.
 draft: false
 
 featuredImage: "ano-viejo.jpg"
@@ -36,19 +36,19 @@ aliases:
 ---
 <!--more-->
 
-An old man in a worn suit **crumbles into dust** as he walks off, hoping the year takes the **bad luck** with him.
+A figure **dissolves at the edges**, shedding the weight of a year that no longer fits.
 
 ### In English
 
 > Closest English equivalents include:
 >
-> - *Out with the old*
+> - *Out with the old, in with the new*
 > - *Wipe the slate clean*
-> - *Leave it in the past*
-> - *Don't take it with you*
+> - *Turn over a new leaf*
+> - *A fresh start*
 
-### The Dust You Don't Pack
+### The Cost of the Carry
 
-You can toast a fresh start and still unpack last year's fights on January 2. The ritual only works if you actually drop the bag. When you walk into the first meeting still arguing last year's slight, the calendar did nothing.
+At a family toast, if you can't let a mistake go, every conversation feels like a cross-examination. You spend the next year apologizing for something that's already over, and they keep bringing it up because you're still acting like you owe them.
 
-You reach for this when the toast is over and you can still feel the bruise.
+You reach for this when the past feels like a heavy coat that doesn't fit anymore, but you still won't take it off.
