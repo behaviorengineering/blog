@@ -5,11 +5,11 @@ heading_code: W54
 project: Street-Wisdom 💬🇻🇪
 title: Es pura pantalla.
 type: sayings
-description: "You'd rather **walk behind the canvas** than clap for a **landscape with no ground**."
+description: "You'd rather **ask the follow-up** than sit through another **buzzword stack**."
 tldr: |
-  You are looking at a **pretty frame** with **nothing behind it**. You shake the hand, praise the pitch, then walk around the easel and find **bare dirt**. You reach for this when the show is **polished** and the substance is **missing**.
+  You're chasing **actual substance**, not a **polished presentation**. You spend the whole dinner bragging about an exclusive network, but the act falls apart when you spend ten minutes arguing with the server over a **two-dollar tip**. The room goes quiet as everyone realizes the brag was just a cover for a **low-budget reality**.
 fluff: |
-  You sit through a **slick presentation** that never names a date or an owner. You'd rather **walk behind the canvas** than clap for a **landscape with no ground**.
+  You drop complex **industry buzzwords** in a meeting, and your colleagues go silent when a brag hits a **reality check**. One simple **follow-up question** strips away the polish and exposes a total lack of **basic knowledge**.
 draft: false
 
 featuredImage: "pura-pantalla.jpg"
@@ -36,19 +36,20 @@ aliases:
 ---
 <!--more-->
 
-Hands hold up an ornate **picture frame** of hills and sun; behind it the holder is **rags and dirt**.
+A person holds up an ornate frame of a sunny landscape to hide the barren wasteland behind them.
 
 ### In English
 
 > Closest English equivalents include:
 >
-> - *All sizzle, no steak*
-> - *Smoke and mirrors*
-> - *All hat, no cattle*
+> - *All smoke and mirrors*
+> - *All show and no substance*
+> - *All bark and no bite*
 > - *A facade*
+> - *All for show*
 
-### Walk Around the Easel
+### The Cost of the Crack
 
-A Venezuelan *pantalla* is the screen you put up so nobody looks at the empty lot. The meeting had slides. The launch had a logo. Nobody could name the owner or the date. When you finally walk behind the frame, the dirt was always there.
+At a dinner with an "exclusive" crowd, the performance is everything until the check arrives. When you fight the server over a few dollars, the image glitches. The other guests don't just stop listening; they start smirking and exchanging looks.
 
-You reach for this when the pitch is glossy and the ground is still bare.
+You reach for this when the act costs more to maintain than the truth does to admit.
