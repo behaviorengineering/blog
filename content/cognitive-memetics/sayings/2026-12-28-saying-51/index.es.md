@@ -5,11 +5,11 @@ heading_code: W51
 project: Street-Wisdom 💬🇻🇪
 title: Año viejo que se va, que se lleve lo malo.
 type: sayings
-description: "Prefieres **cerrar la cuenta** esta noche, para no empezar la siguiente ronda **con el mismo moretón**."
+description: "A medianoche **lo dejas en la acera**, para no **entrar con el mismo peso**."
 tldr: |
-  Dejas el **resentimiento** y la **maña rota** en Nochevieja, y entras a enero más liviano. Miras el reloj a las doce, nombras las peleas que no vas a importar, y dejas que la última hora de diciembre **se las lleve**. El dicho aparece cuando el calendario está por voltearse y todavía tienes un **ajuste pendiente contigo**.
+  Cuando empieza el año, **dejas los rencores atrás**. En el brindis en familia te das cuenta de que un fallo viejo **ya no cabe en enero**, y **sueltas esa carga**: los próximos doce meses no van a pagar un error que ya ocurrió.
 fluff: |
-  Le escribes a un primo después de un año de silencio, no para reabrir la pelea, sino porque **te niegas a arrastrar ese peso** a enero. Prefieres **cerrar la cuenta** esta noche a empezar enero **con el mismo moretón**.
+  Sales a **caminar a medianoche** para enumerar cada golpe del año y **dejarlo todo en la acera**.
 draft: false
 
 featuredImage: "ano-viejo.jpg"
@@ -36,19 +36,19 @@ aliases:
 ---
 <!--more-->
 
-Un viejo con el traje gastado **se deshace en polvo** al irse, con la esperanza de que el año se lleve la **mala racha**.
+Una figura **se desdibuja por los bordes**, como si se quitara un año que ya no le queda.
 
 ### En inglés
 
 > Equivalentes en inglés:
 >
-> - *Out with the old*
+> - *Out with the old, in with the new*
 > - *Wipe the slate clean*
-> - *Leave it in the past*
-> - *Don't take it with you*
+> - *Turn over a new leaf*
+> - *A fresh start*
 
-### El polvo que no empacas
+### Lo que cuesta no soltarlo
 
-Puedes brindar por un comienzo limpio y aún así desempacar las peleas del año pasado el 2 de enero. El rito sirve solo si sueltas la maleta. Si entras a la primera reunión todavía discutiendo el desplante de diciembre, el calendario no hizo nada.
+Cualquier conversación acaba pareciendo un interrogatorio si en el brindis no puedes **soltar** un error. Te pasas el año siguiente disculpándote por algo que ya terminó, y los demás lo sacan a relucir porque tú sigues actuando como si les debieras.
 
-El dicho cobra sentido cuando se acaba el brindis y el moretón sigue ahí.
+Lo sacas cuando el pasado se siente como un abrigo que ya no te queda, y aún así no te lo quitas.

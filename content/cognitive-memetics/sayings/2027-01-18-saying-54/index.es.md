@@ -5,11 +5,11 @@ heading_code: W54
 project: Street-Wisdom 💬🇻🇪
 title: Es pura pantalla.
 type: sayings
-description: "Prefieres **mirar detrás del lienzo** a aplaudir un **paisaje sin suelo**."
+description: "Antes que tragar otra **sarta de palabrería**, **indagas**."
 tldr: |
-  Estás viendo un **marco bonito** con **nada atrás**. Estrechas la mano, elogias el pitch, das la vuelta al caballete y encuentras **tierra pelada**. El dicho aparece cuando el show está **pulido** y la sustancia **falta**.
+  Buscas **algo con fondo**, no una **presentación pulida**. En la cena te pasas el rato presumiendo de una red exclusiva, y **la fachada se desmorona** cuando discutes diez minutos con el mesero por una **propina de dos dólares**. La mesa se queda callada: el alarde era un **disfraz de cartón piedra**.
 fluff: |
-  Aguantas una **presentación reluciente** que nunca nombra una fecha ni un responsable. Prefieres **mirar detrás del lienzo** a aplaudir un **paisaje sin suelo**.
+  En cuanto suelta **jerga de industria** en una reunión, los colegas se callan cuando el alarde choca con un **baño de realidad**. Basta una **pregunta de seguimiento** para que el barniz se caiga y quede al descubierto que no hay **conocimiento básico**.
 draft: false
 
 featuredImage: "pura-pantalla.jpg"
@@ -36,19 +36,20 @@ aliases:
 ---
 <!--more-->
 
-Unas manos levantan un **marco ostentoso** con cerros y sol; detrás, quien lo sostiene es **harapos y tierra**.
+Es como sostener un marco con un paisaje soleado para tapar el yermo que hay detrás.
 
 ### En inglés
 
 > Equivalentes en inglés:
 >
-> - *All sizzle, no steak*
-> - *Smoke and mirrors*
-> - *All hat, no cattle*
+> - *All smoke and mirrors*
+> - *All show and no substance*
+> - *All bark and no bite*
 > - *A facade*
+> - *All for show*
 
-### Da la vuelta al caballete
+### Lo que cuesta la grieta
 
-En Venezuela *pantalla* es la vitrina que montas para que nadie mire el lote vacío. La reunión tenía diapositivas. El lanzamiento tenía logo. Nadie pudo nombrar al responsable ni la fecha. Cuando por fin caminas detrás del marco, la tierra siempre estuvo ahí.
+En una cena de gente "exclusiva", el show lo es todo hasta que llega la cuenta. Cuando peleas con el mesero por unos dólares, **la fachada se agrieta**. Los demás no solo dejan de escucharte: se miran y se ríen por lo bajo.
 
-El dicho cobra sentido cuando el pitch brilla y el suelo sigue pelado.
+Lo sacas cuando mantener el acto sale más caro que admitir la verdad.

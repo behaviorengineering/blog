@@ -5,11 +5,11 @@ heading_code: W55
 project: Street-Wisdom 💬🇻🇪
 title: Por defender al diablo, termina oliendo a azufre.
 type: sayings
-description: "Prefieres **soltar la coartada** a que la gente **dé un paso atrás** cuando llegas."
+description: "Te das cuenta, demasiado tarde, de que **tu lealtad** se te volvió el **mayor lastre**."
 tldr: |
-  **Cubres al mentiroso** y terminas **oliendo a la mentira**. Repites su excusa en el grupo, y para el jueves el cuarto te trata como **parte del hedor**. El dicho aparece cuando la lealtad a un **mal actor** empieza a **mancharte el nombre**.
+  **Tu reputación se mancha** cuando **cubres a un mentiroso**. Defiendes a una pareja que engaña y, al rato, tus amigos **tampoco te creen**.
 fluff: |
-  Sigues **justificando** los recibos que a un amigo le faltan, y notas que la gente **da un paso atrás** cuando entras. Prefieres **soltar la coartada** a seguir **atrapando el olor**.
+  **Sales de fiador** de un amigo en una pelea, y la sala se queda muda cuando **confiesan que mintieron** a todos.
 draft: false
 
 featuredImage: "oliendo-a-azufre.jpg"
@@ -36,19 +36,19 @@ aliases:
 ---
 <!--more-->
 
-Un diablito sonriente se para junto a un tipo que **se tapa la nariz**, con humo subiendo del **azufre**.
+Alguien se tapa la nariz junto a un diablo cínico: **defender a los corruptos** acaba por **impregnarte de su olor**.
 
 ### En inglés
 
 > Equivalentes en inglés:
 >
-> - *If you lie with dogs, you get fleas*
+> - *If you lie down with dogs, you'll wake up with fleas*
 > - *Guilt by association*
-> - *You are judged by the company you keep*
-> - *When you sup with the devil, use a long spoon*
+> - *Playing with fire*
+> - *To dance with the devil*
 
-### El hedor que se pega
+### El olor de la complicidad
 
-Defender a un mentiroso no es un favor privado. Es un traspaso público de olor. Creíste que eras leal. El cuarto te oyó repetir la excusa, y ahora los recibos que faltan también son tuyos.
+Cuando haces de abogado de una pareja que engaña, no solo les ayudas: firmas la mentira con tu nombre. Cuando sale la verdad, el círculo no le echa la culpa solo al tramposo. Te miran a ti como a quien ayudó a esconderlo. Cada historia que cuentas después te la reciben de reojo, porque ya demostraste que avalas un montaje.
 
-El dicho cobra sentido cuando un amigo todavía te quiere en la coartada y el azufre ya está en la camisa.
+Lo sacas cuando el costo de la lealtad pesa más que el valor de tu propio nombre.
