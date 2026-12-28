@@ -5,11 +5,11 @@ heading_code: W54
 project: Street-Wisdom 💬🇻🇪
 title: Es pura pantalla.
 type: sayings
-description: "Antes que tragar otra **sarta de palabrería**, **indagas**."
+description: "No te tragas otra **sarta de palabrería**. **Indagas**."
 tldr: |
-  Buscas **algo con fondo**, no una **presentación pulida**. En la cena te pasas el rato presumiendo de una red exclusiva, y **la fachada se desmorona** cuando discutes diez minutos con el mesero por una **propina de dos dólares**. La mesa se queda callada: el alarde era un **disfraz de cartón piedra**.
+  Buscas **algo con fondo**, no una **presentación pulida**. En la cena te pasas el rato presumiendo de una red exclusiva, y **la fachada se desmorona** cuando discutes diez minutos con el mesero por una **propina de dos dólares**. La mesa se queda callada: el alarde era **cartón piedra**.
 fluff: |
-  En cuanto suelta **jerga de industria** en una reunión, los colegas se callan cuando el alarde choca con un **baño de realidad**. Basta una **pregunta de seguimiento** para que el barniz se caiga y quede al descubierto que no hay **conocimiento básico**.
+  Suelta **jerga de industria** en una reunión y los colegas se callan **cuando** el alarde choca con un **baño de realidad**. Basta una **pregunta incisiva** para que el barniz se caiga y quede al descubierto que no hay **conocimiento básico**.
 draft: false
 
 featuredImage: "pura-pantalla.jpg"

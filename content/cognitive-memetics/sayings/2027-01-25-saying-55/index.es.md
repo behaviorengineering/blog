@@ -5,7 +5,7 @@ heading_code: W55
 project: Street-Wisdom 💬🇻🇪
 title: Por defender al diablo, termina oliendo a azufre.
 type: sayings
-description: "Te das cuenta, demasiado tarde, de que **tu lealtad** se te volvió el **mayor lastre**."
+description: "**Tu lealtad** se te volvió el **mayor lastre**. Te enteras tarde."
 tldr: |
   **Tu reputación se mancha** cuando **cubres a un mentiroso**. Defiendes a una pareja que engaña y, al rato, tus amigos **tampoco te creen**.
 fluff: |
@@ -36,7 +36,7 @@ aliases:
 ---
 <!--more-->
 
-Alguien se tapa la nariz junto a un diablo cínico: **defender a los corruptos** acaba por **impregnarte de su olor**.
+Alguien se tapa la nariz junto a un diablo cínico. **Defender a los corruptos** acaba por **impregnarte de su olor**.
 
 ### En inglés
 
@@ -51,4 +51,4 @@ Alguien se tapa la nariz junto a un diablo cínico: **defender a los corruptos**
 
 Cuando haces de abogado de una pareja que engaña, no solo les ayudas: firmas la mentira con tu nombre. Cuando sale la verdad, el círculo no le echa la culpa solo al tramposo. Te miran a ti como a quien ayudó a esconderlo. Cada historia que cuentas después te la reciben de reojo, porque ya demostraste que avalas un montaje.
 
-Lo sacas cuando el costo de la lealtad pesa más que el valor de tu propio nombre.
+Lo sacas cuando la lealtad te cuesta el propio nombre.

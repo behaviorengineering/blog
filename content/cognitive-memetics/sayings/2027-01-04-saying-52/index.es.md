@@ -5,7 +5,7 @@ heading_code: W52
 project: Street-Wisdom 💬🇻🇪
 title: Año nuevo, vida nueva… pero con las mismas deudas de diciembre.
 type: sayings
-description: "Antes que vender un **cambio de vida** que no puedes **costear**, **bromeas con el café**."
+description: "No vendes un **cambio de vida** que no puedes **costear**. **Bromeas con el café**."
 tldr: |
   **Pasar la hoja** no te pone las cuentas en cero. Abres el primer extracto del año y ves que los **gustos de las fiestas** se comieron el **sueldo de enero**.
 fluff: |
@@ -37,7 +37,7 @@ aliases:
 ---
 <!--more-->
 
-Alguien mira el almanaque con cara de esperanza, con una **cadena de hierro** que le ata el **tobillo** y lleva escrito **DICIEMBRE**.
+Alguien mira el almanaque con esperanza, **encadenado** por el **tobillo** a **DICIEMBRE**.
 
 ### En inglés
 

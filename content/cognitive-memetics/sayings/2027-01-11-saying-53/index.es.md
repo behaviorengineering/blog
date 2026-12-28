@@ -5,11 +5,11 @@ heading_code: W53
 project: Street-Wisdom 💬🇻🇪
 title: Quien se acuesta con niños amanece mojado
 type: sayings
-description: "El **desastre emocionante** se queda en tu círculo hasta que te toca **recoger los escombros**."
+description: "Dejas el **desastre emocionante** en tu círculo hasta que tú **recoges los escombros**."
 tldr: |
   Juntarte con **gente poco fiable** no es una amistad inofensiva: es un **lastre**. Avalas a un **comodín** para que entre a una fiesta, y te pasas la noche pidiendo disculpas al anfitrión mientras **tu nombre** se lleva el golpe.
 fluff: |
-  Prestas **equipo caro** a un amigo que siempre tiene un plan, y se te **cae el estómago** cuando deja de contestarte. Pasas tres semanas persiguiéndolo; al final, tu amabilidad te compró un segundo trabajo de **cobrador**.
+  Prestas **equipo caro** a un amigo que siempre tiene un plan, y se te **cae el estómago** cuando deja de contestarte. Pasas tres semanas persiguiéndolo; al final, la **amabilidad** te deja de **cobrador**.
 draft: false
 
 featuredImage: "se-acuesta-con-ninos.jpg"
@@ -36,7 +36,7 @@ aliases:
 ---
 <!--more-->
 
-Hay padres agotados al lado de un niño que sonríe, conscientes de que **acercarse al caos** siempre **deja un rastro sucio**.
+Los padres agotados, junto al niño que sonríe, ya saben que **acercarse al caos** **deja un rastro sucio**.
 
 ### En inglés
 

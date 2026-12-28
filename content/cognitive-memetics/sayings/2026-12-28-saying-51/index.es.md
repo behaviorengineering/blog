@@ -5,11 +5,11 @@ heading_code: W51
 project: Street-Wisdom 💬🇻🇪
 title: Año viejo que se va, que se lleve lo malo.
 type: sayings
-description: "A medianoche **lo dejas en la acera**, para no **entrar con el mismo peso**."
+description: "A medianoche **lo dejas en la acera**. **No arrastras el mismo peso** al entrar."
 tldr: |
   Cuando empieza el año, **dejas los rencores atrás**. En el brindis en familia te das cuenta de que un fallo viejo **ya no cabe en enero**, y **sueltas esa carga**: los próximos doce meses no van a pagar un error que ya ocurrió.
 fluff: |
-  Sales a **caminar a medianoche** para enumerar cada golpe del año y **dejarlo todo en la acera**.
+  A **medianoche** sales a caminar y **dejas en la acera** cada golpe del año.
 draft: false
 
 featuredImage: "ano-viejo.jpg"
@@ -36,7 +36,7 @@ aliases:
 ---
 <!--more-->
 
-Una figura **se desdibuja por los bordes**, como si se quitara un año que ya no le queda.
+Una figura **se desdibuja por los bordes**; el año **le pesa** y **se le cae de encima**.
 
 ### En inglés
 
